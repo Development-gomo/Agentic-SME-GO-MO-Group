@@ -225,7 +225,7 @@ Edit `_source/curated/*.json` and run it again. Every output file is regenerated
 After a new crawl, follow these steps:
 1. Save the crawl records.
 2. Run `python3 build_dataset.py <crawl-dir>`. It rebuilds `pages.json` and `md/` from the crawl.
-3. Run `python3 build_insights.py <crawl-dir>` (it needs `<crawl-dir>/html/`).
+3. Run `python3 build_insights.py <crawl-dir>` (it needs `<crawl-dir>/html/`). `build_dataset.py` also reads an optional `<crawl-dir>/sitemap-lastmod.json` ({url: lastmod}) for pages without a modified-date tag.
 4. Update the curated files and run `build.py`. `curate_v1_5.py` records this release's curation and is safe to re-run; write a new one for the next release rather than editing it.
 5. Run `./run-tests.sh`.
 

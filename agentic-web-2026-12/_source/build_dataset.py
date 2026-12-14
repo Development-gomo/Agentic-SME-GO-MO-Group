@@ -42,6 +42,10 @@ def persons(node, out):
 def slash(u): return (u or "").split("#")[0].split("?")[0].rstrip("/") + "/"
 
 recs = json.load(open(Path(sys.argv[1]) / "records.json", encoding="utf-8"))
+# Optional {url: "YYYY-MM-DD"} from the live sitemaps' <lastmod>. Used only when a page has no
+# modified-date tag of its own (e.g. /en/services/chatgpt-ads/ in the 2026-12-14 crawl).
+_lm = Path(sys.argv[1]) / "sitemap-lastmod.json"
+LASTMOD = {slash(u): d for u, d in json.load(open(_lm, encoding="utf-8")).items()} if _lm.exists() else {}
 previous = {p["url"]: p for p in json.load(open(HERE / "pages.json", encoding="utf-8"))}
 pages = []
 for r in recs:
@@ -58,7 +62,7 @@ for r in recs:
     title = re.sub(r"\s*[|–-]\s*GO MO Group\s*$", "", r.get("title") or "").strip()
     row = {"url": u, "lang": lang, "type": typ, "slug": slug, "title": title,
            "description": r.get("description") or None, "published": r.get("published"),
-           "modified": r.get("modified"),
+           "modified": r.get("modified") or LASTMOD.get(u),
            "author": (lambda n: n[0] if typ == "insight" and len(set(n)) == 1 else None)(persons(r.get("ld"), [])), "alternate": None,
            "_hreflang": {l: slash(h) for l, h in r.get("hreflang") or [] if l in ("en", "sv")},
            "markdown": r.get("markdown", "")}

@@ -310,6 +310,7 @@ The site republished most pages on 2026-12-10 (137 pages carry that modified dat
 ### Fixes
 - `build_dataset.py` no longer lets the agent layer itself (`/agent/`) or media and file URLs into the page index. The `/agent/` page is now linked from the site header ("For AI agents"), so the crawl finds it.
 - `build_insights.py` falls back to the visible "READING TIME / LÄSTID" label where the site dropped Yoast's `twitter:data1` tag. The Yoast value is still preferred, and a label of 0 minutes is ignored.
+- `build_dataset.py` takes a page's date from the live sitemap's `<lastmod>` (an optional `sitemap-lastmod.json` in the crawl folder) when the page has no modified-date tag of its own. This fills the one gap carried over from v1.4.0: `/en/services/chatgpt-ads/` now has `dateModified` 2026-10-27.
 - The crawler's meta-tag parser handled apostrophes badly and cut some descriptions short; the description fields were re-derived from the raw HTML.
 
 ### Package changes
