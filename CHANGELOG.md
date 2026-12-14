@@ -326,6 +326,11 @@ The site republished most pages on 2026-12-10 (137 pages carry that modified dat
 - `_source/curate_v1_5.py` records this release's curation of the curated JSON, so it can be re-run and reviewed.
 - `_source/live-v1.4-snapshot/` replaces `live-v1.3-snapshot/`: the discovery files that were live on 2026-12-14.
 - `DEPLOYMENT.md` and `SITE-FINDINGS.md` updated for this crawl. New findings: the live `robots.txt` has `Agentmap:` commented out, and pages are served without the ARD `Link` header.
+- **WebMCP support** (new `gomo-api/includes/class-webmcp.php`) for the three WebMCP audits in PageSpeed's Agentic Browsing category, which show "Not applicable" today because the site doesn't enable WebMCP:
+  - Prints Chrome's WebMCP origin-trial token as `<meta http-equiv="origin-trial">` on every page. The token is set under **Tools → GO MO Agent API** or as `GOMO_WEBMCP_ORIGIN_TRIAL` in `wp-config.php`. With no token set, nothing is printed.
+  - Makes every Contact Form 7 form a declarative WebMCP tool, in English or Swedish to match the page. Each form gets `toolname` and `tooldescription`: `contact_gomo_group`, `request_quote`, `request_download` or `apply_for_job`, with the page title as context on service, download and job pages. Every field gets `toolparamdescription`, because the site's fields have only placeholders and no label text. The spam-trap field `wpcf7_hp_field` is described as "always leave this empty". Two forms of the same kind on one page get unique names (`_2`).
+  - Never adds `toolautosubmit`: an agent fills the form in and the visitor still clicks Send, the same consent rule as `/agent/v1/contact.json`. The form labels can be switched off in the same settings screen.
+  - New test `tests/php/webmcp_test.php` (57 checks), run on six real forms from the crawl (`tests/php/fixtures/cf7-forms.json`).
 - No route, endpoint or MCP tool changed. `openapi.json` only marks four existing fields as nullable (see Fixes). All tests pass (`./run-tests.sh`).
 
 ## v1.4.1 (plugin patch, 2026-11-17)

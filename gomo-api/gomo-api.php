@@ -23,6 +23,7 @@ define('GOMO_LEAD_EMAIL', 'ha@gomogroup.com');
 // GOMO_TRUSTED_PROXY_HEADER: e.g. 'HTTP_X_FORWARDED_FOR' when WordPress sits behind a reverse proxy/CDN
 //   that does not already put the visitor's IP in REMOTE_ADDR. Only set it if that proxy overwrites the header.
 // GOMO_MCP_SHARED_SECRET: same value as the MCP server's env var; lets it pass through the agent's real IP.
+// GOMO_WEBMCP_ORIGIN_TRIAL: Chrome WebMCP origin-trial token for www.gomogroup.com (else set it under Tools → GO MO Agent API).
 defined('GOMO_CONTACT_PER_IP_HOUR') || define('GOMO_CONTACT_PER_IP_HOUR', 5);
 defined('GOMO_CONTACT_GLOBAL_HOUR') || define('GOMO_CONTACT_GLOBAL_HOUR', 20);
 defined('GOMO_CONTACT_MAX_LINKS') || define('GOMO_CONTACT_MAX_LINKS', 3);
@@ -30,6 +31,7 @@ defined('GOMO_CONTACT_MAX_LINKS') || define('GOMO_CONTACT_MAX_LINKS', 3);
 require_once GOMO_API_DIR . 'includes/class-snapshot.php';
 require_once GOMO_API_DIR . 'includes/class-sync.php';
 require_once GOMO_API_DIR . 'includes/class-contact-store.php';
+require_once GOMO_API_DIR . 'includes/class-webmcp.php';
 
 final class GOMO_Agent_API
 {
@@ -70,6 +72,7 @@ final class GOMO_Agent_API
         add_action('wp_head', [$self, 'discovery_links'], 1);
         add_action('send_headers', [$self, 'discovery_header']);
         GOMO_API_Sync::init();
+        GOMO_API_WebMCP::init();
     }
 
     public function add_rewrite_rules(): void

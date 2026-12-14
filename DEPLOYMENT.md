@@ -21,7 +21,7 @@ See `CHANGELOG.md` for every page added, updated or removed, and `SITE-FINDINGS.
 | `robots-addition.txt` | paste into the live `robots.txt` | AI crawler allowlist, `Sitemap:`, the new `Agentmap:` directive, and `Content-Signal`. |
 | `gomo-api/` | `wp-content/plugins/gomo-api/` | WordPress plugin v1.5.0. Serves `/agent/v1/*`, `/openapi.json`, `/.well-known/ard.json` and, optionally, `/agent/`, `/llms.txt`, `/ai.txt` and `/api-catalog.json`. |
 | `gomo-mcp/` | Render service at `https://agent-mcp.gomogroup.com/mcp` | MCP server v1.5.0 with 12 tools. Bundled read snapshots keep reads working when the WordPress origin is blocked. |
-| `tests/`, `run-tests.sh` | not deployed | Plugin router and contact, sync merge, snapshot publication, generated outputs (including ARD conformance) and MCP protocol. Run `./run-tests.sh` before every deploy. |
+| `tests/`, `run-tests.sh` | not deployed | Plugin router and contact, sync merge, snapshot publication, WebMCP form labels, generated outputs (including ARD conformance) and MCP protocol. Run `./run-tests.sh` before every deploy. |
 | `_source/` | not deployed | Crawl data (`pages.json`, `md/`), curated JSON, `build.py`, `build_dataset.py`, `build_insights.py` and this release's curation pass `curate_v1_5.py`, which regenerate every file above. |
 
 ### New in v1.5
@@ -31,6 +31,7 @@ See `CHANGELOG.md` for every page added, updated or removed, and `SITE-FINDINGS.
   - No pages removed. 183 pages updated, mostly new SEO titles and meta descriptions from the site's 2026-12-10 republish.
   - Team: 5 people added and 10 job titles updated.
 - **Generator fixes:** `build_dataset.py` no longer lets the agent layer itself (`/agent/`) or media URLs into the page index; `build_insights.py` falls back to the visible reading-time label where the site dropped the `twitter:data1` tag.
+- **WebMCP:** the plugin makes the site's Contact Form 7 forms WebMCP tools and prints Chrome's WebMCP origin-trial token, so the three WebMCP audits in PageSpeed's Agentic Browsing category can apply. It needs a token; see step 1b.
 - **Deployment gaps found on the live site** (v1.4.0): the `Agentmap:` line in the live `robots.txt` is commented out, and pages carry no HTTP `Link: …; rel="ard"` header. See step 5 and `SITE-FINDINGS.md`.
 
 ### New in v1.4
@@ -98,6 +99,35 @@ The test lead goes to **ha@gomogroup.com**, with Reply-To set to the submitter. 
 - [ ] Confirm snapshot publication on this host. After **Sync now**, `gomo-api/snapshots/` must contain a new generation folder and `snapshots/current.json` must name it. If the report says `FAILED`, check that the plugin folder is writable and that all PHP workers share the same filesystem.
 
 - [ ] Run PageSpeed Insights on `https://www.gomogroup.com/en/`. The **Agentic Browsing** category should list the ARD manifest as found and passing.
+
+### 1b. WebMCP (Chrome origin trial)
+WebMCP lets an AI agent in Chrome use the site's forms as tools. It is an origin trial: Chrome only turns it on for a site that sends a trial token. Until then, PageSpeed lists the three WebMCP audits (form coverage, tools registered, schemas valid) as "Not applicable".
+
+- [ ] **Register for the WebMCP origin trial** at https://developer.chrome.com/origintrials/#/register_trial/4163014905550602241. Use origin `https://www.gomogroup.com` and leave third-party matching off. A GO MO Google account must do this and accept the trial terms.
+- [ ] Paste the token under **Tools → GO MO Agent API → Chrome WebMCP origin-trial token**, or put `define('GOMO_WEBMCP_ORIGIN_TRIAL', '…');` in `wp-config.php`. The plugin keeps only base64 characters.
+- [ ] Keep **Describe Contact Form 7 forms as WebMCP tools** ticked (it is on by default).
+- [ ] **Clear the WP Rocket page cache.** Cached pages don't carry the token or the form labels until they are rebuilt.
+- [ ] Verify. The token tag should be on the page:
+
+```bash
+curl -s https://www.gomogroup.com/en/ | grep -o '<meta http-equiv="origin-trial"[^>]*>' | cut -c1-80
+```
+
+The footer contact form should carry its tool name:
+
+```bash
+curl -s https://www.gomogroup.com/en/ | grep -o 'toolname="[^"]*"'
+```
+
+Expect `toolname="contact_gomo_group"`.
+- [ ] In Chrome, install the **Model Context Tool Inspector** extension, open `/en/` and check that `contact_gomo_group` is listed with all five fields described. You can also check locally with `chrome://flags/#enable-webmcp-testing`. Don't submit a form from the inspector unless the ha@ inbox owner has agreed, because submitting sends a real enquiry.
+- [ ] Run PageSpeed Insights again on `https://www.gomogroup.com/` and `/en/`. The three WebMCP audits should now apply. Form coverage and schema validity should pass, and "tools registered" should list the page's form tools.
+
+Notes:
+- **The token expires.** Renew it in the origin-trials console before the expiry date it shows, and paste the new one. When the trial ends, Chrome ignores the tag. Remove the token then, or replace it when WebMCP ships.
+- **PageSpeed may still say "Not applicable"** if its Chrome version isn't in the trial yet. These audits are informative and don't affect any score.
+- **Careers forms:** the CV upload field has no `name` attribute (the drag-and-drop upload add-on sets only `data-name`). It isn't a tool parameter, so the two careers-form pages may show a "parameter missing name" warning, but no error. Adding a name could break the upload add-on, so the plugin leaves it alone.
+- **New forms:** a form created later is still labelled, as `submit_form`. To give it a purpose, add its ID to `FORM_PURPOSES` in `includes/class-webmcp.php` or use the `gomo_api_webmcp_form_purpose` filter.
 
 ### Contact endpoint safeguards
 `agent_context.user_authorized_submission` is a promise made by the calling agent, not an authentication check: anyone can set it. A CAPTCHA or login would block the AI agents this endpoint exists for, so abuse is limited instead:

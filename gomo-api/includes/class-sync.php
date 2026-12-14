@@ -81,6 +81,8 @@ final class GOMO_API_Sync
         $report = get_transient('gomo_api_sync_report');
         $serve  = get_option('gomo_api_serve_agent_page', '1') === '1';
         $leads  = get_option('gomo_api_contact_enabled', '1') === '1';
+        $webmcp = GOMO_API_WebMCP::forms_enabled();
+        $token_in_config = defined('GOMO_WEBMCP_ORIGIN_TRIAL');
         echo '<div class="wrap"><h1>GO MO Agent API <small>v' . esc_html(GOMO_API_VERSION) . '</small></h1>';
 
         if ($report) {
@@ -114,6 +116,15 @@ final class GOMO_API_Sync
         echo '<input type="hidden" name="action" value="gomo_api_settings">';
         echo '<label><input type="checkbox" name="serve_agent_page" value="1" ' . checked($serve, true, false) . '> Serve <code>agent-page.html</code> at <code>/agent/</code> (overrides any WordPress page with that slug)</label><br><br>';
         echo '<label><input type="checkbox" name="contact_enabled" value="1" ' . checked($leads, true, false) . '> Accept agent contact submissions at <code>/agent/v1/contact.json</code> (sent to ' . esc_html(GOMO_LEAD_EMAIL) . '; limits: ' . (int) GOMO_CONTACT_PER_IP_HOUR . '/client/hour, ' . (int) GOMO_CONTACT_GLOBAL_HOUR . '/hour site-wide)</label><br><br>';
+        echo '<label><input type="checkbox" name="webmcp_forms" value="1" ' . checked($webmcp, true, false) . '> Describe Contact Form 7 forms as WebMCP tools (<code>toolname</code>, <code>tooldescription</code>, <code>toolparamdescription</code>; agents fill forms in, visitors still click Send)</label><br><br>';
+        echo '<label for="gomo-webmcp-token">Chrome WebMCP origin-trial token for <code>https://www.gomogroup.com</code></label><br>';
+        if ($token_in_config) {
+            echo '<p><em>Set in wp-config.php (<code>GOMO_WEBMCP_ORIGIN_TRIAL</code>).</em></p>';
+        } else {
+            echo '<textarea id="gomo-webmcp-token" name="webmcp_token" rows="3" cols="90" spellcheck="false">' . esc_textarea((string) get_option('gomo_api_webmcp_token', '')) . '</textarea>';
+            echo '<p class="description">Printed as <code>&lt;meta http-equiv="origin-trial"&gt;</code> on every page. Tokens expire: renew it in the Chrome origin-trials console and paste the new one here. Leave empty to print nothing.</p>';
+        }
+        echo '<br>';
         submit_button('Save settings', 'secondary', 'submit', false);
         echo '</form>';
 
@@ -131,6 +142,10 @@ final class GOMO_API_Sync
         }
         update_option('gomo_api_serve_agent_page', isset($_POST['serve_agent_page']) ? '1' : '0');
         update_option('gomo_api_contact_enabled', isset($_POST['contact_enabled']) ? '1' : '0');
+        update_option('gomo_api_webmcp_forms', isset($_POST['webmcp_forms']) ? '1' : '0');
+        if (!defined('GOMO_WEBMCP_ORIGIN_TRIAL')) {
+            update_option('gomo_api_webmcp_token', GOMO_API_WebMCP::clean_token((string) wp_unslash($_POST['webmcp_token'] ?? '')));
+        }
         // Rules registered on this request's 'init' still reflect the old setting, so flushing here would
         // re-save them. Deleting the cache makes WordPress rebuild the rules on the next request instead.
         delete_option('rewrite_rules');
