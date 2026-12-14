@@ -50,6 +50,21 @@ See `CHANGELOG.md` for every page added, updated or removed, and `SITE-FINDINGS.
 
 ## Deployment checklist
 
+### Updating from v1.5.0 to v1.5.1 (plugin patch)
+Upload only these two files over the live ones:
+- `gomo-api/gomo-api.php`
+- `gomo-api/includes/class-webmcp.php`
+
+Don't replace the whole folder, which would drop the `snapshots/` written by Sync.
+
+Then purge the WP Rocket and SiteGround caches. **Tools → GO MO Agent API** should show v1.5.1, and the country dropdown on `/kontakta-oss/` should carry `aria-label="Land där företaget finns"`:
+
+```bash
+curl -s https://www.gomogroup.com/kontakta-oss/ | grep -o '<select aria-label="[^"]*"'
+```
+
+Re-run PageSpeed on `/kontakta-oss/`: "Accessibility tree is not well-formed" should pass. Nothing else needs doing: no Sync, Permalinks or `ard.json` step. The tag is `december-2026.2`.
+
 ### 0. Before you start
 - [x] **Founding year confirmed as 2013** (GO MO Group, 2026-11-17). The package publishes 2013. The site's own structured data (still 2014 on 2026-12-14) and one profile (2012) still need correcting in WordPress; see `SITE-FINDINGS.md`.
 - [ ] Run `./run-tests.sh` (after `npm ci` in `gomo-mcp/`). Every suite must pass.

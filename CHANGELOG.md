@@ -1,5 +1,13 @@
 # Changelog: GO MO Group Agentic Web Package
 
+## v1.5.1 (plugin patch, 2026-12-14)
+
+PageSpeed on `/kontakta-oss/` failed "Accessibility tree is not well-formed" in Agentic Browsing (3/4) with "Select element must have an accessible name", for the country dropdown. The site's form fields sit inside empty `<label>`s: text fields fall back to their placeholder, but a dropdown has none. The service-page dropdowns ("What are you looking for?") are built the same way. This was already the case before v1.5.0. Only the WordPress plugin changes.
+
+- **`gomo-api/includes/class-webmcp.php`:** every named Contact Form 7 dropdown without an accessible name (no `aria-label`, `aria-labelledby`, `title` or `<label for>`) gets an `aria-label`. It uses the same text as its WebMCP description without "(required)": "Land där företaget finns" / "Country the business is based in" for `country`, otherwise its first option. This is an accessibility fix, so it applies even when the WebMCP form labels are switched off.
+- Plugin version 1.5.1 (`GOMO_API_VERSION`, which also appears in `/agent/v1/` responses). The data, discovery files and MCP server are unchanged.
+- **Tests:** `tests/php/webmcp_test.php` now has 81 checks. All three dropdowns in the fixtures get a name, existing names are kept, and nothing else changes when WebMCP is off.
+
 ## v1.5.0 (agentic-web-2026-12)
 
 Built from a Firecrawl crawl of www.gomogroup.com on **2026-12-14**.

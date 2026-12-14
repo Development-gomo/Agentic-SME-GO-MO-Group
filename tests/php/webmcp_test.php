@@ -86,7 +86,7 @@ foreach ($forms as $f) {
     $hp = fields($html)['wpcf7_hp_field'][2][0] ?? '';
     $hp_ok = $f['lang'] === 'sv' ? stripos($hp, 'lämna alltid tomt') !== false : stripos($hp, 'always leave this empty') !== false;
     check("form {$f['id']}: honeypot says leave empty ({$f['lang']})", $hp_ok, $hp);
-    $stripped = preg_replace('~(<(?:input|textarea|select))(?: toolparamdescription="[^"]*")?(?: required)?~', '$1', $html);
+    $stripped = preg_replace_callback('~<(?:input|textarea|select)\b[^>]*>~', fn($t) => preg_replace('~ (?:toolparamdescription|aria-label)="[^"]*"| required(?=[\s>])~', '', $t[0]), $html);
     check("form {$f['id']}: markup otherwise unchanged", $stripped === $f['elements']);
     [, $again] = render($f['id'], $f['lang'], $html);
     check("form {$f['id']}: filter is idempotent", $again === $html);
@@ -218,11 +218,30 @@ check('no WPML → form locale decides language', strpos(apply_filters('wpcf7_fo
 $esc = GOMO_API_WebMCP::annotate_fields('<input type="text" name="x" placeholder="A &quot;quoted&quot; &amp; &lt;b&gt;">', 'en');
 check('descriptions are HTML-escaped', strpos($esc, 'toolparamdescription="A &quot;quoted&quot; &amp; &lt;b&gt;"') !== false, $esc);
 
+// ── Accessible names for dropdowns (Lighthouse: "Select element must have an accessible name") ──
+$named = [];
+foreach ($forms as $f) {
+    preg_match_all('~<select\b[^>]*>~', render($f['id'], $f['lang'], $f['elements'])[1], $sm);
+    foreach ($sm[0] as $tag) {
+        preg_match('~\sname="([^"]+)"~', $tag, $nm);
+        $named[$f['id'] . ':' . $nm[1]] = preg_match('~aria-label="([^"]*)"~', $tag, $al) ? html_entity_decode($al[1]) : null;
+    }
+}
+check('every dropdown on the six forms gets an accessible name', count($named) === 3 && !in_array(null, $named, true), json_encode($named, JSON_UNESCAPED_UNICODE));
+check('country dropdown (kontakta-oss) → "Land där företaget finns", no "(obligatoriskt)"', ($named['2234:country'] ?? '') === 'Land där företaget finns', $named['2234:country'] ?? '');
+check('service dropdown → its first option', ($named['52014:service-looking-for'] ?? '') === 'What are you looking for?' && ($named['51612:select-service'] ?? '') === 'Select a service');
+check('dropdown with aria-label kept as is', GOMO_API_WebMCP::name_selects('<select name="s" aria-label="Mine"><option>X</option></select>', false) === '<select name="s" aria-label="Mine"><option>X</option></select>');
+$lab = '<label for="c1">Country</label><select id="c1" name="country"><option>–</option></select>';
+check('dropdown with a <label for> kept as is', GOMO_API_WebMCP::name_selects($lab, false) === $lab);
+check('generic first option and no fixed text → no made-up name', strpos(GOMO_API_WebMCP::name_selects('<select name="zz"><option>—Please choose an option—</option></select>', false), 'aria-label') === false);
+
 // ── Switch off ──
 $options['gomo_api_webmcp_forms'] = '0';
 new_page();
 [$a, $h] = render(71, 'sv', $byId[71]['elements']);
 check('setting off → forms untouched', $a === [] && $h === $byId[71]['elements']);
+[, $h2] = render(2234, 'sv', $byId[2234]['elements']);
+check('setting off → dropdowns still get an accessible name, nothing else changes', strpos($h2, 'aria-label="Land där företaget finns"') !== false && strpos($h2, 'toolparamdescription') === false && !preg_match('~\srequired(?=[\s>])~', $h2));
 unset($options['gomo_api_webmcp_forms']);
 
 // ── Origin-trial token ──

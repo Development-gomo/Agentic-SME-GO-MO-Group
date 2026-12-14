@@ -108,14 +108,18 @@ final class GOMO_API_WebMCP
         return $atts;
     }
 
-    /** Filter wpcf7_form_elements: adds toolparamdescription to each named field. */
+    /**
+     * Filter wpcf7_form_elements: adds toolparamdescription (and required) to each named field, and an
+     * accessible name to dropdowns that have none. The accessible names are an accessibility fix, so they are
+     * added even when the WebMCP labels are switched off.
+     */
     public function field_atts($html)
     {
-        if (!self::forms_enabled() || !is_string($html)) {
+        if (!is_string($html)) {
             return $html;
         }
         $form = class_exists('WPCF7_ContactForm') ? WPCF7_ContactForm::get_current() : null;
-        return self::annotate_fields($html, $this->lang($form));
+        return self::annotate_fields($html, $this->lang($form), self::forms_enabled());
     }
 
     /**
@@ -153,10 +157,16 @@ final class GOMO_API_WebMCP
         }
     }
 
-    /** Adds toolparamdescription to every named input, textarea and select that lacks one. */
-    public static function annotate_fields(string $html, string $lang): string
+    /**
+     * Adds toolparamdescription to every named input, textarea and select that lacks one ($webmcp), and
+     * aria-label to every named select without an accessible name (always).
+     */
+    public static function annotate_fields(string $html, string $lang, bool $webmcp = true): string
     {
         $sv = $lang === 'sv';
+        if (!$webmcp) {
+            return self::name_selects($html, $sv);
+        }
         // Consent checkboxes (CF7 [acceptance]): their text sits in the label next to the input.
         $consent = [];
         if (preg_match('~<input\b[^>]*\bname="acceptance-~i', $html)) {
@@ -167,6 +177,7 @@ final class GOMO_API_WebMCP
                 $consent[$c[1]] = trim((string) preg_replace('~\s+~u', ' ', html_entity_decode(strip_tags($c[2]), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
             }
         }
+        $html = self::name_selects($html, $sv);
         // <select> first, so its options are available for the description.
         $html = (string) preg_replace_callback('~<select\b([^>]*)>(.*?)</select>~is', static function (array $m) use ($sv) {
             $desc = self::field_description($m[1], $sv, self::first_option($m[2]));
@@ -179,6 +190,29 @@ final class GOMO_API_WebMCP
             }
             $desc = self::field_description($m[2], $sv, null, $consent);
             return '<' . $m[1] . self::added_atts($m[2], $desc) . $m[2] . '>';
+        }, $html);
+    }
+
+    /**
+     * Gives a named <select> an aria-label when it has no accessible name. The site's fields sit in empty
+     * <label>s; text fields fall back to their placeholder, but a select has none, so Lighthouse's "Accessibility
+     * tree is not well-formed" fails with "Select element must have an accessible name". The label is the same
+     * text as the WebMCP description, without "(required)" (aria-required already says that).
+     */
+    public static function name_selects(string $html, bool $sv): string
+    {
+        return (string) preg_replace_callback('~<select\b([^>]*)>(.*?)</select>~is', static function (array $m) use ($sv, $html) {
+            $attrs = $m[1];
+            if (self::get_attr($attrs, 'aria-label') !== null || self::get_attr($attrs, 'aria-labelledby') !== null
+                || self::get_attr($attrs, 'title') !== null) {
+                return $m[0];
+            }
+            $id = self::get_attr($attrs, 'id');
+            if ($id !== null && $id !== '' && preg_match('~<label\b[^>]*\bfor=["\']' . preg_quote($id, '~') . '["\']~i', $html)) {
+                return $m[0];
+            }
+            $name = self::field_text($attrs, $sv, self::first_option($m[2]));
+            return $name === null ? $m[0] : '<select aria-label="' . self::attr($name) . '"' . $attrs . '>' . $m[2] . '</select>';
         }, $html);
     }
 
@@ -267,8 +301,20 @@ JS;
         }
         $required = strtolower((string) self::get_attr($attrs, 'aria-required')) === 'true' || self::get_attr($attrs, 'required') !== null;
         $suffix = $required ? ($sv ? ' (obligatoriskt)' : ' (required)') : '';
+        $text = self::field_text($attrs, $sv, $first_option);
+        return $text === null ? null : $text . $suffix;
+    }
+
+    /** What a named field is for: a fixed text, its placeholder or a select's first option; null if nothing useful. */
+    private static function field_text(string $attrs, bool $sv, ?string $first_option): ?string
+    {
+        $name = self::get_attr($attrs, 'name');
+        if ($name === null || $name === '') {
+            return null;
+        }
+        $base = preg_replace('~\[\]$~', '', $name);
         if (isset(self::FIELD_DESCRIPTIONS[$base])) {
-            return self::FIELD_DESCRIPTIONS[$base][$sv ? 'sv' : 'en'] . $suffix;
+            return self::FIELD_DESCRIPTIONS[$base][$sv ? 'sv' : 'en'];
         }
         $placeholder = self::get_attr($attrs, 'placeholder');
         $text = $placeholder !== null && trim($placeholder) !== '' ? $placeholder : (string) $first_option;
@@ -277,7 +323,7 @@ JS;
         if ($text === '' || preg_match('~^(please choose an option|choose an option|välj ett alternativ)$~iu', $text)) {
             return null;
         }
-        return $text . $suffix;
+        return $text;
     }
 
     private static function first_option(string $options_html): ?string
