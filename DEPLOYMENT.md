@@ -122,7 +122,8 @@ Expect `toolname="contact_gomo_group"`.
 - [ ] Open the careers form (`/en/career-form/`, reached from a job ad):
   - have the inspector fill `apply_for_job` with `acceptance-689` set to true, **without submitting**;
   - the consent box must end up **unticked** (the page clears it);
-  - tick and untick it yourself to confirm the visitor can still use it.
+  - tick it yourself, then have the inspector fill the form again with `acceptance-689` set to true: your own tick must **stay**;
+  - untick it yourself to confirm the visitor can still change it.
 - [ ] Don't submit any form from the inspector. Submitting sends a real enquiry or application, and test enquiries need the ha@ inbox owner's agreement.
 - [ ] Set the flag back to **Default** when done.
 
@@ -144,7 +145,7 @@ Notes:
 - **PageSpeed may still say "Not applicable"** if its Chrome version isn't in the trial yet. These audits are informative and don't affect any score.
 - **Careers forms:** the CV upload field has no `name` attribute (the drag-and-drop upload add-on sets only `data-name`). It isn't a tool parameter, so the two careers-form pages may show a "parameter missing name" warning, but no error. Adding a name could break the upload add-on, so the plugin leaves it alone.
 - **Required fields:** Contact Form 7 marks required fields only with `aria-required`. The plugin also adds the HTML `required` attribute, which Chrome uses for the tool schema's `required` list. All Contact Form 7 forms have `novalidate`, so browsers still don't block submission and Contact Form 7's own validation and messages are unchanged. No stylesheet on the site targets `:required` or `:invalid` (checked 2026-12-14).
-- **Consent checkbox (careers form):** an agent can set it like any field. The plugin clears it right after an agent fills the form (WebMCP's `toolactivated` event), so it is only ticked if the visitor ticks it. The script carries `nowprocket` so WP Rocket's delayed JavaScript doesn't hold it back until the first click. This covers agents using WebMCP. It can't stop a browser-automation agent that clicks the box like a person.
+- **Consent checkbox (careers form):** an agent can set it like any field. The plugin clears it right after an agent fills the form (WebMCP's `toolactivated` event), so it is only ticked if the visitor ticks it. A tick the visitor made themselves, by clicking or with the keyboard, is kept. The script carries `nowprocket` so WP Rocket's delayed JavaScript doesn't hold it back until the first click, and `data-cookieconsent="ignore"` so Cookiebot's auto-blocking doesn't hold it either (it sets no cookies). This covers agents using WebMCP. It can't stop a browser-automation agent that clicks the box like a person.
 - **New forms:** a form created later is still labelled, as `submit_form`. To give it a purpose, add its ID to `FORM_PURPOSES` in `includes/class-webmcp.php` or use the `gomo_api_webmcp_form_purpose` filter.
 
 ### Contact endpoint safeguards

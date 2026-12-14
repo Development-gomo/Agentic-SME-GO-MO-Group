@@ -195,15 +195,18 @@ final class GOMO_API_WebMCP
     }
 
     /**
-     * Clears consent checkboxes in a form right after an agent fills it, so only the visitor can tick them.
-     * `nowprocket` keeps WP Rocket from delaying the script until the first click (an agent may never click).
+     * Clears consent checkboxes in a form right after an agent fills it, so only the visitor can tick them. A tick
+     * the visitor made themselves (a trusted click) is kept.
+     * `nowprocket` keeps WP Rocket from delaying the script until the first click (an agent may never click), and
+     * `data-cookieconsent="ignore"` keeps Cookiebot's auto-blocking from holding it.
      */
     public function consent_script(): void
     {
         if (!self::$consent_rendered || !self::forms_enabled()) {
             return;
         }
-        echo "<script data-nowprocket data-cfasync=\"false\">/* nowprocket: GO MO WebMCP consent guard */\n" . self::consent_js() . "\n</script>\n";
+        // data-cookieconsent="ignore": the site's Cookiebot runs in auto-blocking mode; this script sets no cookies.
+        echo "<script data-nowprocket data-cfasync=\"false\" data-cookieconsent=\"ignore\">/* nowprocket: GO MO WebMCP consent guard */\n" . self::consent_js() . "\n</script>\n";
     }
 
     public static function consent_js(): string
@@ -212,13 +215,19 @@ final class GOMO_API_WebMCP
 (function () {
   var mc = document.modelContext;
   if (!mc || typeof mc.addEventListener !== 'function') return;
+  var SEL = 'input[type="checkbox"][name^="acceptance-"]';
+  // Remember ticks the visitor makes (trusted clicks, including via the label or the space key).
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (e.isTrusted && t && t.matches && t.matches(SEL)) t.gomoVisitorTicked = t.checked;
+  }, true);
   function clear(toolName) {
     var forms = document.querySelectorAll('form[toolname]');
     for (var i = 0; i < forms.length; i++) {
       if (forms[i].getAttribute('toolname') !== toolName) continue;
-      var boxes = forms[i].querySelectorAll('input[type="checkbox"][name^="acceptance-"]');
+      var boxes = forms[i].querySelectorAll(SEL);
       for (var j = 0; j < boxes.length; j++) {
-        if (boxes[j].checked) {
+        if (boxes[j].checked && boxes[j].gomoVisitorTicked !== true) {
           boxes[j].checked = false;
           boxes[j].dispatchEvent(new Event('change', { bubbles: true }));
         }
@@ -276,12 +285,19 @@ JS;
         return preg_match('~<option\b[^>]*>(.*?)</option>~is', $options_html, $m) ? strip_tags($m[1]) : null;
     }
 
+    /**
+     * The value of attribute $name ('' for a bare attribute, null if absent). The attribute string is read one
+     * attribute at a time, so text inside another attribute's value (placeholder="Answer required") never counts.
+     */
     private static function get_attr(string $attrs, string $name): ?string
     {
-        if (preg_match('~(?:^|\s)' . preg_quote($name, '~') . '\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))~i', $attrs, $m)) {
-            return html_entity_decode($m[1] !== '' ? $m[1] : ($m[2] ?? '') . ($m[3] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+        preg_match_all('~([^\s"\'>/=]+)(?:\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s"\'=<>`]+)))?~', $attrs, $all, PREG_SET_ORDER);
+        foreach ($all as $a) {
+            if (strtolower($a[1]) === strtolower($name)) {
+                return html_entity_decode(($a[2] ?? '') . ($a[3] ?? '') . ($a[4] ?? ''), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+            }
         }
-        return preg_match('~(?:^|\s)' . preg_quote($name, '~') . '(?=\s|$|/)~i', $attrs) ? '' : null;
+        return null;
     }
 
     private static function attr(string $s): string

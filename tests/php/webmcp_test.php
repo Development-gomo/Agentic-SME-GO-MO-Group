@@ -171,28 +171,33 @@ render(71, 'sv', $byId[71]['elements']);
 check('no consent checkbox on the page → no script', $footer() === '');
 render(37137, 'en', $byId[37137]['elements']);
 $js = $footer();
-check('careers page → consent script, excluded from WP Rocket delay', strpos($js, '<script data-nowprocket') === 0 && strpos($js, 'nowprocket:') !== false, substr($js, 0, 80));
+check('careers page → consent script, excluded from WP Rocket delay and Cookiebot blocking', strpos($js, '<script data-nowprocket') === 0 && strpos($js, 'nowprocket:') !== false && strpos($js, 'data-cookieconsent="ignore"') !== false, substr($js, 0, 120));
+check('attribute text inside a placeholder is not an attribute', strpos(GOMO_API_WebMCP::annotate_fields('<input type="text" name="a" aria-required="true" placeholder="Answer required here">', 'en'), '" required type=') !== false
+    && strpos(GOMO_API_WebMCP::annotate_fields('<input type="text" placeholder="name=wpcf7_hp_field" name="real" aria-required="true">', 'en'), 'Spam trap') === false);
+check('single-quoted attributes read', strpos(GOMO_API_WebMCP::annotate_fields("<input type='email' name='c' aria-required='true' placeholder='C'>", 'en'), 'toolparamdescription="C (required)" required') !== false);
 $options['gomo_api_webmcp_forms'] = '0'; check('setting off → no consent script', $footer() === ''); unset($options['gomo_api_webmcp_forms']);
 $node = trim((string) shell_exec('command -v node'));
 if ($node === '') {
     check('consent script behaviour (node not installed)', false, 'install node to run this check');
 } else {
     $harness = <<<'JS'
-const listeners = {};
-const mkBox = (checked) => ({ checked, events: 0, dispatchEvent() { this.events++; } });
-const jobBox = mkBox(false), otherBox = mkBox(true);
-const form = (name, box) => ({ getAttribute: () => name, querySelectorAll: (sel) => sel.includes('acceptance-') ? [box] : [] });
+const listeners = {}; let docClick = null;
+const mkBox = (checked) => ({ checked, events: 0, dispatchEvent() { this.events++; }, matches: (s) => s.includes('acceptance-') });
+const jobBox = mkBox(false), userBox = mkBox(false), otherBox = mkBox(true);
+const form = (name, boxes) => ({ getAttribute: () => name, querySelectorAll: (sel) => sel.includes('acceptance-') ? boxes : [] });
 globalThis.Event = class { constructor(t) { this.type = t; } };
 globalThis.document = {
   modelContext: { addEventListener: (t, cb) => { listeners[t] = cb; } },
-  querySelectorAll: () => [form('apply_for_job', jobBox), form('contact_gomo_group', otherBox)],
+  addEventListener: (t, cb) => { if (t === 'click') docClick = cb; },
+  querySelectorAll: () => [form('apply_for_job', [jobBox, userBox]), form('contact_gomo_group', [otherBox])],
 };
 eval(SCRIPT);
-jobBox.checked = true;                       // the agent ticks consent while filling apply_for_job
-listeners.toolactivated({ toolName: 'apply_for_job' });
+userBox.checked = true; docClick({ isTrusted: true, target: userBox });   // the visitor ticks this one themselves
+jobBox.checked = true; docClick({ isTrusted: false, target: jobBox });    // a script-made click doesn't count
+listeners.toolactivated({ toolName: 'apply_for_job' });                 // the agent filled apply_for_job
 setTimeout(() => {
-  const ok = jobBox.checked === false && jobBox.events >= 1 && otherBox.checked === true;
-  console.log(ok ? 'OK' : 'BAD ' + JSON.stringify({ jobBox, otherBox }));
+  const ok = jobBox.checked === false && jobBox.events >= 1 && userBox.checked === true && otherBox.checked === true;
+  console.log(ok ? 'OK' : 'BAD ' + JSON.stringify({ jobBox, userBox, otherBox }));
   delete globalThis.document.modelContext;   // browsers without WebMCP: must do nothing and not throw
   try { eval(SCRIPT); console.log('OK'); } catch (e) { console.log('BAD throws ' + e); }
 }, 5);
@@ -202,7 +207,7 @@ JS;
 " . $harness);
     $out = trim((string) shell_exec(escapeshellarg($node) . ' ' . escapeshellarg($file) . ' 2>&1'));
     @unlink($file);
-    check('consent script clears an agent\'s tick on that form only', strpos($out, 'OK') === 0, $out);
+    check('consent script clears an agent\'s tick on that form only, keeps the visitor\'s own tick', strpos($out, 'OK') === 0, $out);
     check('consent script is a no-op without WebMCP', substr_count($out, 'OK') === 2, $out);
 }
 
