@@ -86,7 +86,7 @@ foreach ($forms as $f) {
     $hp = fields($html)['wpcf7_hp_field'][2][0] ?? '';
     $hp_ok = $f['lang'] === 'sv' ? stripos($hp, 'lämna alltid tomt') !== false : stripos($hp, 'always leave this empty') !== false;
     check("form {$f['id']}: honeypot says leave empty ({$f['lang']})", $hp_ok, $hp);
-    $stripped = preg_replace('~ toolparamdescription="[^"]*"~', '', $html);
+    $stripped = preg_replace('~(<(?:input|textarea|select))(?: toolparamdescription="[^"]*")?(?: required)?~', '$1', $html);
     check("form {$f['id']}: markup otherwise unchanged", $stripped === $f['elements']);
     [, $again] = render($f['id'], $f['lang'], $html);
     check("form {$f['id']}: filter is idempotent", $again === $html);
@@ -143,9 +143,68 @@ check('EN required field', ($sel['your-email'][2][0] ?? '') === 'Email (required
 check('EN optional field has no suffix', ($sel['company-name'][2][0] ?? '') === 'Company name');
 check('required attribute also counts', strpos(GOMO_API_WebMCP::annotate_fields('<input type="text" name="x" placeholder="X" required>', 'en'), 'toolparamdescription="X (required)"') !== false);
 $acc = $job['acceptance-689'][2][0] ?? '';
-check('consent checkbox: quotes its text and says never tick on their behalf', strpos($acc, 'future job opportunities for up to 10 years') !== false && strpos($acc, 'never tick it on their behalf') !== false, $acc);
+check('consent checkbox: quotes its text and says the page clears an agent\'s tick', strpos($acc, 'future job opportunities for up to 10 years') !== false && strpos($acc, 'the page clears a tick set by an agent') !== false, $acc);
 $accSv = GOMO_API_WebMCP::annotate_fields('<label><input type="checkbox" name="acceptance-1" value="1"><span class="wpcf7-list-item-label">Ja, kontakta mig</span></label>', 'sv');
-check('consent checkbox in Swedish', strpos($accSv, 'Samtycke (“Ja, kontakta mig”)') !== false && strpos($accSv, 'aldrig') !== false, $accSv);
+check('consent checkbox in Swedish', strpos($accSv, 'Samtycke (“Ja, kontakta mig”)') !== false && strpos($accSv, 'sidan tar bort ett kryss') !== false, $accSv);
+
+// Chrome's schema: "required" comes from the HTML required attribute, which CF7 never sets (aria-required only).
+$schemaOk = true; $bad = [];
+foreach ($forms as $f) {
+    $out = render($f['id'], $f['lang'], $f['elements'])[1];
+    preg_match_all('~<(?:input|textarea|select)\b[^>]*\sname="([^"]+)"[^>]*>~', $f['elements'], $orig, PREG_SET_ORDER);
+    preg_match_all('~<(?:input|textarea|select)\b[^>]*\sname="([^"]+)"[^>]*>~', $out, $new, PREG_SET_ORDER);
+    $want = []; foreach ($orig as [$t, $nm]) if (strpos($t, 'aria-required="true"') !== false) $want[] = $nm;
+    $got = []; foreach ($new as [$t, $nm]) if (preg_match('~\srequired(?=[\s>/])~', $t)) $got[] = $nm;
+    if ($want !== $got || !$want) { $schemaOk = false; $bad[] = $f['id'] . ' want ' . implode(',', $want) . ' got ' . implode(',', $got); }
+}
+check('required attribute on exactly the aria-required named fields (schema "required" list), all forms', $schemaOk, implode('; ', $bad));
+check('honeypot never required', strpos(GOMO_API_WebMCP::annotate_fields('<input type="text" name="wpcf7_hp_field" aria-required="true">', 'en'), ' required') === false);
+check('required not added twice', preg_match_all('~\srequired(?=[\s>/])~', GOMO_API_WebMCP::annotate_fields('<input type="text" name="x" placeholder="X" aria-required="true" required>', 'en')) === 1);
+check('unnamed aria-required file input not made required', strpos(render(37137, 'en', $byId[37137]['elements'])[1], 'type="file" multiple="multiple" data-name="file-226"') !== false
+    && !preg_match('~<input[^>]*\srequired[^>]*type="file"~', render(37137, 'en', $byId[37137]['elements'])[1]));
+
+// Consent script: printed after a consent checkbox, never delayed by WP Rocket, and clears an agent's tick.
+$footer = function () { ob_start(); foreach ($GLOBALS['actions']['wp_footer'] ?? [] as [$cb]) { $cb(); } return ob_get_clean(); };
+new_page();
+$r = new ReflectionProperty('GOMO_API_WebMCP', 'consent_rendered'); if (PHP_VERSION_ID < 80100) { $r->setAccessible(true); } $r->setValue(null, false);
+render(71, 'sv', $byId[71]['elements']);
+check('no consent checkbox on the page → no script', $footer() === '');
+render(37137, 'en', $byId[37137]['elements']);
+$js = $footer();
+check('careers page → consent script, excluded from WP Rocket delay', strpos($js, '<script data-nowprocket') === 0 && strpos($js, 'nowprocket:') !== false, substr($js, 0, 80));
+$options['gomo_api_webmcp_forms'] = '0'; check('setting off → no consent script', $footer() === ''); unset($options['gomo_api_webmcp_forms']);
+$node = trim((string) shell_exec('command -v node'));
+if ($node === '') {
+    check('consent script behaviour (node not installed)', false, 'install node to run this check');
+} else {
+    $harness = <<<'JS'
+const listeners = {};
+const mkBox = (checked) => ({ checked, events: 0, dispatchEvent() { this.events++; } });
+const jobBox = mkBox(false), otherBox = mkBox(true);
+const form = (name, box) => ({ getAttribute: () => name, querySelectorAll: (sel) => sel.includes('acceptance-') ? [box] : [] });
+globalThis.Event = class { constructor(t) { this.type = t; } };
+globalThis.document = {
+  modelContext: { addEventListener: (t, cb) => { listeners[t] = cb; } },
+  querySelectorAll: () => [form('apply_for_job', jobBox), form('contact_gomo_group', otherBox)],
+};
+eval(SCRIPT);
+jobBox.checked = true;                       // the agent ticks consent while filling apply_for_job
+listeners.toolactivated({ toolName: 'apply_for_job' });
+setTimeout(() => {
+  const ok = jobBox.checked === false && jobBox.events >= 1 && otherBox.checked === true;
+  console.log(ok ? 'OK' : 'BAD ' + JSON.stringify({ jobBox, otherBox }));
+  delete globalThis.document.modelContext;   // browsers without WebMCP: must do nothing and not throw
+  try { eval(SCRIPT); console.log('OK'); } catch (e) { console.log('BAD throws ' + e); }
+}, 5);
+JS;
+    $file = sys_get_temp_dir() . '/gomo-webmcp-consent-' . getmypid() . '.mjs';
+    file_put_contents($file, 'const SCRIPT = ' . json_encode(GOMO_API_WebMCP::consent_js()) . ";
+" . $harness);
+    $out = trim((string) shell_exec(escapeshellarg($node) . ' ' . escapeshellarg($file) . ' 2>&1'));
+    @unlink($file);
+    check('consent script clears an agent\'s tick on that form only', strpos($out, 'OK') === 0, $out);
+    check('consent script is a no-op without WebMCP', substr_count($out, 'OK') === 2, $out);
+}
 
 $wpml = null;
 WPCF7_ContactForm::$cur = new WPCF7_ContactForm(71, 'sv_SE');

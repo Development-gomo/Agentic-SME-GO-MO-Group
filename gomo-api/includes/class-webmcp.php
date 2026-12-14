@@ -6,8 +6,13 @@
  * - Turns every Contact Form 7 form into a declarative WebMCP tool: `toolname` and `tooldescription` on the
  *   <form>, `toolparamdescription` on each field. The site's forms have no <label>s, only placeholders, so
  *   without this every field would be an undescribed parameter.
+ * - CF7 marks required fields with aria-required only; Chrome builds the tool schema's "required" list from the
+ *   HTML `required` attribute, so that attribute is added too. Every CF7 form has `novalidate`, so the browser
+ *   still doesn't block submission: CF7 keeps doing the validation.
  * - Never adds `toolautosubmit`: an agent only fills a form in and the visitor still clicks Send, matching
  *   the consent rule of the /agent/v1/contact.json endpoint.
+ * - Consent checkboxes (CF7 [acceptance]) are cleared after an agent fills a form (WebMCP `toolactivated`
+ *   event), so only the visitor can tick them. The script is excluded from WP Rocket's delayed JavaScript.
  *
  * Spec: https://developer.chrome.com/docs/ai/webmcp/declarative-api
  */
@@ -45,6 +50,9 @@ final class GOMO_API_WebMCP
     /** @var array<string,int> toolnames already used on this page */
     private $used = [];
 
+    /** @var bool a consent checkbox was rendered on this page */
+    private static $consent_rendered = false;
+
     public static function init(): void
     {
         $self = new self();
@@ -52,6 +60,7 @@ final class GOMO_API_WebMCP
         add_filter('wpcf7_form_additional_atts', [$self, 'form_atts']);
         // Late priority: the site's honeypot wrapper is added through this same filter and must be described too.
         add_filter('wpcf7_form_elements', [$self, 'field_atts'], 99);
+        add_action('wp_footer', [$self, 'consent_script'], 99);
     }
 
     // ── Origin trial ────────────────────────────────────────────────────────
@@ -150,6 +159,9 @@ final class GOMO_API_WebMCP
         $sv = $lang === 'sv';
         // Consent checkboxes (CF7 [acceptance]): their text sits in the label next to the input.
         $consent = [];
+        if (preg_match('~<input\b[^>]*\bname="acceptance-~i', $html)) {
+            self::$consent_rendered = true;
+        }
         if (preg_match_all('~<input\b[^>]*\bname="(acceptance-[^"]*)"[^>]*>\s*<span class="wpcf7-list-item-label">(.*?)</span>~is', $html, $cm, PREG_SET_ORDER)) {
             foreach ($cm as $c) {
                 $consent[$c[1]] = trim((string) preg_replace('~\s+~u', ' ', html_entity_decode(strip_tags($c[2]), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
@@ -158,7 +170,7 @@ final class GOMO_API_WebMCP
         // <select> first, so its options are available for the description.
         $html = (string) preg_replace_callback('~<select\b([^>]*)>(.*?)</select>~is', static function (array $m) use ($sv) {
             $desc = self::field_description($m[1], $sv, self::first_option($m[2]));
-            return $desc === null ? $m[0] : '<select toolparamdescription="' . self::attr($desc) . '"' . $m[1] . '>' . $m[2] . '</select>';
+            return '<select' . self::added_atts($m[1], $desc) . $m[1] . '>' . $m[2] . '</select>';
         }, $html);
         return (string) preg_replace_callback('~<(input|textarea)\b([^>]*)>~i', static function (array $m) use ($sv, $consent) {
             $type = strtolower(self::get_attr($m[2], 'type') ?? ($m[1] === 'textarea' ? 'textarea' : 'text'));
@@ -166,8 +178,59 @@ final class GOMO_API_WebMCP
                 return $m[0];
             }
             $desc = self::field_description($m[2], $sv, null, $consent);
-            return $desc === null ? $m[0] : '<' . $m[1] . ' toolparamdescription="' . self::attr($desc) . '"' . $m[2] . '>';
+            return '<' . $m[1] . self::added_atts($m[2], $desc) . $m[2] . '>';
         }, $html);
+    }
+
+    /** ' toolparamdescription="…"' and ' required' (for a named aria-required field without it), or ''. */
+    private static function added_atts(string $attrs, ?string $desc): string
+    {
+        $out = $desc === null ? '' : ' toolparamdescription="' . self::attr($desc) . '"';
+        $name = self::get_attr($attrs, 'name');
+        if ($name !== null && $name !== '' && !in_array($name, self::HONEYPOT_NAMES, true)
+            && strtolower((string) self::get_attr($attrs, 'aria-required')) === 'true' && self::get_attr($attrs, 'required') === null) {
+            $out .= ' required';
+        }
+        return $out;
+    }
+
+    /**
+     * Clears consent checkboxes in a form right after an agent fills it, so only the visitor can tick them.
+     * `nowprocket` keeps WP Rocket from delaying the script until the first click (an agent may never click).
+     */
+    public function consent_script(): void
+    {
+        if (!self::$consent_rendered || !self::forms_enabled()) {
+            return;
+        }
+        echo "<script data-nowprocket data-cfasync=\"false\">/* nowprocket: GO MO WebMCP consent guard */\n" . self::consent_js() . "\n</script>\n";
+    }
+
+    public static function consent_js(): string
+    {
+        return <<<'JS'
+(function () {
+  var mc = document.modelContext;
+  if (!mc || typeof mc.addEventListener !== 'function') return;
+  function clear(toolName) {
+    var forms = document.querySelectorAll('form[toolname]');
+    for (var i = 0; i < forms.length; i++) {
+      if (forms[i].getAttribute('toolname') !== toolName) continue;
+      var boxes = forms[i].querySelectorAll('input[type="checkbox"][name^="acceptance-"]');
+      for (var j = 0; j < boxes.length; j++) {
+        if (boxes[j].checked) {
+          boxes[j].checked = false;
+          boxes[j].dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      }
+    }
+  }
+  mc.addEventListener('toolactivated', function (e) {
+    clear(e.toolName);
+    setTimeout(function () { clear(e.toolName); }, 0);
+  });
+})();
+JS;
     }
 
     /**
@@ -190,8 +253,8 @@ final class GOMO_API_WebMCP
         if (strpos($base, 'acceptance-') === 0) {
             $what = $consent[$base] ?? '';
             return ($sv
-                ? 'Samtycke' . ($what !== '' ? " (\u{201C}$what\u{201D})" : '') . '. Kryssa bara i om besökaren uttryckligen har sagt ja; gör det aldrig å besökarens vägnar.'
-                : 'Consent' . ($what !== '' ? " (\u{201C}$what\u{201D})" : '') . '. Tick only if the visitor has explicitly said yes; never tick it on their behalf.');
+                ? 'Samtycke' . ($what !== '' ? " (\u{201C}$what\u{201D})" : '') . '. Lämna tomt: sidan tar bort ett kryss som en agent sätter, så besökaren kryssar i själv om hen vill.'
+                : 'Consent' . ($what !== '' ? " (\u{201C}$what\u{201D})" : '') . '. Leave unticked: the page clears a tick set by an agent, so the visitor ticks it themselves if they agree.');
         }
         $required = strtolower((string) self::get_attr($attrs, 'aria-required')) === 'true' || self::get_attr($attrs, 'required') !== null;
         $suffix = $required ? ($sv ? ' (obligatoriskt)' : ' (required)') : '';

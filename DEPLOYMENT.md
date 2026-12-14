@@ -103,30 +103,48 @@ The test lead goes to **ha@gomogroup.com**, with Reply-To set to the submitter. 
 ### 1b. WebMCP (Chrome origin trial)
 WebMCP lets an AI agent in Chrome use the site's forms as tools. It is an origin trial: Chrome only turns it on for a site that sends a trial token. Until then, PageSpeed lists the three WebMCP audits (form coverage, tools registered, schemas valid) as "Not applicable".
 
-- [ ] **Register for the WebMCP origin trial** at https://developer.chrome.com/origintrials/#/register_trial/4163014905550602241. Use origin `https://www.gomogroup.com` and leave third-party matching off. A GO MO Google account must do this and accept the trial terms.
-- [ ] Paste the token under **Tools → GO MO Agent API → Chrome WebMCP origin-trial token**, or put `define('GOMO_WEBMCP_ORIGIN_TRIAL', '…');` in `wp-config.php`. The plugin keeps only base64 characters.
-- [ ] Keep **Describe Contact Form 7 forms as WebMCP tools** ticked (it is on by default).
-- [ ] **Clear the WP Rocket page cache.** Cached pages don't carry the token or the form labels until they are rebuilt.
-- [ ] Verify. The token tag should be on the page:
+The plugin adds the WebMCP form labels as soon as it is deployed. Without a token they do nothing in ordinary browsers, so the forms can be checked on the live site first. **Leave the token empty until the Chrome check below passes.**
 
-```bash
-curl -s https://www.gomogroup.com/en/ | grep -o '<meta http-equiv="origin-trial"[^>]*>' | cut -c1-80
-```
-
-The footer contact form should carry its tool name:
+**A. Check the forms in Chrome (before any token)**
+- [ ] Keep **Describe Contact Form 7 forms as WebMCP tools** ticked (it is on by default), then **clear the WP Rocket page cache**. Cached pages don't carry the form labels until they are rebuilt.
+- [ ] Check that the footer contact form carries its tool name:
 
 ```bash
 curl -s https://www.gomogroup.com/en/ | grep -o 'toolname="[^"]*"'
 ```
 
 Expect `toolname="contact_gomo_group"`.
-- [ ] In Chrome, install the **Model Context Tool Inspector** extension, open `/en/` and check that `contact_gomo_group` is listed with all six parameters described: five fields, four of them ending in "(required)", plus the spam trap. You can also check locally with `chrome://flags/#enable-webmcp-testing`. Don't submit a form from the inspector unless the ha@ inbox owner has agreed, because submitting sends a real enquiry.
+- [ ] In desktop Chrome, open `chrome://flags/#enable-webmcp-testing`, set it to **Enabled** and relaunch. This turns WebMCP on for every site without a token, in your browser only. Install the **Model Context Tool Inspector** extension.
+- [ ] Open `https://www.gomogroup.com/en/` and check in the inspector:
+  - `contact_gomo_group` is listed with six parameters, each with a description: five fields plus the spam trap;
+  - its schema's `required` list is `your-name`, `your-organization`, `your-subject` and `your-email`;
+  - `/kontakta-oss/` and a service page (for example `/en/services/agentic-web/`) list `contact_gomo_group` and `request_quote` the same way.
+- [ ] Open the careers form (`/en/career-form/`, reached from a job ad):
+  - have the inspector fill `apply_for_job` with `acceptance-689` set to true, **without submitting**;
+  - the consent box must end up **unticked** (the page clears it);
+  - tick and untick it yourself to confirm the visitor can still use it.
+- [ ] Don't submit any form from the inspector. Submitting sends a real enquiry or application, and test enquiries need the ha@ inbox owner's agreement.
+- [ ] Set the flag back to **Default** when done.
+
+If any check fails, untick **Describe Contact Form 7 forms as WebMCP tools** and report what the inspector showed. Don't add a token.
+
+**B. Turn it on for everyone**
+- [ ] **Register for the WebMCP origin trial** at https://developer.chrome.com/origintrials/#/register_trial/4163014905550602241. Use origin `https://www.gomogroup.com` and leave third-party matching off. A GO MO Google account must do this and accept the trial terms.
+- [ ] Paste the token under **Tools → GO MO Agent API → Chrome WebMCP origin-trial token**, or put `define('GOMO_WEBMCP_ORIGIN_TRIAL', '…');` in `wp-config.php`. The plugin keeps only base64 characters. Then clear the WP Rocket page cache again.
+- [ ] Check that the token tag is on the page:
+
+```bash
+curl -s https://www.gomogroup.com/en/ | grep -o '<meta http-equiv="origin-trial"[^>]*>' | cut -c1-80
+```
+
 - [ ] Run PageSpeed Insights again on `https://www.gomogroup.com/` and `/en/`. The three WebMCP audits should now apply. Form coverage and schema validity should pass, and "tools registered" should list the page's form tools.
 
 Notes:
 - **The token expires.** Renew it in the origin-trials console before the expiry date it shows, and paste the new one. When the trial ends, Chrome ignores the tag. Remove the token then, or replace it when WebMCP ships.
 - **PageSpeed may still say "Not applicable"** if its Chrome version isn't in the trial yet. These audits are informative and don't affect any score.
 - **Careers forms:** the CV upload field has no `name` attribute (the drag-and-drop upload add-on sets only `data-name`). It isn't a tool parameter, so the two careers-form pages may show a "parameter missing name" warning, but no error. Adding a name could break the upload add-on, so the plugin leaves it alone.
+- **Required fields:** Contact Form 7 marks required fields only with `aria-required`. The plugin also adds the HTML `required` attribute, which Chrome uses for the tool schema's `required` list. All Contact Form 7 forms have `novalidate`, so browsers still don't block submission and Contact Form 7's own validation and messages are unchanged. No stylesheet on the site targets `:required` or `:invalid` (checked 2026-12-14).
+- **Consent checkbox (careers form):** an agent can set it like any field. The plugin clears it right after an agent fills the form (WebMCP's `toolactivated` event), so it is only ticked if the visitor ticks it. The script carries `nowprocket` so WP Rocket's delayed JavaScript doesn't hold it back until the first click. This covers agents using WebMCP. It can't stop a browser-automation agent that clicks the box like a person.
 - **New forms:** a form created later is still labelled, as `submit_form`. To give it a purpose, add its ID to `FORM_PURPOSES` in `includes/class-webmcp.php` or use the `gomo_api_webmcp_form_purpose` filter.
 
 ### Contact endpoint safeguards
