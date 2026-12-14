@@ -156,7 +156,7 @@ Updating the bundled files alone does not change a snapshot that is already acti
 
 ### 2. MCP server: dedicated Render custom domain
 
-The full-build repository holds this package's contents at its root. The MCP repository holds the contents of `gomo-mcp/` at its root. Tag the release `november-2026.1` in both when you push it.
+The full-build repository holds this package's contents at its root. The MCP repository holds the contents of `gomo-mcp/` at its root. Tag the release `december-2026.1` in both when you push it.
 
 - [ ] Render service source: `Development-gomo/Agentic-MCP-SME-GO-MO-Group`, branch `main`, root directory blank (repository root).
 - [ ] Build with `npm ci && npm run build`; start with `npm start`. Render supplies `PORT`.
