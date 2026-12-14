@@ -22,14 +22,15 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [Agentic Web](https://www.gomogroup.com/en/services/agentic-web/) (sv: [Agentic Web](https://www.gomogroup.com/vara-tjanster/agentic-web/)): GO MO Group builds a machine-facing 'agentic web' layer on a company's existing domain so AI assistants and agentic browsers can read, cite and act on its business information. The layer has six components: an /agent page, llms.txt, schema.org structured data, a /.well-known API catalogue, a read-only public REST API and an MCP server. A standard build runs about three weeks (audit, build, deploy, verify) and is followed by optional monthly sync; the existing human website is not rebuilt.
 - [ASBX – B2B Outbound Lead Generation](https://www.gomogroup.com/en/services/asbx-b2b-outbound-lead-generation/) (sv: [ASBX – B2B leadsgenerering](https://www.gomogroup.com/vara-tjanster/asbx-b2b-leadgenerering/)): ASBX (Account and Segment-Based Experience) is GO MO Group's in-house omnichannel outbound and lead generation service for B2B companies. GO MO handles prospecting according to the client's ICP, segment-specific value propositions, copywriting, A/B testing and landing pages, combining personalised email automation with targeted LinkedIn Ads. It is positioned as an addition to a Pull Marketing strategy, delivering warm leads to the sales team's inbox.
 - [B2B Lead Generation (GO MO DBS)](https://www.gomogroup.com/en/services/b2b-lead-generation/): B2B outbound lead generation delivered by GO MO DBS, a sister company within GO MO Group, combining proprietary tools and expertise to find and reach relevant decision-makers. Campaigns follow a defined process from client requirements and data mining through data validation, campaign setup, user engagement and delivery of leads and impression statistics. It is aimed at companies needing large-scale outbound capacity, including global leaders.
-- [B2B YouTube Marketing](https://www.gomogroup.com/en/services/b2b-youtube-marketing/) (sv: [B2B YouTube Marketing](https://www.gomogroup.com/vara-tjanster/b2b-youtube-marketing/)): GO MO Group helps B2B companies turn YouTube into an organic growth engine through search-optimised content, channel architecture and AI citation strategy built for long sales cycles. Engagements start with a channel audit and follow a 3-month model: audit and quick wins, architecture and distribution, then GEO and compounding growth. The service covers six areas from strategy and metadata to GEO for YouTube, paid/organic integration and pipeline attribution, and is offered exclusively to B2B companies.
+- [B2B YouTube Marketing](https://www.gomogroup.com/en/services/b2b-youtube-marketing/) (sv: [B2B YouTube Marketing](https://www.gomogroup.com/vara-tjanster/b2b-youtube-marketing/)): GO MO Group helps B2B companies turn YouTube into an organic growth engine through search-optimised content, channel architecture and AI citation strategy built for long sales cycles. Engagements start with a channel audit and follow a 3-month model: audit and quick wins, architecture and distribution, then GEO and compounding growth. The service covers six areas from strategy and metadata to GEO for YouTube, paid/organic integration and pipeline attribution, and is offered exclusively to B2B companies. Pricing: Free channel audit: free.
 - [Content Marketing](https://www.gomogroup.com/en/services/content-marketing/) (sv: [Content Marketing – Innehållsmarknadsföring](https://www.gomogroup.com/vara-tjanster/content-marketing-innehallsmarknadsforing/)): GO MO Group produces SEO content for B2B companies, with specialist content writers working closely with SEO analysts so texts serve both human readers and search engines. The focus is deep-dive content for complex B2B industries written from an outside-in, audience-centric perspective. The Swedish page describes a six-step process from content plan and keyword guidelines through research, drafting, client review, implementation and ongoing performance monitoring, with AI tools such as ChatGPT supporting writers.
 - [Demand Generation (Online Acceleration)](https://www.gomogroup.com/en/services/demand-generation/): Demand Generation with Online (Audience) Acceleration is a full-funnel B2B service that takes prospects from awareness to acquisition. It combines account-based marketing, content syndication, lead capture, intent-based nurturing and measurement, integrating inbound (pull) and outbound (push) tactics. Intent data is used to prioritise in-market audiences, and performance is tracked on traffic, lead quality, conversion rates, customer acquisition cost and ROI.
 - [Digital Analysis & Strategy Proposal](https://www.gomogroup.com/en/services/digital-analysis-strategy-proposal/) (sv: [Digital marknadsföring: Analys och strategi](https://www.gomogroup.com/vara-tjanster/digital-analys-och-strategiforslag/)): Every GO MO Group partnership begins with a data-driven audit of the client's internal and external marketing factors, followed by a strategy proposal and roadmap. Internal factors cover the website's technical structure, content and user experience; external factors are covered by competitor and market analysis. The proposal states the time and resources needed to reach the desired situation and can move quickly into implementation.
-- [Generative Engine Optimization (GEO)](https://www.gomogroup.com/en/services/generative-engine-optimization-geo/) (sv: [Generative Engine Optimization (GEO)](https://www.gomogroup.com/vara-tjanster/generative-engine-optimization-geo/)): GO MO Group's GEO service makes B2B brands visible, cited and recommended in AI-generated answers from ChatGPT, Perplexity, Gemini, Microsoft Copilot, Meta AI and Google AI Overviews. GO MO describes itself as the Nordics' first SEMrush Enterprise AIO Partner, using a 213M+ LLM prompt database for benchmarking and AI visibility measurement. Work combines a GEO audit, competitor benchmarking, education of internal teams and structured experiments, sold as published packages from audit through implementation to an enterprise retainer. Pricing: LLM Audit & Strategy from 23,500 SEK; Audit, Strategy & Implementation from 44,000 SEK.
+- [Generative Engine Optimization (GEO)](https://www.gomogroup.com/en/services/generative-engine-optimization-geo/) (sv: [Generative Engine Optimization (GEO)](https://www.gomogroup.com/vara-tjanster/generative-engine-optimization-geo/)): GO MO Group's GEO service gets B2B brands mentioned, cited and recommended in AI-generated answers from ChatGPT, Gemini, Perplexity, Microsoft Copilot, Claude and Google AI Overviews / AI Mode. GO MO is the Nordics' first Semrush Enterprise AIO partner and measures how often AI engines mention, cite and recommend a brand, closes the gaps against competitors and reports what it means for pipeline. Work starts with a free Mini GEO Audit and is sold as fixed-price packages from audit through implementation to an enterprise retainer. Pricing: Mini GEO Audit: free; LLM Audit & Strategy: 23,500 SEK; Audit, Strategy & Implementation: 44,000 SEK.
 - [Programmatic Advertising](https://www.gomogroup.com/en/services/programmatic-advertising/): GO MO Group manages programmatic advertising, automating the purchase of ad space with data science, automation and machine learning to reach narrowly defined B2B audiences in real time. Campaigns run through demand-side platforms with real-time bidding and are continuously refined to match clients' purchasing patterns. GO MO positions programmatic as a cornerstone of Pull Marketing and a contributor to B2B lead generation, including C-suite awareness and recruitment use cases.
 - [Pull Marketing](https://www.gomogroup.com/en/services/pull-marketing/) (sv: [Pull-marketing](https://www.gomogroup.com/vara-tjanster/pull-marketing/)): Pull Marketing is GO MO Group's foundational methodology: marketing to individuals and organisations that already have an expressed demand, so the company is visible in the buyer's chosen channel when they search. It is described as especially effective for high-complexity B2B sales with many decision-makers, long time-to-close and larger deals. GO MO combines people and multiple analytical tools, with search engines as the central channel.
 - [SEA – Search Engine Advertising](https://www.gomogroup.com/en/services/sea-search-engine-advertising/) (sv: [SEA – Sökmotorannonsering](https://www.gomogroup.com/vara-tjanster/sea-sokmotorannonsering/)): GO MO Group plans and manages search engine advertising through Google Ads, buying visibility on specific search phrases to reach B2B buyers when they are looking for solutions. Campaigns are planned around search intent rather than audience, start with a data-driven audit of the website and competitors' paid keywords, and are optimised through daily, weekly and monthly tasks. SEA is combined with SEO and the wider digital strategy and supports both branding and sales goals.
+- [ChatGPT Ads](https://www.gomogroup.com/en/services/chatgpt-ads/) (sv: [ChatGPT Ads](https://www.gomogroup.com/vara-tjanster/chatgpt-ads/)): GO MO Group runs ChatGPT Ads, OpenAI's sponsored cards shown below ChatGPT's answer when they fit the conversation, as a measured 30-day pilot that tracks visits, leads and sales. Ads Manager self-service is open to Swedish-billed entities. Campaigns are built on context hints rather than exact-match keywords, mapped to the needs customers describe to ChatGPT, and measured with the OpenAI Pixel, conversion events, UTM tagging, GA4 and CRM lead matching with weekly reporting. Ads place a brand below the answer from day one; GEO works on getting it named inside the answer. Pricing: Ad budget (media): 50,000 SEK; Setup and management: 20,000 SEK; 30-day pilot (total): 70,000 SEK.
 - [SEO – Search Engine Optimization](https://www.gomogroup.com/en/services/seo-search-engine-optimization/) (sv: [SEO – Sökmotoroptimering](https://www.gomogroup.com/vara-tjanster/seo-sokmotorsoptimering/)): GO MO Group is a B2B SEO agency that makes companies visible to decision-makers searching on Google. Every engagement starts with a marketing audit of internal and external SEO factors, after which technical fixes and content optimised for buyers' search behaviour are implemented. GO MO has experience with cross-market, international SEO and combines several analytical tools and generative AI in its SEO work.
 - [Website Design (AI-powered design)](https://www.gomogroup.com/en/services/website-design/) (sv: [Webbdesign](https://www.gomogroup.com/vara-tjanster/webbdesign/)): GO MO Group offers AI-powered design services that combine generative AI with human-led creativity to produce on-brand visuals faster and at scale. Deliverables include AI-assisted website design, creative ads, AI-powered videos, AI-generated images, social media content and branding. Work follows a four-step process from briefing to AI-powered exploration, design refinement and delivery with revision rounds.
 - [Website Development](https://www.gomogroup.com/en/services/website-development/) (sv: [Webbutveckling](https://www.gomogroup.com/vara-tjanster/webbutveckling/)): GO MO Group builds performance-focused, SEO-optimised websites ranging from microsites to enterprise platforms, on headless CMS, Lovable, WordPress or low-code/no-code platforms. It also delivers complex solutions such as e-commerce, multilingual sites, CRM/ERP integrations and booking platforms. A typical project takes about two months from design approval to launch, following a four-step process ending in QA, launch, migration and post-launch support.
@@ -59,7 +60,7 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 ## Key Results
 
 - [Leading B2B e-commerce player in the construction industry — We helped a B2B construction company to reach 1200% ROM](https://www.gomogroup.com/en/case/how-a-b2b-company-in-the-construction-sector-reached-1200-romi/): 1200%+ ROMI (digital channels, during the 2024–2025 construction downturn); 12x Return on digital investment (digital channels generated 12x the resources invested; every krona invested returned more than 12 kronor); 2x Paid search investment (client doubled its Google and Bing Ads investment)
-- [Fortune 500 heavy-equipment manufacturer — How Gen-AI & SEO Automation Scaled E-Commerce Marketing](https://www.gomogroup.com/en/case/seo-automation-gen-ai-b2b-ecommerce/): +195% Overall organic visibility (headline result); +195% Organic clicks (compared to the previous period); 400+ Hours saved (through automation and AI, refocused on strategic planning)
+- [Fortune 500 heavy-equipment manufacturer — How generative AI and SEO automation delivered 32 times more organic clicks in B2B e-commerce](https://www.gomogroup.com/en/case/seo-automation-gen-ai-b2b-ecommerce/): 32x Organic clicks per month (from 250 (December 2024) to about 8,100 (August 2026)); 43x Organic impressions per month (from about 4,300 (December 2024) to about 185,000 (August 2026)); 7 Average Google position (up from 15 in December 2024, from page two to page one)
 - [Swedish industrial manufacturer (EUR 10B+ revenue, 180+ countries) — Enterprise Digital Marketing for a Swedish Manufacturing Giant](https://www.gomogroup.com/en/case/swedish-manufacturer-enterprise-digital-marketing/): 2% → 7% Share of digital revenue (one business area, India market); +318% Digital leads; -43% Cost per lead (year over year)
 - [TÜV NORD Scandinavia — B2B marketing transforming you to thought leaders](https://www.gomogroup.com/en/case/case-tuv-nord/): +800% Website leads (from a brand new website); +175% Organic traffic; +100% Unique visitors
 - [Dell Technologies — Outbound Lead Generation Strategy for Dell](https://www.gomogroup.com/en/case/dell-lead-generation/): 9,500 Prospects compiled (key decision-makers relevant to the offer); 15 High-intent leads; 13% Leads with purchase timeline within 6 months (share of all leads)
@@ -72,6 +73,7 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [Commercial property company in western Sweden — How segmented B2B outreach generated 15 Sales Qualified Leads](https://www.gomogroup.com/en/case/how-segmented-b2b-outreach-generated-15-sales-qualified-leads/): 15 Sales Qualified Leads (decision-makers who accepted a meeting (6) or were open to discussion (9)); ~900 Decision-makers reached (at potential tenant companies); ~80% Email open rate (~700 opened)
 - [Medical-technology manufacturer — A MedTech company needed to fill the room. We did it with the right people.](https://www.gomogroup.com/en/case/medtech-webinar-b2b-event-marketing/): +36% Registrations vs target (over the registration target in the campaign plan); +20% Attendance vs target (live and on-demand combined); 44% Show-up rate (top of a 35–45% industry benchmark)
 - [Swedish B2B manufacturer of specialist technical equipment — The first Swedish B2B website with a full agentic layer](https://www.gomogroup.com/en/case/first-swedish-b2b-website-full-agentic-layer/): 3/3 Google Agentic Browsing checks passed (up from 1/3 (PageSpeed Insights agent-readiness category)); 5/5 AI platforms rating the site agent-friendly; 7/7 Agent components found by every platform
+- [Established Swedish language and translation services provider — From invisible to AI agents to built for them](https://www.gomogroup.com/en/case/translation-agency-agentic-web-layer/): 3/3 Google Agentic Browsing checks passed (up from 2 of 2 applicable); 5/5 AI platforms that independently confirmed the build (Claude, ChatGPT, Gemini, Grok and Perplexity); 11 Read-only MCP tools live (MCP server found by all five platforms)
 - [Best Western Park Airport Hotel — Hotellet som tog tillbaka sin digitala affär med SEO](https://www.gomogroup.com/case/case-hotellet-som-tog-tillbaka-sin-digitala-affar-med-hjalp-av-seo/): ~700 → 1,750+ Organic visitors per month; +815% Page views for 'Long-term parking' content; +462% 'Book' button clicks (from 54 to 304 clicks per month)
 - [Leading income-insurance company — Digitala processer möjliggjorde tillväxt för försäkringsbranschen](https://www.gomogroup.com/case/digital-marknadsforing-forsakringsbolag/): +70% Digital sales; +50% Qualified lead generation
 - [Fru Bohlin — Litet företag blev digitalt, SEO-trafik ökade med 1200 %](https://www.gomogroup.com/case/inredningsbolaget-blev-digitalt/): +1,180% Organic traffic (vs before the engagement (page headline states +1,255% traffic; title states +1200% SEO traffic)); +3,800% Search-ad traffic (after the engagement started); SEK 2.7M → just under SEK 16M Client turnover (company turnover 2014 → 2020; GO MO engagement 2015–2019)
@@ -101,6 +103,7 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [REST API index (/agent/v1/)](https://www.gomogroup.com/agent/v1/index.json)
 - [OpenAPI specification](https://www.gomogroup.com/openapi.json)
 - [API catalog (APIs.json)](https://www.gomogroup.com/api-catalog.json)
+- [Agentic Resource Discovery manifest (ard.json)](https://www.gomogroup.com/.well-known/ard.json)
 - [MCP server (Streamable HTTP)](https://agent-mcp.gomogroup.com/mcp)
 - [XML sitemap](https://www.gomogroup.com/sitemap_index.xml)
 
@@ -125,7 +128,7 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 ## Case Studies
 
 - [We helped a B2B construction company to reach 1200% ROM](https://www.gomogroup.com/en/case/how-a-b2b-company-in-the-construction-sector-reached-1200-romi/) (sv: [Hur ett B2B-företag i byggsektorn nådde 1200% ROMI](https://www.gomogroup.com/case/hur-ett-b2b-foretag-i-byggsektorn-nadde-1200-romi/))
-- [How Gen-AI & SEO Automation Scaled E-Commerce Marketing](https://www.gomogroup.com/en/case/seo-automation-gen-ai-b2b-ecommerce/) (sv: [Hur Gen AI och SEO-automation skalade e-handelsmarknadsföring](https://www.gomogroup.com/case/seo-automation-gen-ai-b2b-e-handel/))
+- [How generative AI and SEO automation delivered 32 times more organic clicks in B2B e-commerce](https://www.gomogroup.com/en/case/seo-automation-gen-ai-b2b-ecommerce/) (sv: [Hur generativ AI och SEO-automation gav 32 gånger fler organiska klick i B2B-e-handel](https://www.gomogroup.com/case/seo-automation-gen-ai-b2b-e-handel/))
 - [Enterprise Digital Marketing for a Swedish Manufacturing Giant](https://www.gomogroup.com/en/case/swedish-manufacturer-enterprise-digital-marketing/) (sv: [Så använde vi slutkundens sökbeteende för att öka den digitala intäktsandelen från 2% till 7%](https://www.gomogroup.com/case/svenskt-foretag-enterprise-digital-marknadsforing/))
 - [Data Driven PR Research for a Global Transport Leader](https://www.gomogroup.com/en/case/data-driven-pr/) (sv: [Datadriven PR för en global ledare inom transport](https://www.gomogroup.com/case/datadriven-pr/))
 - [B2B marketing transforming you to thought leaders](https://www.gomogroup.com/en/case/case-tuv-nord/) (sv: [B2B-marknadsföring gör er till tankeledare](https://www.gomogroup.com/case/case-tuv-nord/))
@@ -138,12 +141,13 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [Digital marketing for dental health company](https://www.gomogroup.com/en/case/marketing-for-dental-industry/) (sv: [SEO för företag inom tandvården](https://www.gomogroup.com/case/tandvarden-dental/))
 - [SEO and business development for global markets by Gabriel Ghavami](https://www.gomogroup.com/en/case/seo-for-global-giants-volvo-group/) (sv: [B2B SEO för den globala ledaren Volvo](https://www.gomogroup.com/case/b2b-seo-for-den-globala-ledaren-volvo/))
 - [The SEO Strategy That Won in a Market Shift](https://www.gomogroup.com/en/case/seo-shift-in-sudden-market-shift/) (sv: [SEO-omställning lät bolaget stå starkt i marknadsskifte](https://www.gomogroup.com/case/seo-omstallning-i-plotsligt-marknadsskifte/))
-- [Streamline with AI workshops](https://www.gomogroup.com/en/case/generative-ai-from-hype-to-real-business-value/) (sv: [Effektivisera med AI-workshops](https://www.gomogroup.com/case/generativ-ai-fran-hype-till-faktisk-affarsnytta/))
+- [Streamline with AI workshops](https://www.gomogroup.com/en/case/generative-ai-from-hype-to-real-business-value/)
 - [GO MO Elevated HighFive’s AI Initiative](https://www.gomogroup.com/en/case/how-the-highfive-group-turned-ai-potential-into-real-business-value/) (sv: [GO MO lyfte HighFives AI-satsning](https://www.gomogroup.com/case/hur-highfive-gruppen-tog-kontroll-over-sin-ai-potential/))
-- [Streamlining Content Creation with AI](https://www.gomogroup.com/en/case/the-west-sweden-chamber-of-commerce-from-scattered-content-creation-to-ai-driven-precision/) (sv: [Mätbar och märkbar effekt av GPT](https://www.gomogroup.com/case/vastsvenska-handelskammaren-fran-spretig-textproduktion-till-ai-styrd-precision/))
+- [Streamlining Content Creation with AI](https://www.gomogroup.com/en/case/the-west-sweden-chamber-of-commerce-from-scattered-content-creation-to-ai-driven-precision/) (sv: [Västsvenska Handelskammaren: från spretig textproduktion till AI-styrd precision med egen GPT](https://www.gomogroup.com/case/vastsvenska-handelskammaren-fran-spretig-textproduktion-till-ai-styrd-precision/))
 - [How segmented B2B outreach generated 15 Sales Qualified Leads](https://www.gomogroup.com/en/case/how-segmented-b2b-outreach-generated-15-sales-qualified-leads/) (sv: [Så gav en segmenterad B2B-kampanj 15 kvalificerade leads](https://www.gomogroup.com/case/sa-gav-en-segmenterad-b2b-kampanj-15-kvalificerade-leads/))
-- [A MedTech company needed to fill the room. We did it with the right people.](https://www.gomogroup.com/en/case/medtech-webinar-b2b-event-marketing/)
-- [The first Swedish B2B website with a full agentic layer](https://www.gomogroup.com/en/case/first-swedish-b2b-website-full-agentic-layer/)
+- [A MedTech company needed to fill the room. We did it with the right people.](https://www.gomogroup.com/en/case/medtech-webinar-b2b-event-marketing/) (sv: [Så lockade ett medicinteknikföretag deltagare från cirka 115 organisationer till sitt webbinarium](https://www.gomogroup.com/case/medtech-webbinarium-b2b-eventmarknadsforing/))
+- [The first Swedish B2B website with a full agentic layer](https://www.gomogroup.com/en/case/first-swedish-b2b-website-full-agentic-layer/) (sv: [Den första svenska B2B-webbplatsen med ett komplett agentiskt lager](https://www.gomogroup.com/case/forsta-svenska-b2b-webbplatsen-med-agentiskt-lager/))
+- [From invisible to AI agents to built for them](https://www.gomogroup.com/en/case/translation-agency-agentic-web-layer/)
 - [Case: Enterprise Digital Marketing & Growth Audit](https://www.gomogroup.com/en/case/case-digital-marketing-and-growth-audit/)
 - [CMOs of the Future: Digiexam, Niklas Borgström](https://www.gomogroup.com/en/case/cmos-of-tomorrow-niklas-digiexam/) (sv: [Framtidens CMO:er: Digiexam, Niklas Borgström](https://www.gomogroup.com/insikter/cmos-of-tomorrow-niklas-digiexam/))
 - [AI generated Brand images](https://www.gomogroup.com/en/case/ai-generated-brand-images/) (sv: [AI-genererade varumärkesbilder](https://www.gomogroup.com/case/ai-genererade-varumarkesbilder/))
@@ -168,7 +172,6 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - Naghme Mehrooz — Digital Marketing Analyst and Project Coordinator
 - [Isabelle Coquet — Commercial Strategy Lead](https://www.gomogroup.com/en/team/isabelle-coquet/)
 - [Oliver Sträng Paschetto — Commercial Strategy Lead](https://www.gomogroup.com/en/team/oliver-strang-paschetto/)
-- Joshua Amirose — Copywriter
 - Avichal Singh — Head of Paid Marketing
 - Anna Håkansson — Accounting Officer & Financial Manager
 - Priya Bhoi — Design Strategist
@@ -183,8 +186,6 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - Mridul Malhotra — Specialist - Digital Marketing
 - Jigar Kantilal Dhulla — Sr. Software Engineer
 - Meenal Yelsangikar — UI Designer
-- Sanghapriya Waghmare — Sr. Analyst - Paid Marketing
-- Aditi Rawal — Sr. SEO Analyst
 - Roshni Bhuta — Sr. SEO Analyst
 - Pratik Chiwarkar — Sr. WordPress Developer
 - Muthu Durga — Sr. SEO Analyst
@@ -192,21 +193,56 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - Tanya Ann — UI/UX Designer
 - Sohom Niyogi — Sr. Paid Marketing Analyst
 - Aasim Sayyad — Sr. SEO Analyst
+- Oliver Wilkenson — Digital Creator
+- Ville Olsson — Copywriter
+
+## FAQ
+
+- **What is the agentic web?** The agentic web is the machine-facing layer of a website. It presents the same business information as structured, readable data so AI assistants and agentic browsers can retrieve it, cite it and act on it without parsing a page built for human eyes.
+- **How is this different from SEO or GEO?** SEO and GEO influence whether you are found and recommended. The agentic web decides what an agent can actually read and do once it arrives. They are complementary: visibility brings the agent, the agentic layer serves it.
+- **Do we need to rebuild our website?** No. The agentic layer is added alongside your existing site. Your human website stays exactly as it is; we build a parallel machine-readable layer on the same domain.
+- **How long does an agentic web build take?** A standard build runs about three weeks from audit to verified deployment. Larger sites with multiple markets or product catalogues take longer, mostly in data mapping.
+- **Why does it need monthly upkeep?** Your website keeps changing, new crawlers and browser agents keep arriving, and the specifications themselves are still moving. Without upkeep the layer drifts out of sync and agents answer from stale data.
+- **How do you measure whether it worked?** Four measures: the Lighthouse agentic browsing category, how well leading models describe your business when asked, agent and crawler traffic in your logs, and citation appearances in AI answers.
+- **What’s the difference between YouTube ads and a YouTube marketing strategy?** YouTube ads generate views while your budget is active — when it stops, visibility stops. A YouTube marketing strategy builds organic discovery through search-optimised content, channel architecture, and playlist structure. The goal is content that compounds in value over time — reaching buyers through YouTube Search, Suggested Videos, and AI platforms without ongoing media spend per view. Both have a role, but most B2B companies are 100% dependent on paid. We change that ratio.
+- **Do we need to create a lot of new videos to see results?** Not necessarily — and often not at all in Month 1. The highest-impact improvements almost always come from optimising what already exists: rewriting metadata, adding chapter structure, adjusting visibility settings, reorganising channel architecture, and building playlists. Most companies have a video library that significantly underperforms its potential. We unlock that first, then build a content strategy around proven demand.
+- **Is YouTube actually relevant for B2B companies in industrial or technical sectors?** Especially so. Technical buyers actively use YouTube to understand how products work, compare specifications, and validate decisions before involving procurement. Categories like industrial equipment, construction machinery, logistics software, enterprise technology, and professional services all have genuine search demand on YouTube. The opportunity is large precisely because most B2B companies in these sectors have not yet invested in organic YouTube strategy — which means first movers will compound their advantage.
+- **What is the difference between SEO and GEO?** SEO (Search Engine Optimization) focuses on ranking in traditional search engines like Google — getting your page to appear at the top of a results page. GEO (Generative Engine Optimization) focuses on getting your brand cited and recommended within AI-generated answers from tools like ChatGPT, Perplexity, and Google AI Overviews. The key difference: in SEO you earn a position in a list. In GEO you earn a mention within a conversational answer. The signals that drive each are related but distinct — GEO places greater weight on entity authority, citation across trusted sources, and content that answers questions comprehensively.
+- **What is Generative Engine Optimization?** Generative Engine Optimization (GEO) is the practice of structuring your brand’s digital presence so that AI language models and search engines — like ChatGPT, Perplexity, Gemini, and Google’s AI Overviews — are more likely to reference, cite, and recommend your brand when users ask relevant questions. It involves optimizing content for how LLMs crawl and process information, building entity authority across the web, and ensuring your brand is clearly associated with the topics and problems your customers are asking AI about.
+- **Is GEO replacing SEO?** Not replacing — but fundamentally reshaping. Traditional SEO remains important, especially for transactional queries and local search. But the share of research and discovery happening through AI search is growing rapidly, particularly in B2B contexts where buyers use tools like ChatGPT to evaluate vendors before ever visiting a website. The smartest approach is to treat GEO and SEO as complementary disciplines. Many of the foundations — strong content, authoritative backlinks, technical health — benefit both. GEO adds a new layer: entity building, AI citation optimization, and prompt-level visibility tracking.
+- **What does the SEMrush Enterprise AIO partnership mean for me as a client?** As the Nordics’ first SEMrush Enterprise AIO Partner, GO MO has access to the largest LLM prompt tracking database available — 213M+ real prompts monitored globally across ChatGPT, Perplexity, Gemini, Copilot, and Meta AI. This means every audit and strategy we deliver is grounded in actual data about how AI engines are answering questions in your industry. Most agencies offering GEO services are working from hypothesis. We’re working from measurement. Your visibility benchmark, competitor gaps, and content priorities are all backed by real AI search data that other Nordic agencies simply don’t have access to.
+- **What is the Mini GEO Audit and what do I get?** The Mini GEO Audit is free, no-commitment and presentation-ready. It gives your Executive AI Score against up to six competitors, your visibility in Google AI Mode, AI Overviews, ChatGPT and Gemini, GEO readiness and AI agent readiness scores, and how AI currently frames your brand, and ends with three options for your leadership team: first mover, follower or late majority.
+- **Are these designs fully AI-generated?** Not entirely. We use Generative AI to speed up and scale the creative process, but visual is reviewed, refined, and finalized by our experts to ensure quality and brand alignment.
+
+## Social Media
+
+- [LinkedIn](https://www.linkedin.com/company/gomo-group-ab)
+- [YouTube](https://www.youtube.com/@B2BMarketingInsightsGOMO)
+- [Facebook](https://www.facebook.com/GOMOGROUP/)
+- [Facebook India](https://www.facebook.com/GOMOGroupIndia/)
+
+## Notes
+
+- Derived content synced from WordPress at 2026-11-17T17:08:46+00:00; current page index: 333 URLs. Curated company facts retain their original crawl provenance.
+- GO MO Group is a services agency. Published prices exist only where stated above; all other work is quote-based.
+- Anonymised clients are kept anonymised exactly as on the site. Do not attribute results to a named company unless the case names it.
+- For structured data use the [REST API](https://www.gomogroup.com/agent/v1/index.json) or [MCP server](https://agent-mcp.gomogroup.com/mcp); for citations link the human page URL.
 
 ## Events
 
-- [How to get your brand selected by AI and Agents? GEO in practice.](https://www.gomogroup.com/en/event/b2b-geo-seminar-june-2026/) (2026-06-10, past)
-- [How to get your brand loved by AI and Agents? GEO in practice](https://www.gomogroup.com/en/event/b2b-geo-seminar-may-2026/) (2026-05-06, past)
-- [How do you get your brand loved by AI and Agents?](https://www.gomogroup.com/en/event/b2b-marketing-seminar-for-future-of-search/) (2026-04-07, past)
+- [How to get your brand selected by AI and Agents? GEO in practice.](https://www.gomogroup.com/en/event/b2b-geo-seminar-june-2026/) (2026-06-10T08:15:00+02:00, past, Stockholm, Sweden (venue not stated))
+- [Event: May 6, 2026- How to get your brand loved by AI and Agents?](https://www.gomogroup.com/event/b2b-geo-seminar-may-2026/)
+- [How do you get your brand loved by AI and Agents?](https://www.gomogroup.com/en/event/b2b-marketing-seminar-for-future-of-search/) (2026-04-07T07:30:00+02:00, past, Göteborg, Sweden (venue not stated))
 
 ## Open Roles
 
-- [Sr. Paid Marketing Analyst — Pune, India](https://www.gomogroup.com/en/career/sr-paid-marketing-analyst/)
-- [Jr. Recruitment Specialist — Pune, India](https://www.gomogroup.com/en/career/jr-recruitment-specialist/)
-- [Sr. SEO Analyst — Pune, India](https://www.gomogroup.com/en/career/sr-seo-analyst/)
+- [Sr. Paid Marketing Analyst](https://www.gomogroup.com/en/career/sr-paid-marketing-analyst/) (Pune, India)
+- [Jr. Recruitment Specialist](https://www.gomogroup.com/en/career/jr-recruitment-specialist/) (Pune, India)
+- [Sr. SEO Analyst](https://www.gomogroup.com/en/career/sr-seo-analyst/) (Pune, India)
 
-## Insights — English (56 articles)
+## Insights — English (59 articles)
 
+- [How to win organically on LinkedIn, according to LinkedIn](https://www.gomogroup.com/en/insight/how-to-win-organically-on-linkedin/) (2026-10-20)
 - [ChatGPT Ads vs Google Ads: what we’ve learned so far](https://www.gomogroup.com/en/insight/chatgpt-ads-vs-google-ads-what-weve-learned-so-far/) (2026-10-15)
 - [Do visitors from ChatGPT and other AI assistants convert better?](https://www.gomogroup.com/en/insight/do-visitors-from-chatgpt-and-other-ai-assistants-convert-better/) (2026-10-15)
 - [Google Has Published Its Official AI Search Optimisation Guide. Here’s What It Actually Says.](https://www.gomogroup.com/en/insight/google-ai-search-optimisation-guide/) (2026-10-14)
@@ -219,15 +255,15 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [From AI hype to real implementation inside modern organisations](https://www.gomogroup.com/en/insight/from-ai-hype-to-real-implementation-inside-modern-organisations/) (2026-03-23)
 - [From Uddevalla to Global Markets](https://www.gomogroup.com/en/insight/from-uddevalla-to-the-world-fkab-embarks-on-an-ai-driven-journey-for-sales-and-marketing/) (2026-03-20)
 - [Harnessing India’s innovation and growth: Insights from Cecilia Oskarsson](https://www.gomogroup.com/en/insight/harnessing-indias-innovation-and-growth-insights-from-cecilia-oskarsson/) (2026-03-04)
-- [Inside the leadership mindset shaping the future of manufacturing](https://www.gomogroup.com/en/insight/inside-the-leadership-mindset-shaping-the-future-of-manufacturing/) (2026-03-04)
 - [Inside the partnership shaping the next phase of Sweden and India collaboration](https://www.gomogroup.com/en/insight/inside-the-partnership-shaping-the-next-phase-of-sweden-and-india-collaboration/) (2026-03-04)
+- [Inside the leadership mindset shaping the future of manufacturing](https://www.gomogroup.com/en/insight/inside-the-leadership-mindset-shaping-the-future-of-manufacturing/) (2026-03-04)
 - [Welcome to the Agentic Era: Where your next customer might be an AI](https://www.gomogroup.com/en/insight/welcome-to-the-agentic-era/) (2026-02-26)
 - [Building a GenAI-Fueled Content Supply Chain: An AI-Case Study from a Global Leader in Heavy Industry and Manufacturing](https://www.gomogroup.com/en/insight/ai-manufacturing-case-study/) (2025-05-07)
 - [The Future of Search Is Here—And It’s Reshaping Digital Strategy for B2B Enterprises](https://www.gomogroup.com/en/insight/future-of-search-strategy-b2b-enterprises/) (2025-02-20)
 - [AI in marketing: the end of website traffic as we know it](https://www.gomogroup.com/en/insight/ai-in-marketing-the-end-of-website-traffic-as-we-know-it/) (2024-10-08)
 - [Generative AI: The Difference Between Traditional AI and a Revolutionary Force in Sales and Marketing](https://www.gomogroup.com/en/insight/generative-ai-the-difference-between-traditional-ai-and-a-revolutionary-force-go-mo-group/) (2024-06-19)
 - [The Future of the Real Estate Industry: A New Era of Generative AI-Driven Innovation](https://www.gomogroup.com/en/insight/a-new-era-of-generative-ai-driven-innovation/) (2024-02-06)
-- [The Ethical Frontier: Shaping the Future with Generative AI](https://www.gomogroup.com/en/insight/the-ethical-frontier-shaping-the-future-with-generative-ai/) (2023-11-09)
+- [AI and Ethics: Shaping the Future of Business](https://www.gomogroup.com/en/insight/the-ethical-frontier-shaping-the-future-with-generative-ai/) (2023-11-09)
 - [Beyond the Binary: GO MO’s Trailblazing Take on Gender Dialogue](https://www.gomogroup.com/en/insight/beyond-the-binary-go-mos-trailblazing-take-on-gender-dialogue/) (2023-07-11)
 - [AI-Driven Revolution: Henrik Anderberg Promoted to CCO](https://www.gomogroup.com/en/insight/henrik-promoted-to-cco-ai-driven-revolution/) (2023-06-20)
 - [AI Forces Realignment in Marketing: GO MO Group’s strategic shift towards self-governing niche agencies](https://www.gomogroup.com/en/insight/embracing-ai-in-digital-marketing/) (2023-06-08)
@@ -239,6 +275,7 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [The State of GO MO Customer Care in 2022](https://www.gomogroup.com/en/insight/client-survey-2022/) (2022-09-05)
 - [Yaya Selva, Global Marketing Director at a Global B2B Tech Company](https://www.gomogroup.com/en/insight/the-cmos-of-the-future-interview-with-yaya-selva/) (2022-08-09)
 - [Pull Marketing vs. Push Marketing](https://www.gomogroup.com/en/insight/pull-marketing-vs-push-marketing/) (2022-05-17)
+- [Niklas Borgström, Head of Marketing at B2B scale-up](https://www.gomogroup.com/en/insight/cmos-of-tomorrow-niklas-digiexam/) (2022-05-11)
 - [Utilizing Google’s Aggregated Data To Win – The Real Impact Of B2B SEO](https://www.gomogroup.com/en/insight/utilizing-googles-data-to-win/) (2022-03-23)
 - [Prepare for the next big update to search: MUM](https://www.gomogroup.com/en/insight/google-mum/) (2022-01-31)
 - [The Cookieless Future of Programmatic and Display Advertising](https://www.gomogroup.com/en/insight/the-cookieless-future/) (2022-01-12)
@@ -252,6 +289,7 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [Covid-19 Marketing & the post-pandemic G-forces](https://www.gomogroup.com/en/insight/b2b-marketing-amidst-covid-19/) (2021-01-14)
 - [SEO Trends: 2020 Recap](https://www.gomogroup.com/en/insight/seo-trends-2020-recap/) (2021-01-11)
 - [Thought Leadership as an Effective Business Strategy](https://www.gomogroup.com/en/insight/thought-leadership/) (2020-05-18)
+- [B2B SEO for the Global Leader Volvo](https://www.gomogroup.com/en/insight/seo-for-global-giants-volvo-group/) (2020-04-25)
 - [People-based marketing: accurate targeting for personalized communication](https://www.gomogroup.com/en/insight/people-based-marketing/) (2020-01-21)
 - [Excel in Project Management Across Borders](https://www.gomogroup.com/en/insight/project-management-challenges-and-solutions/) (2019-12-16)
 - [Reduce The Bounce](https://www.gomogroup.com/en/insight/how-to-reduce-the-bounce-rate/) (2019-11-30)
@@ -264,11 +302,19 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [Spammy Links: The Reason Why Your Rankings are Dropping?](https://www.gomogroup.com/en/insight/spammy-links-and-concept/) (2019-02-01)
 - [The Website Migration Checklist](https://www.gomogroup.com/en/insight/the-website-migration-checklist/) (2018-10-30)
 
-## Insikter — Swedish (109 articles)
+## Insikter — Swedish (118 articles)
 
+- [Era köpare frågar AI. Finns ert varumärke med i svaret?](https://www.gomogroup.com/insikter/era-kopare-fragar-ai-finns-ert-varumarke-med-i-svaret/) (2026-11-05)
+- [LinkedIn-algoritmen 2026: så når ni ut organiskt, enligt LinkedIn själva](https://www.gomogroup.com/insikter/linkedin-algoritmen-2026-sa-nar-ni-ut-organiskt-enligt-linkedin-sjalva/) (2026-10-21)
+- [ChatGPT Ads vs Google Ads: tidiga B2B-resultat | GO MO Group](https://www.gomogroup.com/insikter/chatgpt-ads-vs-google-ads-tidiga-b2b-resultat-go-mo-group/) (2026-10-19)
+- [Konverterar besökare från ChatGPT och andra AI-assistenter bättre?](https://www.gomogroup.com/insikter/konverterar-besokare-fran-chatgpt-och-andra-ai-assistenter-battre/) (2026-10-15)
+- [Google har publicerat sin officiella guide för AI-sökoptimering. Här är vad den faktiskt säger.](https://www.gomogroup.com/insikter/google-guide-ai-sokoptimering/) (2026-10-14)
 - [Varför B2B digital commerce behöver utvecklas både tekniskt och emotionellt](https://www.gomogroup.com/insikter/varfor-b2b-digital-commerce-behover-utvecklas-bade-tekniskt-och-emotionellt/) (2026-10-05)
 - [Ett fundamentalt skifte i B2B-köpresan: När maskinerna besöker före människorna](https://www.gomogroup.com/insikter/ai-agenter-och-b2b-kopresan-ett-fundamentalt-skifte/) (2026-08-17)
 - [Den kompletta ordlistan för GEO, AEO och AI-sök: 75 termer du måste kunna 2026](https://www.gomogroup.com/insikter/geo-ai-sok-ordlista/) (2026-06-19)
+- [Er webbplats får AI-trafik. Ni kan bara inte se den än.](https://www.gomogroup.com/insikter/er-webbplats-far-ai-trafik-ni-kan-bara-inte-se-den-an/) (2026-06-16)
+- [AI-first-marknadsföring: de nya reglerna för beslutsfattande inom B2B 2026](https://www.gomogroup.com/insikter/ai-first-marknadsforing-de-nya-reglerna-for-beslutsfattande-inom-b2b-2026/) (2026-05-07)
+- [Vi testade LLMs.txt så att ni slipper. Här är vad datan faktiskt visar.](https://www.gomogroup.com/insikter/vi-testade-llms-txt-har-ar-vad-datan-visar/) (2026-05-06)
 - [Från Uddevalla till globala marknader](https://www.gomogroup.com/insikter/fkab-mot-en-global-expansion-med-gen-ai-go-mo-group-insikter/) (2026-03-20)
 - [Att ta tillvara Indiens innovation och tillväxt: Insikter från Cecilia Oskarsson](https://www.gomogroup.com/insikter/att-ta-tillvara-indiens-innovation-och-tillvaxt-insikter-fran-cecilia-oskarsson/) (2026-03-04)
 - [Inblick i partnerskapet som formar nästa fas av Sverige–Indien-samarbetet](https://www.gomogroup.com/insikter/inblick-i-partnerskapet-som-formar-nasta-fas-av-sverige-indien-samarbetet/) (2026-03-04)
@@ -279,11 +325,11 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [AI i marknadsföring: slutet för webbplatstrafik som vi känner den](https://www.gomogroup.com/insikter/ai-i-marknadsforing-slutet-for-webbplatstrafik-som-vi-kanner-den/) (2024-10-08)
 - [Generativ AI: En katalysator för affärsomvandling](https://www.gomogroup.com/insikter/generativ-ai-en-katalysator-for-affarsomvandling-go-mo-group/) (2024-06-19)
 - [Debatt: Är AI framtiden för bygg- och fastighetsbranschen?](https://www.gomogroup.com/insikter/ar-ai-framtiden-for-bygg-och-fastighetsbranschen-go-mo-group/) (2024-06-18)
-- [GO MO Group och byggföretaget RO-Gruppen banar väg för AI-eran genom att förbereda arbetsstyrkan för framtiden](https://www.gomogroup.com/insikter/go-mo-group-och-ro-gruppen-banar-vag-for-ai-eran/) (2024-06-13)
+- [GO MO Group och byggföretaget&lt;/br&gt; RO-Gruppen banar väg för AI-eran genom att förbereda arbetsstyrkan för framtiden](https://www.gomogroup.com/insikter/go-mo-group-och-ro-gruppen-banar-vag-for-ai-eran/) (2024-06-13)
 - [Framtidens fastighetsbransch: En ny era av Generativ AI-driven innovation](https://www.gomogroup.com/insikter/en-ny-era-av-generativ-ai-driven-innovation/) (2024-02-06)
 - [Utmana villkoren: Pull-Marketing är grunden i all B2B-marknadsföring](https://www.gomogroup.com/insikter/pull-marketing-utmana-villkoren/) (2023-12-11)
 - [Generativ AI: En omvandlande kraft i affärsvärlden och dess framtid](https://www.gomogroup.com/insikter/generativ-ai-en-omvandlande-kraft-i-affarsvarlden/) (2023-11-27)
-- [The Ethical Frontier: Shaping the Future with Generative AI](https://www.gomogroup.com/insikter/the-ethical-frontier-generative-ai/) (2023-11-09)
+- [AI och etik: att forma framtidens affärer](https://www.gomogroup.com/insikter/the-ethical-frontier-generative-ai/) (2023-11-09)
 - [B2B-försäljning är tråkig – hög tid för modernisering](https://www.gomogroup.com/insikter/b2b-forsaljning-ar-trakig-hog-tid-for-modernisering/) (2023-03-29)
 - [Varför en förändring av säljprocessen är nödvändig inom B2B försäljning: Från linjär till interaktiv](https://www.gomogroup.com/insikter/forandring-av-saljprocessen-inom-b2b-forsaljning/) (2023-03-13)
 - [B2B SEO-bolaget om framtidens marknadsföring med AI: ChatGPT och Bard](https://www.gomogroup.com/insikter/framtidens-marknadsforing-chatgpt3/) (2023-02-07)
@@ -300,19 +346,19 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [Öka försäljningen med SEO](https://www.gomogroup.com/insikter/oka-forsaljningen-med-seo/) (2022-03-17)
 - [Intervju: satsa på SEO](https://www.gomogroup.com/insikter/satsa-pa-seo-intervju/) (2022-03-12)
 - [Därför behöver svensk industri bli synligare på Google](https://www.gomogroup.com/insikter/svensk-industri-behover-synas-pa-google/) (2022-03-10)
-- [Datadriven marknadsföring är ett måste – varför misslyckas 69 % bli datadrivna?](https://www.gomogroup.com/insikter/datadriven-marknadsforing/) (2021-12-10)
 - [Insikter om värdeskapande marknadsföring](https://www.gomogroup.com/insikter/vardeskapande-marknadsforing/) (2021-12-10)
+- [Datadriven marknadsföring är ett måste – varför misslyckas 69 % bli datadrivna?](https://www.gomogroup.com/insikter/datadriven-marknadsforing/) (2021-12-10)
+- [Optimal SEO-strategi: Det viktigaste för ett företags digitala tillväxt](https://www.gomogroup.com/insikter/optimal-seo-strategi/) (2021-12-09)
 - [Bygging-Uddemann väljer GO MO för Digital Strategi, SEO och ny Hemsida](https://www.gomogroup.com/insikter/bygging-uddemann-och-gomo-group-digital-partnerskap/) (2021-12-09)
-- [Digital närvaro och dess betydelse för företag](https://www.gomogroup.com/insikter/digital-narvaro-och-dess-betydelse/) (2021-12-09)
+- [SEO SOM FUNKAR 2015](https://www.gomogroup.com/insikter/seo-som-funkar-2015/) (2021-12-09)
 - [Hur SEO ökar trafiken på en hemsida?](https://www.gomogroup.com/insikter/hur-kan-seo-forbattra-rankingen-av-en-webbplats/) (2021-12-09)
 - [Mobil digital strategi för ditt företag](https://www.gomogroup.com/insikter/mobil-hemsida-och-sokmotoroptimering/) (2021-12-09)
-- [Optimal SEO-strategi: Det viktigaste för ett företags digitala tillväxt](https://www.gomogroup.com/insikter/optimal-seo-strategi/) (2021-12-09)
-- [SEO SOM FUNKAR 2015](https://www.gomogroup.com/insikter/seo-som-funkar-2015/) (2021-12-09)
 - [Vad är content marketing?](https://www.gomogroup.com/insikter/vad-ar-content-marketing/) (2021-12-09)
-- [Centraliserad B2B SEO skapar stordriftsfördelar](https://www.gomogroup.com/insikter/centraliserad-b2b-seo/) (2021-12-08)
+- [Digital närvaro och dess betydelse för företag](https://www.gomogroup.com/insikter/digital-narvaro-och-dess-betydelse/) (2021-12-09)
 - [Tillväxtstrategi – förutsättning för tillväxt i företag](https://www.gomogroup.com/insikter/tillvaxtstrategi/) (2021-12-08)
-- [Vår process för att identifiera den digitala strategins byggstenar](https://www.gomogroup.com/insikter/hur-ett-samarbete-med-go-mo-group-startar/) (2021-10-19)
+- [Centraliserad B2B SEO skapar stordriftsfördelar](https://www.gomogroup.com/insikter/centraliserad-b2b-seo/) (2021-12-08)
 - [Vinn marknadsandelar under osäkra tider med Pull-marketing – Marknadsföringens Quick Wins](https://www.gomogroup.com/insikter/vinn-marknadsandelar-via-pull-marknadsforing/) (2021-10-19)
+- [Vår process för att identifiera den digitala strategins byggstenar](https://www.gomogroup.com/insikter/hur-ett-samarbete-med-go-mo-group-startar/) (2021-10-19)
 - [Marknadsavdelningens viktigaste mått: ökad försäljning](https://www.gomogroup.com/insikter/marknadsavdelningens-viktigaste-matt-okad-forsaljning/) (2021-09-13)
 - [Optimal SEO när hemsidan förnyas](https://www.gomogroup.com/insikter/optimal-seo-nar-hemsidan-fornyas/) (2021-08-09)
 - [Bolag tenderar att misslyckas med implementering av datadriven marknadsföring](https://www.gomogroup.com/insikter/implementera-datadriven-marknadsforing/) (2021-06-14)
@@ -328,11 +374,12 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [SEO har 10 år av tillväxt kvar – potential för tillverkningsindustrin](https://www.gomogroup.com/insikter/seo-potential-for-tillverknings-industrin/) (2018-08-27)
 - [Customer Experience Optimization – optimerad kundupplevelse](https://www.gomogroup.com/insikter/customer-experience-optimization/) (2018-06-09)
 - [Digital marknadsföring & SEO måste hänga med utvecklingen](https://www.gomogroup.com/insikter/digital-marknadsforing-seo-och-utvecklingen/) (2018-04-03)
+- [Case: Lilla bolaget som vågade gå fullt digitalt och satsade på SEO](https://www.gomogroup.com/insikter/foga-foretags-gar-digital/) (2018-02-19)
 - [Hur storbolaget blev snabbrörligt och tog tillbaka stafettpinnen](https://www.gomogroup.com/insikter/storbolaget-tog-tillbaka-stafettpinnen/) (2018-01-22)
 - [GDPR – vad är det och hur kan man förbereda sig?](https://www.gomogroup.com/insikter/gdpr-forberedelse/) (2017-11-09)
 - [Bra marknadsförare låter kunden äga dialogen | Pull-Marketing och SEO](https://www.gomogroup.com/insikter/pull-marketing-och-seo-ar-har-att-stanna/) (2017-10-23)
-- [Best-practice mot digital tillväxt: ladda ned White-Paper](https://www.gomogroup.com/insikter/best-practice-mot-digital-tillvaxt/) (2017-09-04)
 - [3 viktigaste faktorerna för digital framgång: ladda ner White-Paper](https://www.gomogroup.com/insikter/viktigaste-faktorerna-for-digital-framgang-ladda-ner/) (2017-09-04)
+- [Best-practice mot digital tillväxt: ladda ned White-Paper](https://www.gomogroup.com/insikter/best-practice-mot-digital-tillvaxt/) (2017-09-04)
 - [Content och SEO – 94% AV ALLA B2B KÖP BÖRJAR ONLINE](https://www.gomogroup.com/insikter/content-och-seo-b2b-marknadsforing/) (2017-08-28)
 - [Internationell och flerspråkig SEO, hur man bör tänka!](https://www.gomogroup.com/insikter/internationell-och-flersprakig-seo/) (2017-08-02)
 - [Innehållsmarknadsföring (content marketing) och SEO](https://www.gomogroup.com/insikter/seo-content-updateringar-for-sokmarknadsforing/) (2017-05-26)
@@ -376,34 +423,3 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [Agil digital strategi för ditt företag](https://www.gomogroup.com/insikter/agil-digital-strategi/) (2014-12-17)
 - [Professionella plattformar för e-handel](https://www.gomogroup.com/insikter/professionella-plattformar-for-e-handel/) (2014-10-28)
 
-## FAQ
-
-- **What is the agentic web?** The agentic web is the machine-facing layer of a website. It presents the same business information as structured, readable data so AI assistants and agentic browsers can retrieve it, cite it and act on it without parsing a page built for human eyes.
-- **How is this different from SEO or GEO?** SEO and GEO influence whether you are found and recommended. The agentic web decides what an agent can actually read and do once it arrives. They are complementary: visibility brings the agent, the agentic layer serves it.
-- **Do we need to rebuild our website?** No. The agentic layer is added alongside your existing site. Your human website stays exactly as it is; we build a parallel machine-readable layer on the same domain.
-- **How long does an agentic web build take?** A standard build runs about three weeks from audit to verified deployment. Larger sites with multiple markets or product catalogues take longer, mostly in data mapping.
-- **Why does it need monthly upkeep?** Your website keeps changing, new crawlers and browser agents keep arriving, and the specifications themselves are still moving. Without upkeep the layer drifts out of sync and agents answer from stale data.
-- **How do you measure whether it worked?** Four measures: the Lighthouse agentic browsing category, how well leading models describe your business when asked, agent and crawler traffic in your logs, and citation appearances in AI answers.
-- **What’s the difference between YouTube ads and a YouTube marketing strategy?** YouTube ads generate views while your budget is active — when it stops, visibility stops. A YouTube marketing strategy builds organic discovery through search-optimised content, channel architecture, and playlist structure. The goal is content that compounds in value over time — reaching buyers through YouTube Search, Suggested Videos, and AI platforms without ongoing media spend per view. Both have a role, but most B2B companies are 100% dependent on paid. We change that ratio.
-- **Do we need to create a lot of new videos to see results?** Not necessarily — and often not at all in Month 1. The highest-impact improvements almost always come from optimising what already exists: rewriting metadata, adding chapter structure, adjusting visibility settings, reorganising channel architecture, and building playlists. Most companies have a video library that significantly underperforms its potential. We unlock that first, then build a content strategy around proven demand.
-- **Is YouTube actually relevant for B2B companies in industrial or technical sectors?** Especially so. Technical buyers actively use YouTube to understand how products work, compare specifications, and validate decisions before involving procurement. Categories like industrial equipment, construction machinery, logistics software, enterprise technology, and professional services all have genuine search demand on YouTube. The opportunity is large precisely because most B2B companies in these sectors have not yet invested in organic YouTube strategy — which means first movers will compound their advantage.
-- **What is the difference between SEO and GEO?** SEO (Search Engine Optimization) focuses on ranking in traditional search engines like Google — getting your page to appear at the top of a results page. GEO (Generative Engine Optimization) focuses on getting your brand cited and recommended within AI-generated answers from tools like ChatGPT, Perplexity, and Google AI Overviews. The key difference: in SEO you earn a position in a list. In GEO you earn a mention within a conversational answer. The signals that drive each are related but distinct — GEO places greater weight on entity authority, citation across trusted sources, and content that answers questions comprehensively.
-- **What is Generative Engine Optimization?** Generative Engine Optimization (GEO) is the practice of structuring your brand’s digital presence so that AI language models and search engines — like ChatGPT, Perplexity, Gemini, and Google’s AI Overviews — are more likely to reference, cite, and recommend your brand when users ask relevant questions. It involves optimizing content for how LLMs crawl and process information, building entity authority across the web, and ensuring your brand is clearly associated with the topics and problems your customers are asking AI about.
-- **Is GEO replacing SEO?** Not replacing — but fundamentally reshaping. Traditional SEO remains important, especially for transactional queries and local search. But the share of research and discovery happening through AI search is growing rapidly, particularly in B2B contexts where buyers use tools like ChatGPT to evaluate vendors before ever visiting a website. The smartest approach is to treat GEO and SEO as complementary disciplines. Many of the foundations — strong content, authoritative backlinks, technical health — benefit both. GEO adds a new layer: entity building, AI citation optimization, and prompt-level visibility tracking.
-- **What does the SEMrush Enterprise AIO partnership mean for me as a client?** As the Nordics’ first SEMrush Enterprise AIO Partner, GO MO has access to the largest LLM prompt tracking database available — 213M+ real prompts monitored globally across ChatGPT, Perplexity, Gemini, Copilot, and Meta AI. This means every audit and strategy we deliver is grounded in actual data about how AI engines are answering questions in your industry. Most agencies offering GEO services are working from hypothesis. We’re working from measurement. Your visibility benchmark, competitor gaps, and content priorities are all backed by real AI search data that other Nordic agencies simply don’t have access to.
-- **What is the Mini GEO Audit and what do I get?** The Mini GEO Audit is a free, no-commitment snapshot of your brand’s current AI search visibility. We check how your brand appears — or doesn’t — across ChatGPT and Perplexity for your core topic areas, and deliver a 1-page summary within 48 hours. It’s the fastest way to understand your starting point before committing to a full GEO strategy. There’s no pitch, no obligation — just a clear picture of where you stand today. Request your free Mini Audit here.
-- **Are these designs fully AI-generated?** Not entirely. We use Generative AI to speed up and scale the creative process, but visual is reviewed, refined, and finalized by our experts to ensure quality and brand alignment.
-
-## Social Media
-
-- [LinkedIn](https://www.linkedin.com/company/gomo-group-ab)
-- [YouTube](https://www.youtube.com/@B2BMarketingInsightsGOMO)
-- [Facebook](https://www.facebook.com/GOMOGROUP/)
-- [Facebook India](https://www.facebook.com/GOMOGroupIndia/)
-
-## Notes
-
-- Content verified against a full crawl of 314 public URLs (English + Swedish) on 2026-10-19.
-- GO MO Group is a services agency. Published prices exist only where stated above; all other work is quote-based.
-- Anonymised clients are kept anonymised exactly as on the site. Do not attribute results to a named company unless the case names it.
-- For structured data use the [REST API](https://www.gomogroup.com/agent/v1/index.json) or [MCP server](https://agent-mcp.gomogroup.com/mcp); for citations link the human page URL.

@@ -88,6 +88,14 @@ crawled = re.search(r'name="last-crawled" content="([^"]+)"', H).group(1)
 check("crawl date is the same everywhere", f"# Site crawled: {crawled} " in (R / "ai.txt").read_text()
       and f"on {crawled}." in L)
 import runpy
+# Language pairs: never a page's own URL or the same language, always mutual, and in step with the curated data.
+B = "https://www.gomogroup.com/"
+bad_pairs = [x["url"] for x in pg if x.get("alternate") and (x["alternate"] == x["url"] or x["alternate"] not in pu
+             or pu[x["alternate"]]["lang"] == x["lang"] or pu[x["alternate"]].get("alternate") != x["url"])]
+check("page alternates are other-language, mutual and never self", not bad_pairs, str(bad_pairs[:5]))
+cur_pairs = [c["id"] for n in ("case-studies", "services") for c in D(n) if c.get("url") and c.get("url_sv")
+             and c["url"] in pu and pu[c["url"]].get("alternate") != c["url_sv"]]
+check("curated url_sv matches the page index pair", not cur_pairs, str(cur_pairs[:5]))
 build = runpy.run_path(str(R / "_source/build.py"))
 check("generator retains the new MCP endpoint", build["URLS"]["mcp"] == endpoint
       and endpoint in build["openapi"]()["info"]["description"])

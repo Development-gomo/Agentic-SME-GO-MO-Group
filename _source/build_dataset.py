@@ -42,11 +42,18 @@ def persons(node, out):
 def slash(u): return (u or "").split("#")[0].split("?")[0].rstrip("/") + "/"
 
 recs = json.load(open(Path(sys.argv[1]) / "records.json", encoding="utf-8"))
+# Optional {url: "YYYY-MM-DD"} from the live sitemaps' <lastmod>. Used only when a page has no
+# modified-date tag of its own (e.g. /en/services/chatgpt-ads/ in the 2026-12-14 crawl).
+_lm = Path(sys.argv[1]) / "sitemap-lastmod.json"
+LASTMOD = {slash(u): d for u, d in json.load(open(_lm, encoding="utf-8")).items()} if _lm.exists() else {}
 previous = {p["url"]: p for p in json.load(open(HERE / "pages.json", encoding="utf-8"))}
 pages = []
 for r in recs:
     u = slash(r["source"])
     if (r["status"] or 0) != 200 or slash(r["final"]) != u or r.get("challenge"):
+        continue
+    # The agent layer describes the site; it is not a site page. Skip media/file URLs too.
+    if u.startswith(B + "agent/") or u.startswith(B + "wp-content/") or re.search(r"\.[a-z0-9]{2,4}/$", u[len(B):]):
         continue
     noindex = "noindex" in (r.get("robots") or "")
     if noindex and u not in KEEP_NOINDEX:
@@ -55,7 +62,7 @@ for r in recs:
     title = re.sub(r"\s*[|–-]\s*GO MO Group\s*$", "", r.get("title") or "").strip()
     row = {"url": u, "lang": lang, "type": typ, "slug": slug, "title": title,
            "description": r.get("description") or None, "published": r.get("published"),
-           "modified": r.get("modified"),
+           "modified": r.get("modified") or LASTMOD.get(u),
            "author": (lambda n: n[0] if typ == "insight" and len(set(n)) == 1 else None)(persons(r.get("ld"), [])), "alternate": None,
            "_hreflang": {l: slash(h) for l, h in r.get("hreflang") or [] if l in ("en", "sv")},
            "markdown": r.get("markdown", "")}
@@ -63,15 +70,21 @@ for r in recs:
     pages.append(row)
 
 by = {p["url"]: p for p in pages}
+# Hand-curated EN/SV pairs (cases, services, solutions) fill in where the site outputs no hreflang pair.
+CURATED_PAIRS = {}
+for name in ("case-studies.json", "services.json", "solutions.json"):
+    f = HERE / "curated" / name
+    for x in (json.load(open(f, encoding="utf-8")) if f.exists() else []):
+        if x.get("url") and x.get("url_sv"):
+            CURATED_PAIRS[slash(x["url"])] = slash(x["url_sv"]); CURATED_PAIRS[slash(x["url_sv"])] = slash(x["url"])
+def valid_pair(p, u):  # an alternate must be another indexed page in the other language
+    return u in by and u != p["url"] and by[u]["lang"] != p["lang"]
 for p in pages:
     other = "sv" if p["lang"] == "en" else "en"
-    target = p["_hreflang"].get(other)
-    if target in by and target != p["url"]:
-        p["alternate"] = {"lang": other, "url": target}
-    elif not target or target not in by:
-        old = (previous.get(p["url"]) or {}).get("alternate")
-        if old and old.get("url") in by:
-            p["alternate"] = old
+    for cand in (p["_hreflang"].get(other), CURATED_PAIRS.get(p["url"]), ((previous.get(p["url"]) or {}).get("alternate") or {}).get("url")):
+        if cand and valid_pair(p, cand):
+            p["alternate"] = {"lang": other, "url": cand}
+            break
 for p in pages:  # symmetric pairs
     a = p["alternate"]
     if a and not by[a["url"]]["alternate"]:

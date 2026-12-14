@@ -1,7 +1,7 @@
 <?php
 /** Integration-level sync tests with WordPress content fixtures; all writes use an isolated copy. */
 define('ABSPATH', '/');
-define('GOMO_API_VERSION', '1.4.0');
+define('GOMO_API_VERSION', '1.5.0');
 define('GOMO_API_BASE', 'https://www.gomogroup.com/agent/v1');
 $root = dirname(__DIR__, 2);
 $tmp = sys_get_temp_dir() . '/gomo-snapshot-' . getmypid();
@@ -96,7 +96,7 @@ check('sync updates both page dates while preserving publication and crawl prove
     substr_count($html, '<time data-page-updated datetime=') === 2
     && substr_count($html, '>' . gmdate('Y-m-d') . '</time>') >= 2
     && strpos($html, '<dt>Page published</dt><dd><time datetime="2026-05-26">2026-05-26</time>') !== false
-    && strpos($html, '<dt>Site crawled</dt><dd><time datetime="2026-11-17">2026-11-17</time>') !== false);
+    && strpos($html, '<dt>Site crawled</dt><dd><time datetime="2026-12-14">2026-12-14</time>') !== false);
 $byId = array_column($insights, null, 'id');
 check('sync keeps curated byline, title and reading time', ($byId['fixture-insights-1']['author'] ?? null) === 'Jane Byline'
     && ($byId['fixture-insights-1']['authorRole'] ?? null) === 'Head of Fixtures' && ($byId['fixture-insights-1']['readingMinutes'] ?? null) === 7);

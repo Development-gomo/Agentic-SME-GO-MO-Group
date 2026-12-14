@@ -1,5 +1,333 @@
 # Changelog: GO MO Group Agentic Web Package
 
+## v1.5.0 (agentic-web-2026-12)
+
+Built from a Firecrawl crawl of www.gomogroup.com on **2026-12-14**.
+
+**Coverage.** Discovery combined the live sitemaps (329 URLs), the Firecrawl site map, the v1.4.0 page index, the WordPress REST API (all public post types, both languages) and every internal link found in the raw HTML of each crawled page, followed for up to three rounds. 414 URLs were fetched. Each one is either in the index, redirects to a URL in the index, returns 404, is marked `noindex`, or is a file or feed rather than a page.
+
+**Change detection.** Every page was compared with v1.4.0 on modification date, title, meta description and page-specific text, after removing site-wide elements (menus, footer, related-post widgets, lazy-load placeholders and teaser link labels).
+
+Compared with v1.4.0 (crawled 2026-11-17), the page index grows **from 327 to 333 URLs (136 English, 197 Swedish)**: 6 pages added, 0 removed and 183 updated. All other canonical URLs are unchanged, so existing integrations keep working.
+
+### Pages added (6)
+
+| URL | Language | Type | Published | Note |
+|---|---|---|---|---|
+| https://www.gomogroup.com/case/generativ-ai-fran-hype-till-faktisk-affarsnytta-2/ | sv | case | 2025-07-31 | Swedish version of `generative-ai-from-hype-to-real-business-value` ("Effektivisera med AI-workshops"). Replaces the URL removed in v1.4.0. |
+| https://www.gomogroup.com/en/case/ai-training-daily-ai-habit/ | en | case | 2026-11-30 | New case: 5,000 people trained since 2023; 57% daily AI use two months after training. |
+| https://www.gomogroup.com/en/case/published-answers-lifted-google-ai-citations-from-16-to-27/ | en | case | 2026-12-01 | New GEO case: Google AI citations 16% → 27% in three weeks. |
+| https://www.gomogroup.com/en/case/auag-funds-generative-engine-optimization-case-study/ | en | case | 2026-12-02 | New GEO case: AuAg Funds, 116 conversions from AI tools at 12.4%. English only. |
+| https://www.gomogroup.com/case/publicerade-svar-lyfte-google-ai-citeringar-fran-16-till-27/ | sv | case | 2026-12-04 | Swedish version of the above. |
+| https://www.gomogroup.com/case/sa-blir-ai-en-del-av-arbetsdagen-lardomar-fran-fler-an-5-000-utbildade-sedan-2023/ | sv | case | 2026-12-07 | Swedish version of the above. |
+
+38 new URLs were found and left out because the site marks them `noindex`:
+- `/boka-analys/` (Boka kostnadsfri analys – se hur ert företag hittas)
+- `/chatgpt-kurs/` (ChatGPT-utbildning övningsdokument och kursmaterial)
+- `/en/about-us-new/` (About GO MO Group \| B2B Commercial Transformation)
+- `/en/email-signature/` (Professional Email Signature Generator - Easy Setup)
+- `/en/logo-brand-guidelines/` (Logo & Brand Guidelines – Visual Identity Standards)
+- `/en/team/khushi-dadhich/` (Khushi Dadhich \| GO MO Group)
+- `/en/team/oliver-wilkenson/` (Oliver Wilkenson \| GO MO Group)
+- `/en/team/rutuja-parge/` (Rutuja Parge \| GO MO Group)
+- `/en/team/sahil-sawant/` (Sahil Sawant \| GO MO Group)
+- `/en/team/shikhar-deopa/` (Shikhar Deopa \| GO MO Group)
+- `/en/team/ville-olsson/` (Ville Olsson \| GO MO Group)
+- `/en/thank-you-download/` (Thank You for Downloading - Check Your Inbox)
+- `/en/thank-you-geo-playbook/` (GEO Playbook Download Confirmed - Check Your Inbox)
+- `/en/thank-you-webinar-2/` (Your Webinar Spot Is Secured - Registration Complete)
+- `/en/thank-you-webinar-3/` (Webinar Registration Confirmed - Thank You for Signing Up)
+- `/en/thank-you-webinar-4/` (You're All Set - Webinar Registration Successfully Confirmed)
+- `/en/thank-you-webinar-5/` (Your Webinar Spot Is Reserved - Registration Complete)
+- `/en/thank-you-webinar-6/` (Successfully Registered - Thank You for Signing Up)
+- `/en/thank-you-webinar-7/` (Registration Complete - Your Webinar Access Is Confirmed)
+- `/en/thank-you-webinar-8/` (Webinar Registration Confirmed - You're All Set)
+- `/en/thank-you-webinar/` (Webinar Registration Confirmed - Thank You for Joining)
+- `/en/thank-you/` (Thank You for Your Message - We'll Contact You Soon)
+- `/knowledge-hub/` (Knowledge Hub - Utforska expertkunskap och resurser)
+- `/knowledge-hub/15-snabba-ai-for-forsaljning/` (15 snabba: AI för försäljning \| GO MO Group)
+- `/knowledge-hub/ai-och-mansklig-synergi-med-bybrick-med-gabriel-ghavami/` (AI och Mänsklig Synergi med byBrick med @Gabriel Ghavami \| GO MO Group)
+- `/knowledge-hub/b2b-marknadsforing-med-ai-chatgpt-och-gemini-go-mo-group/` (B2B SEO-bolaget om framtidens marknadsföring med AI: ChatGPT och Gemini \| GO MO Group)
+- `/knowledge-hub/skiftet-till-en-digital-first-era-go-mo-group/` (Pull Marketing vs. Push Marketing: Viktiga skillnader i strategi och utvecklingen mot en digital-first, AI-förstärkt era \| GO MO Group)
+- `/logo-brand-guidelines/` (Logo & Brand Guidelines – Riktlinjer för varumärket)
+- `/medarbetare/khushi-dadhich/` (Khushi Dadhich \| GO MO Group)
+- `/medarbetare/oliver-wilkenson/` (Oliver Wilkenson \| GO MO Group)
+- `/medarbetare/rutuja-parge/` (Rutuja Parge \| GO MO Group)
+- `/medarbetare/sahil-sawant/` (Sahil Sawant \| GO MO Group)
+- `/medarbetare/shikhar-deopa/` (Shikhar Deopa \| GO MO Group)
+- `/medarbetare/ville-olsson/` (Ville Olsson \| GO MO Group)
+- `/tack-download/` (Tack för din nedladdning - Kolla din inkorg)
+- `/tack/` (Tack för ditt meddelande - Vi kontaktar dig snart)
+- `/vara-tjanster/google-ads-stockholm/` (Google Ads Stockholm \| GO MO Group)
+- `/vinga-hiss/` (Vinga Hiss ChatGPT-prompt och AI-verktyg)
+
+The new team profiles among them belong to people who are listed in the team data; their profile URLs are not published while the site keeps them `noindex`.
+
+### Pages removed (0)
+
+None. Every v1.4.0 URL still returns 200 at the same address. Known redirecting URLs (for example `/case/case-gen-ai/` and old team URLs that redirect to the about page) stay out of the index.
+
+### Pages updated (183)
+
+The site republished most pages on 2026-12-10 (137 pages carry that modified date). For most of them only the SEO title or meta description changed. Site-wide, link and button labels became more descriptive ("Read more about …", "Summarize with ChatGPT", social links) and many images got alt text; those changes are not listed per page.
+
+**Team listings changed (4)**
+
+| URL | What changed |
+|---|---|
+| https://www.gomogroup.com/en/about-us/ | Team grid: Pratiksha Jondhalekar (Jr. Recruitment Specialist), Khushi Dadhich (Sr. Human Resource Specialist), Shikhar Deopa and Rutuja Parge (Sr. SEO Analyst), Sahil Sawant (Marketing Automation Specialist) and Ville Olsson (Copywriter) added. New titles for Priya Bhoi, Veeraj Dattatray Jadhav, Prasad Gokhale, Shashank Ambagade, Mridul Malhotra, Jigar Kantilal Dhulla, Meenal Yelsangikar, Roshni Bhuta, Pratik Chiwarkar and Krantiraj Mohanrao Patil. Nobody removed. |
+| https://www.gomogroup.com/om-oss/ | Same team grid changes as `/en/about-us/` (Ville Olsson was already listed). |
+| https://www.gomogroup.com/en/contact-us/ | Contact roster now lists 12 people (Gabriel Ghavami, Safa Soltani, Henrik Anderberg, Anuvinder Singh, Puja Kumari, Lina Nygren, Ida E. Ghavami, Naghme Mehrooz, Rickard Koskenniemi, Isabelle Coquet, Oliver Sträng Paschetto, Oliver Wilkenson), each with call, email and LinkedIn buttons instead of role captions. Phone numbers and emails are unchanged. |
+| https://www.gomogroup.com/kontakta-oss/ | Same roster change as `/en/contact-us/`. New page title. |
+
+**Archive pages changed (3)**
+
+| URL | What changed |
+|---|---|
+| https://www.gomogroup.com/case/ | Adds the new AI training case (`/case/sa-blir-ai-en-del-av-arbetsdagen-…/`). The other new Swedish cases are not listed (see SITE-FINDINGS.md). New title. |
+| https://www.gomogroup.com/en/case/ | Adds the new AI training case (`/en/case/ai-training-daily-ai-habit/`). The two new GEO cases are not listed (see SITE-FINDINGS.md). New title. |
+| https://www.gomogroup.com/insikter/ | Teaser titles shortened ("| GO MO Group" removed). New title. |
+
+**Body content changed (20)**
+
+| URL | What changed |
+|---|---|
+| https://www.gomogroup.com/en/case/first-swedish-b2b-website-full-agentic-layer/ | Flow diagram labels added ("Buyer asks an AI agent", "Buyer confirms", "Lead lands in WooCommerce").  |
+| https://www.gomogroup.com/case/forsta-svenska-b2b-webbplatsen-med-agentiskt-lager/ | Swedish version of the above.  |
+| https://www.gomogroup.com/en/case/how-segmented-b2b-outreach-generated-15-sales-qualified-leads/ | Email sequence diagram labels added (Email 1–3). Modified 2026-12-10 (was 2026-10-28). |
+| https://www.gomogroup.com/case/sa-gav-en-segmenterad-b2b-kampanj-15-kvalificerade-leads/ | Swedish version of the above. Modified 2026-12-10 (was 2026-10-28). |
+| https://www.gomogroup.com/en/insight/we-tested-llms-txt-so-you-dont-have-to-heres-what-the-data-actually-says/ | Calls to action reworded; the full experiment is now offered as a PDF. New meta description; modified 2026-12-10 (was 2026-07-08). |
+| https://www.gomogroup.com/en/insight/b2b-sales-as-we-know-it-is-dead/ | Author box added (Gabriel Ghavami, Founder & CEO).  |
+| https://www.gomogroup.com/en/insight/voice-search-optimization/ | Author box added (Shweta Dabholkar, Sr. Content Writer). Modified 2026-12-01 (was 2026-06-04). |
+| https://www.gomogroup.com/en/insight/project-management-challenges-and-solutions/ | Author box added (Henrik Anderberg) and a link to Ida E. Ghavami's profile. Modified 2026-12-08 (was 2024-05-10). |
+| https://www.gomogroup.com/en/insight/how-to-reduce-the-bounce-rate/ | External source links (Neil Patel, Backlinko) removed; broken internal link to `/en/insikter/…` fixed. Modified 2026-12-02 (was 2026-06-04). |
+| https://www.gomogroup.com/insikter/framtidens-marknadsforing-chatgpt3/ | External source links removed; back link now points to `/insikter/`. Modified 2026-12-01 (was 2026-06-04). |
+| https://www.gomogroup.com/insikter/mobil-e-handel-kop/ | "Läs också" link added. Modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/internationell-och-flersprakig-seo/ | "Läs också" link to the hotel SEO case added. New title. Title: “Internationell och flerspråkig SEO: så bör du tänka, av Gabriel Ghavami” → “Internationell och flerspråkig SEO: så bör du tänka”; modified 2026-12-10 (was 2026-06-04). |
+| https://www.gomogroup.com/insikter/datadriven-marknadsforing/ | "Läs också" link added. New title. Title: “Datadriven kommunikation ger tydliga resultat - Gabriel Ghavami” → “Datadriven kommunikation ger tydliga resultat”; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/en/insight/pull-marketing-vs-push-marketing/ | "Related: B2B digital marketing" link added. Modified 2026-12-10 (was 2024-05-10). |
+| https://www.gomogroup.com/en/insight/utilizing-googles-data-to-win/ | "Pull marketing" tag added.  |
+| https://www.gomogroup.com/vara-tjanster/pull-marketing/ | New paragraph linking to the insurance company case; image alt texts added. Modified 2026-12-08 (was 2024-07-30). |
+| https://www.gomogroup.com/vara-tjanster/webbyra-stockholm/ | Link to the Gothenburg web agency page added; image alt texts added. Modified 2026-12-08 (was 2025-04-28). |
+| https://www.gomogroup.com/vara-tjanster/agentic-web/ | "Cloudflare Radar" source label removed.  |
+| https://www.gomogroup.com/en/team/ida-e-ghavami/ | Link to the project management article added. Still says GO MO started in 2012 (see SITE-FINDINGS.md). Modified 2026-12-08 (was 2025-04-28). |
+| https://www.gomogroup.com/medarbetare/rickard-koskenniemi/ | Contact links now have accessible labels ("Ring", "LinkedIn-profil"). Number and email unchanged.  |
+
+**Minor or markup-only body changes (10)**
+
+| URL | What changed |
+|---|---|
+| https://www.gomogroup.com/en/career-form/ | Heading "Apply to GO MO Group" added. Title: “Career application” → “Career Application Form - Join Our Digital Team Today”; new meta description. |
+| https://www.gomogroup.com/karriar-form/ | Heading "Ansök till GO MO Group" added. Title: “Karriär form” → “Karriärformulär - Skicka in din ansökan”. |
+| https://www.gomogroup.com/en/events/ | Teaser text fix. New meta description. |
+| https://www.gomogroup.com/events/ | Teaser text fix. New meta description. |
+| https://www.gomogroup.com/insikter/ai-i-marknadsforing-slutet-for-webbplatstrafik-som-vi-kanner-den/ | Invisible character added at the start of the text; no visible change. Modified 2026-12-10 (was 2026-06-24). |
+| https://www.gomogroup.com/en/event/b2b-marketing-seminar-for-future-of-search/ | Previous/next gallery navigation added. New meta description; modified 2026-12-10 (was 2026-06-04). |
+| https://www.gomogroup.com/event/b2b-marketing-seminar-for-future-of-search/ | Previous/next gallery navigation added. New meta description; modified 2026-12-10 (was 2026-06-04). |
+| https://www.gomogroup.com/en/event/b2b-geo-seminar-june-2026/ | Previous/next gallery navigation added. New meta description; modified 2026-12-10 (was 2026-10-20). |
+| https://www.gomogroup.com/event/b2b-geo-seminar-june-2026/ | Previous/next gallery navigation added. New meta description; modified 2026-12-10 (was 2026-10-20). |
+| https://www.gomogroup.com/en/event/b2b-geo-seminar-may-2026/ | Previous/next gallery navigation added.  |
+
+**Title changed (45)**
+
+| URL | What changed |
+|---|---|
+| https://www.gomogroup.com/case/medtech-webbinarium-b2b-eventmarknadsforing/ | Title: “Så lockade ett medicinteknikföretag deltagare från cirka 115 organisationer till sitt webbinarium” → “Medtech-webbinarium som lockade 115 organisationer”; modified 2026-12-10 (was 2026-11-03). |
+| https://www.gomogroup.com/code-of-conduct/ | Title: “Uppförandekod” → “Uppförandekod – Våra etiska riktlinjer och principer”. |
+| https://www.gomogroup.com/cookies-regler/ | Title: “Cookies & regler” → “Cookies & regler – Så hanterar vi dina personuppgifter”; new meta description; modified 2026-11-27 (was 2025-07-14). |
+| https://www.gomogroup.com/en/ | Title: “GO MO – International B2B Agency \| Digital Marketing & Generative AI” → “B2B Digital Marketing & AI Agency”; modified 2026-11-30 (was 2026-05-13). |
+| https://www.gomogroup.com/en/career/sr-seo-analyst/ | Title: “Sr. SEO Analyst” → “Senior SEO Analyst – Join Our Team”; modified 2026-12-10 (was 2026-02-20). |
+| https://www.gomogroup.com/en/case/medtech-webinar-b2b-event-marketing/ | Title: “A MedTech company needed to fill the room. We did it with the right people.” → “MedTech webinar that filled the room”; modified 2026-12-01 (was 2026-10-16). |
+| https://www.gomogroup.com/en/case/seo-for-global-giants-volvo-group/ | Title: “SEO and business development for global markets by Gabriel Ghavami” → “SEO and Business Development for Global Markets”; modified 2026-12-10 (was 2025-02-18). |
+| https://www.gomogroup.com/en/case/swedish-manufacturer-enterprise-digital-marketing/ | Title: “Enterprise Digital Marketing for a Swedish Manufacturing Giant” → “Enterprise Digital Marketing for a Swedish Manufacturer”; new meta description; modified 2026-12-10 (was 2026-02-20). |
+| https://www.gomogroup.com/en/code-of-conduct/ | Title: “Code of Conduct” → “Code of Conduct – Our Business Ethics and Standards”. |
+| https://www.gomogroup.com/en/cookie-policy/ | Title: “Cookie Policy” → “Cookie Policy – How GO MO Group Uses Website Cookies”; new meta description; modified 2026-11-27 (was 2025-07-14). |
+| https://www.gomogroup.com/en/geo-playbook/ | Title: “GEO Playbook – Your Guide to AI Search Visibility” → “GEO Playbook: Your Guide to AI Search Visibility”; new meta description. |
+| https://www.gomogroup.com/en/insight/future-of-search-strategy-b2b-enterprises/ | Title: “Learn How GEO is Reshaping Digital Strategy for B2B Enterprises” → “How GEO Is Reshaping Digital Strategy for B2B Enterprises”; modified 2026-12-10 (was 2026-03-04). |
+| https://www.gomogroup.com/en/insight/harnessing-indias-innovation-and-growth-insights-from-cecilia-oskarsson/ | Title: “Harnessing India’s Innovation & Growth \| Insights from Cecilia Oskarsson” → “India's Innovation & Growth \| Cecilia Oskarsson Insights”; new meta description; modified 2026-12-10 (was 2026-04-03). |
+| https://www.gomogroup.com/en/insight/how-centralized-b2b-seo-facilitates-economies-of-scale/ | Title: “Centralized B2B SEO Facilitates Economies of Scale by Gabriel Ghavami” → “Centralized B2B SEO Facilitates Economies of Scale”; modified 2026-12-10 (was 2024-05-09). |
+| https://www.gomogroup.com/en/insight/inside-the-partnership-shaping-the-next-phase-of-sweden-and-india-collaboration/ | Title: “Inside the Sweden–India Partnership Shaping the Future of Industry” → “The Sweden–India Partnership Shaping the Future of Industry”; modified 2026-12-10 (was 2026-04-03). |
+| https://www.gomogroup.com/en/insights/ | Title: “Digital Marketing Insights” → “Digital Marketing Insights for Business Growth Online”. |
+| https://www.gomogroup.com/en/privacy-policy/ | Title: “Privacy Policy” → “Privacy Policy – How We Protect Your Personal Data”; new meta description. |
+| https://www.gomogroup.com/en/services/seo-search-engine-optimization/ | Title: “B2B SEO agency” → “B2B SEO Agency \| Search Engine Optimization”; modified 2026-12-10 (was 2024-07-30). |
+| https://www.gomogroup.com/en/team/lina-nygren/ | Title: “Lina Nygren, Vice President SME Strategy & Success” → “Lina Nygren, VP SME Strategy & Success”; modified 2026-12-10 (was 2026-09-18). |
+| https://www.gomogroup.com/gdpr/ | Title: “Integritetspolicy” → “Integritetspolicy och dataskydd för GO MO Group”; new meta description. |
+| https://www.gomogroup.com/insikter/agil-digital-strategi/ | Title: “Agil B2B digital strategi som når B2B-kunder \| Gabriel Ghavami” → “Agil B2B digital strategi som når B2B-kunder”; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/att-ta-tillvara-indiens-innovation-och-tillvaxt-insikter-fran-cecilia-oskarsson/ | Title: “Att ta tillvara Indiens innovation och tillväxt \| Cecilia Oskarsson” → “Indiens innovation och tillväxt \| Cecilia Oskarsson”; modified 2026-12-10 (was 2026-06-03). |
+| https://www.gomogroup.com/insikter/bygging-uddemann-och-gomo-group-digital-partnerskap/ | Title: “SEO och webbutveckling för Bygging-Uddemann av Gabriel Ghavami” → “SEO och webbutveckling för Bygging-Uddemann”; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/content-marketing-byra-stockholm-och-goteborg/ | Title: “Content agency in Stockholm and Gothenburg by Gabriel Ghavami” → “Contentbyrå i Stockholm och Göteborg”; new meta description; modified 2026-12-10 (was 2024-06-14). |
+| https://www.gomogroup.com/insikter/digital-marknadsforing-seo-och-utvecklingen/ | Title: “Kundanpassad digital marknadsföring och SEO - Gabriel Ghavami” → “Kundanpassad digital marknadsföring och SEO”; new meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/digital-narvaro-och-dess-betydelse/ | Title: “Varför är den digitala närvaron viktig för företag idag? Av Gabriel Ghavami” → “Varför är digital närvaro viktig för företag idag?”; new meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/digitala-tidens-saljare/ | Title: “Den digitala tidens säljare, trogna kunder och Google, av Gabriel Ghavami” → “Den digitala tidens säljare, trogna kunder och Google”; new meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/effekt-av-rykteshantering-och-positiva-omdomen/ | Title: “Rykteshantering på nätet och effekten av positiva omdömen - Gabriel Ghavami” → “Rykteshantering online och effekten av positiva omdömen”; new meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/faktorer-for-jamforelse-av-byraer/ | Title: “4 viktiga frågor att ställa när du väljer digital byrå - Gabriel Ghavami” → “4 viktiga frågor att ställa när du väljer digital byrå”; modified 2026-12-10 (was 2024-05-14). |
+| https://www.gomogroup.com/insikter/fyra-skal-varfor-ditt-seo-arbete-inte-kan-vanta-langre/ | Title: “4 skäl till varför ditt SEO-arbete inte kan vänta längre - Gabriel Ghavami” → “4 skäl till varför ditt SEO-arbete inte kan vänta längre”; new meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/gdpr-forberedelse/ | Title: “GDPR - what is it and how can you prepare? by Gabriel Ghavami” → “GDPR: vad är det och hur förbereder du dig?”; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/ledarskapsmentaliteten-som-formar-tillverkningsindustrins-framtid/ | Title: “Inblick i ledarskapsmentaliteten som formar tillverkningsindustrins framtid” → “Ledarskapsmentaliteten som formar industrins framtid”; modified 2026-12-10 (was 2026-04-03). |
+| https://www.gomogroup.com/insikter/ny-hemsida-tips/ | Title: “Ny hemsida? Läs våra SEO-tips för lanseringen - Gabriel Ghavami” → “Ny hemsida? Läs våra SEO-tips för lanseringen”; new meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/oka-din-trafik-seo/ | Title: “4 Sharp SEO Tricks to Increase Your Traffic by Gabriel Ghavami” → “4 vassa SEO-knep för att öka din trafik”; new meta description; modified 2026-12-10 (was 2026-06-04). |
+| https://www.gomogroup.com/insikter/onlinemarknadsforing/ | Title: “Onlinemarknadsföring: 4 grundläggande fördelar \| Gabriel Ghavami” → “Onlinemarknadsföring: 4 grundläggande fördelar”; new meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/pull-marketing-och-seo-ar-har-att-stanna/ | Title: “SEO & B2B Marketing \| Select Pull Marketing by Gabriel Ghavami” → “Pull-marketing och SEO i B2B-marknadsföring”; new meta description; modified 2026-12-10 (was 2026-06-04). |
+| https://www.gomogroup.com/insikter/seo-digital-tillvaxt-och-digital-kommunikation/ | Title: “5 steg för digital tillväxt genom hållbar SEO, av Gabriel Ghavami” → “5 steg för digital tillväxt genom hållbar SEO”; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/seo-handlar-om-att-svara-pa-de-fragor-dina-intressegrupper-staller-till-google/ | Title: “Sökmotoroptimering: Betydelsen av användarvänlighet, av Gabriel Ghavami” → “SEO och användarvänlighet: därför hänger de ihop”; new meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/seo-potential-for-tillverknings-industrin/ | Title: “The potential of SEO for manufacturing companies by Gabriel Ghavami” → “SEO-potentialen för tillverkningsindustrin”; new meta description; modified 2026-12-10 (was 2026-06-04). |
+| https://www.gomogroup.com/insikter/seo-tips-for-vinnande-lankbyggen/ | Title: “SEO: 4 Tips for Winning Link Building in 2017 and Beyond by Gabriel Ghavami” → “SEO: 4 tips för vinnande länkbyggen”; new meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/sokmarknadsforing-och-marknadsforing-online/ | Title: “Increase Your Visibility With Search Marketing by Gabriel Ghavami” → “Öka din synlighet med sökmarknadsföring”; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/strategi-for-digital-marknadsforing-seo/ | Title: “Digital Marketing: A Must For Every Business by Gabriel Ghavami” → “Digital marknadsföring: ett måste för alla företag”; new meta description; modified 2026-12-10 (was 2026-02-20). |
+| https://www.gomogroup.com/insikter/webbyra-i-stockholm/ | Title: “Webbyrå i Stockholm – driv kvalitativ trafik och få affärer” → “Webbyrå i Stockholm – driv kvalitativ trafik och få affärer”; modified 2026-12-10 (was 2024-06-14). |
+| https://www.gomogroup.com/karriar/ | Title: “Digital Marknadsföring, Lediga jobb” → “Karriär inom Digital Marknadsföring – Lediga Jobb”. |
+| https://www.gomogroup.com/medarbetare/lina-nygren/ | Title: “Lina Nygren, Vice President SME Strategy & Success” → “Möt Lina Nygren, VP SME Strategy & Success”; modified 2026-12-10 (was 2026-11-02). |
+
+**Meta description changed (38)**
+
+| URL | What changed |
+|---|---|
+| https://www.gomogroup.com/case/hur-ett-b2b-foretag-i-byggsektorn-nadde-1200-romi/ | New meta description; modified 2026-12-10 (was 2026-10-01). |
+| https://www.gomogroup.com/case/varumarkessystem-och-identitet/ | New meta description; modified 2026-12-10 (was 2026-06-03). |
+| https://www.gomogroup.com/en/case/brand-systems-and-identity/ | New meta description; modified 2026-12-10 (was 2026-06-03). |
+| https://www.gomogroup.com/en/case/data-driven-pr/ | New meta description; modified 2026-12-10 (was 2025-02-18). |
+| https://www.gomogroup.com/en/digital-marketing-for-scale-ups/ | New meta description; modified 2026-11-30 (was 2026-06-03). |
+| https://www.gomogroup.com/en/insight/b2b-digital-marketing/ | New meta description; modified 2026-12-10 (was 2024-05-10). |
+| https://www.gomogroup.com/en/insight/b2b-marketing-amidst-covid-19/ | New meta description; modified 2026-12-10 (was 2024-05-09). |
+| https://www.gomogroup.com/en/insight/closing-the-b2b-commerce-discovery-gap/ | New meta description; modified 2026-12-10. |
+| https://www.gomogroup.com/en/insight/from-ai-hype-to-real-implementation-inside-modern-organisations/ | New meta description; modified 2026-12-10 (was 2026-11-02). |
+| https://www.gomogroup.com/en/insight/from-uddevalla-to-the-world-fkab-embarks-on-an-ai-driven-journey-for-sales-and-marketing/ | New meta description; modified 2026-12-10 (was 2026-03-20). |
+| https://www.gomogroup.com/en/insight/inside-the-leadership-mindset-shaping-the-future-of-manufacturing/ | New meta description; modified 2026-12-10 (was 2026-06-03). |
+| https://www.gomogroup.com/en/insight/thought-leadership/ | New meta description; modified 2026-12-10 (was 2024-05-09). |
+| https://www.gomogroup.com/en/insight/welcome-to-the-agentic-era/ | New meta description; modified 2026-12-10 (was 2026-06-04). |
+| https://www.gomogroup.com/en/insight/your-buyers-are-asking-ai-is-your-brand-in-the-answer/ | New meta description; modified 2026-12-10 (was 2026-06-01). |
+| https://www.gomogroup.com/en/insight/your-website-is-getting-ai-traffic-you-just-cant-see-it-yet/ | New meta description; modified 2026-12-10 (was 2026-06-25). |
+| https://www.gomogroup.com/en/services/b2b-youtube-marketing/ | New meta description; modified 2026-12-10 (was 2026-06-17). |
+| https://www.gomogroup.com/en/services/website-design/ | New meta description; modified 2026-12-10 (was 2026-05-15). |
+| https://www.gomogroup.com/en/services/website-development/ | New meta description; modified 2026-12-10 (was 2026-04-27). |
+| https://www.gomogroup.com/insikter/ai-agenter-och-b2b-kopresan-ett-fundamentalt-skifte/ | New meta description; modified 2026-12-10 (was 2026-08-19). |
+| https://www.gomogroup.com/insikter/ai-first-marknadsforing-de-nya-reglerna-for-beslutsfattande-inom-b2b-2026/ | New meta description; modified 2026-12-10 (was 2026-11-08). |
+| https://www.gomogroup.com/insikter/best-practice-mot-digital-tillvaxt/ | New meta description; modified 2026-12-10 (was 2026-02-20). |
+| https://www.gomogroup.com/insikter/centraliserad-b2b-seo/ | New meta description; modified 2026-12-10 (was 2025-04-28). |
+| https://www.gomogroup.com/insikter/customer-experience-optimization/ | New meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/digitala-strategier-och-exekution/ | New meta description; modified 2026-12-10 (was 2026-02-20). |
+| https://www.gomogroup.com/insikter/en-valdesignad-hemsida-essentiell-for-foretagets/ | New meta description; modified 2026-12-10 (was 2026-02-20). |
+| https://www.gomogroup.com/insikter/marknadsfor-ditt-foretag-med-hjalp-av-digitala-strategier/ | New meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/modern-hemsida-sokmotorsoptimerad/ | New meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/professionella-plattformar-for-e-handel/ | New meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/seo-en-oslagbar-kommunikation/ | New meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/sokoptimering/ | New meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/trendspaning-seo-2018/ | New meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/vad-ar-content-marketing/ | New meta description; modified 2026-12-10 (was 2024-05-11). |
+| https://www.gomogroup.com/insikter/vardeskapande-marknadsforing/ | New meta description; modified 2026-12-10 (was 2026-06-04). |
+| https://www.gomogroup.com/insikter/vi-testade-llms-txt-har-ar-vad-datan-visar/ | New meta description; modified 2026-12-10 (was 2026-11-08). |
+| https://www.gomogroup.com/medarbetare/ida-e-ghavami/ | New meta description; modified 2026-12-10 (was 2026-06-05). |
+| https://www.gomogroup.com/solution/segment-sme/ | New meta description; modified 2026-12-10 (was 2026-05-13). |
+| https://www.gomogroup.com/vara-tjanster/sem-sokmotorsmarknadsforing/ | New meta description; modified 2026-12-10 (was 2026-02-20). |
+| https://www.gomogroup.com/vara-tjanster/webbdesign/ | New meta description; modified 2026-12-10 (was 2026-03-27). |
+
+**Modified date only (63).** The page text, title and description are unchanged.
+
+| URL | Modified |
+|---|---|
+| https://www.gomogroup.com/ | 2026-11-30 (was 2026-07-28) |
+| https://www.gomogroup.com/case/ai-genererade-varumarkesfilmer/ | 2026-12-10 (was 2026-06-03) |
+| https://www.gomogroup.com/case/b2b-seo-for-den-globala-ledaren-volvo/ | 2026-12-10 (was 2025-04-30) |
+| https://www.gomogroup.com/case/case-hotellet-som-tog-tillbaka-sin-digitala-affar-med-hjalp-av-seo/ | 2026-12-10 (was 2025-02-18) |
+| https://www.gomogroup.com/case/case-study-digitaliserad-saljprocess/ | 2026-12-10 (was 2025-02-18) |
+| https://www.gomogroup.com/case/case-tuv-nord/ | 2026-12-08 (was 2025-02-18) |
+| https://www.gomogroup.com/case/datadriven-pr/ | 2026-12-10 (was 2025-11-05) |
+| https://www.gomogroup.com/case/dell-lead-generation/ | 2026-12-10 (was 2025-03-03) |
+| https://www.gomogroup.com/case/inredningsbolaget-blev-digitalt/ | 2026-12-10 (was 2025-02-18) |
+| https://www.gomogroup.com/case/seo-omstallning-i-plotsligt-marknadsskifte/ | 2026-12-10 (was 2025-03-03) |
+| https://www.gomogroup.com/case/storbolaget-tog-tillbaka-stafettpinnen/ | 2026-12-10 (was 2025-02-18) |
+| https://www.gomogroup.com/case/tillverkningsbolag-okad-komplexitet-i-b2b-forsaljning/ | 2026-12-10 (was 2025-02-21) |
+| https://www.gomogroup.com/case/vastsvenska-handelskammaren-fran-spretig-textproduktion-till-ai-styrd-precision/ | 2026-12-01 (was 2026-11-08) |
+| https://www.gomogroup.com/en/case/case-digital-marketing-and-growth-audit/ | 2026-12-10 (was 2025-08-04) |
+| https://www.gomogroup.com/en/case/case-tuv-nord/ | 2026-12-10 (was 2025-02-18) |
+| https://www.gomogroup.com/en/case/digital-marketing-for-disruptor/ | 2026-12-10 (was 2025-03-03) |
+| https://www.gomogroup.com/en/case/digitalizing-the-sales-process-to-create-growth-via-pull-marketing-seo/ | 2026-12-10 (was 2025-02-18) |
+| https://www.gomogroup.com/en/case/how-this-big-company-acted-fast-and-took-back-the-lead/ | 2026-12-10 (was 2025-02-18) |
+| https://www.gomogroup.com/en/case/increased-conversions-and-a-strong-market-position-through-a-digital-shift/ | 2026-12-10 (was 2025-02-18) |
+| https://www.gomogroup.com/en/insight/ai-in-marketing-the-end-of-website-traffic-as-we-know-it/ | 2026-12-10 (was 2026-02-17) |
+| https://www.gomogroup.com/en/insight/cmos-of-the-future-stefan-lorentzson/ | 2026-12-10 (was 2024-05-15) |
+| https://www.gomogroup.com/en/insight/cmos-of-tomorrow-kristina-alstermark/ | 2026-12-10 (was 2026-02-20) |
+| https://www.gomogroup.com/en/insight/engineering-job-opportunities-post-engineering-jobs-go-mo-group/ | 2026-12-10 (was 2026-06-04) |
+| https://www.gomogroup.com/en/insight/geo-ai-search-glossary/ | 2026-12-02 (was 2026-09-30) |
+| https://www.gomogroup.com/en/insight/google-ai-search-optimisation-guide/ | 2026-12-10 (was 2026-10-15) |
+| https://www.gomogroup.com/en/insight/how-to-win-organically-on-linkedin/ | 2026-12-10 (was 2026-10-22) |
+| https://www.gomogroup.com/en/insight/paradigm-shift-in-digital-marketing/ | 2026-12-10 (was 2024-05-10) |
+| https://www.gomogroup.com/en/insight/the-cmos-of-the-future-interview-with-yaya-selva/ | 2026-12-10 (was 2024-05-15) |
+| https://www.gomogroup.com/en/insight/the-ethical-frontier-shaping-the-future-with-generative-ai/ | 2026-12-10 (was 2026-11-09) |
+| https://www.gomogroup.com/en/insight/the-relationship-between-seo-and-ux/ | 2026-12-08 (was 2024-05-09) |
+| https://www.gomogroup.com/en/insight/website-security-and-rankings/ | 2026-12-01 (was 2026-06-04) |
+| https://www.gomogroup.com/en/services/sea-search-engine-advertising/ | 2026-12-10 (was 2026-03-11) |
+| https://www.gomogroup.com/en/solution/segment-b2b-saas-tech/ | 2026-12-10 (was 2026-03-24) |
+| https://www.gomogroup.com/en/team/rickard-koskenniemi/ | 2026-12-10 (was 2026-03-12) |
+| https://www.gomogroup.com/insikter/ar-ai-framtiden-for-bygg-och-fastighetsbranschen-go-mo-group/ | 2026-12-10 (was 2026-02-17) |
+| https://www.gomogroup.com/insikter/brewhouse-skriver-om-gomo-groups-seo-seminarium/ | 2026-12-10 (was 2024-05-10) |
+| https://www.gomogroup.com/insikter/chatgpt-ads-vs-google-ads-tidiga-b2b-resultat-go-mo-group/ | 2026-12-01 (was 2026-10-21) |
+| https://www.gomogroup.com/insikter/cmos-of-tomorrow-kristina-rillion/ | 2026-12-10 (was 2026-02-20) |
+| https://www.gomogroup.com/insikter/det-ar-2015-varje-foretag-bor-ha-en-funktionell-hemsida/ | 2026-12-10 (was 2024-05-10) |
+| https://www.gomogroup.com/insikter/digitala-marknadsforingsforetag/ | 2026-12-10 (was 2024-05-11) |
+| https://www.gomogroup.com/insikter/era-kopare-fragar-ai-finns-ert-varumarke-med-i-svaret/ | 2026-12-10 (was 2026-11-05) |
+| https://www.gomogroup.com/insikter/framtidens-sok-ar-redan-har-och-forandrar-digital-strategi-for-b2b-bolag/ | 2026-12-10 (was 2026-06-24) |
+| https://www.gomogroup.com/insikter/generativ-ai-en-katalysator-for-affarsomvandling-go-mo-group/ | 2026-12-10 (was 2026-02-17) |
+| https://www.gomogroup.com/insikter/generativ-ai-en-omvandlande-kraft-i-affarsvarlden/ | 2026-12-10 (was 2024-05-08) |
+| https://www.gomogroup.com/insikter/geo-ai-sok-ordlista/ | 2026-12-02 (was 2026-10-05) |
+| https://www.gomogroup.com/insikter/googles-mum-uppdatering/ | 2026-12-10 (was 2026-02-20) |
+| https://www.gomogroup.com/insikter/implementera-datadriven-marknadsforing/ | 2026-12-10 (was 2024-05-14) |
+| https://www.gomogroup.com/insikter/inblick-i-partnerskapet-som-formar-nasta-fas-av-sverige-indien-samarbetet/ | 2026-12-10 (was 2026-06-03) |
+| https://www.gomogroup.com/insikter/konverterar-besokare-fran-chatgpt-och-andra-ai-assistenter-battre/ | 2026-12-10 (was 2026-10-22) |
+| https://www.gomogroup.com/insikter/pull-marketing-utmana-villkoren/ | 2026-12-10 (was 2024-09-03) |
+| https://www.gomogroup.com/insikter/responsiv-design-leverantor/ | 2026-12-10 (was 2024-05-11) |
+| https://www.gomogroup.com/insikter/sefina-pantbank-valjer-go-mo-group-som-seo-leverantor/ | 2026-12-10 (was 2024-05-10) |
+| https://www.gomogroup.com/insikter/seo-analys-och-effektiv-sokmotoroptimering/ | 2026-12-10 (was 2024-05-10) |
+| https://www.gomogroup.com/insikter/seo-byra-stockholm/ | 2026-12-10 (was 2026-02-20) |
+| https://www.gomogroup.com/insikter/seo-uppdateringar-som-kommer-forandra-marknadschefens-satt-att-arbeta/ | 2026-12-10 (was 2024-05-10) |
+| https://www.gomogroup.com/insikter/snabbrorliga-ledare-accelererar-med-datadriven-pull-marketing/ | 2026-12-10 (was 2024-05-09) |
+| https://www.gomogroup.com/insikter/the-ethical-frontier-generative-ai/ | 2026-12-01 (was 2026-11-09) |
+| https://www.gomogroup.com/insikter/tillvaxtstrategi/ | 2026-12-10 (was 2026-02-20) |
+| https://www.gomogroup.com/insikter/utnyttja-googles-data-for-att-vinna-den-verkliga-effekten-av-b2b-seo/ | 2026-12-10 (was 2024-05-14) |
+| https://www.gomogroup.com/insikter/valkommen-till-den-agentiska-eran-nar-din-nasta-kund-kan-vara-en-ai/ | 2026-12-10 (was 2026-06-03) |
+| https://www.gomogroup.com/insikter/vinn-marknadsandelar-via-pull-marknadsforing/ | 2026-12-10 (was 2024-05-10) |
+| https://www.gomogroup.com/solution/segment-b2b-saas-tech/ | 2026-12-10 (was 2026-05-13) |
+| https://www.gomogroup.com/vara-tjanster/seo-sokmotorsoptimering/ | 2026-12-10 (was 2024-05-28) |
+
+**Every other indexed page (144)** is unchanged apart from the site-wide elements described above. Its crawl text in `_source/md/` is refreshed.
+
+**Language pairs.** `/en/case/generative-ai-from-hype-to-real-business-value/` is paired again, with `/case/generativ-ai-fran-hype-till-faktisk-affarsnytta-2/`. The two new cases are paired with their Swedish versions. `data-driven-pr` and `cmos-of-tomorrow-niklas-digiexam` are now paired in the page index as in the case data (the site outputs no hreflang pair for them). `/en/event/b2b-geo-seminar-may-2026/` is no longer listed as its own Swedish version (a v1.4.0 error). 200 pages are paired.
+
+### Data changes
+- **Case studies: 31 → 34.**
+  - Added `ai-training-daily-ai-habit`, `published-answers-lifted-google-ai-citations-from-16-to-27` and `auag-funds-generative-engine-optimization-case-study`. Each has the challenge, solution, results and FAQ figures from its case page. AuAg Funds is named because the case page names it.
+  - `generative-ai-from-hype-to-real-business-value` has a Swedish URL again (`…-2/`) and both languages.
+  - Fixed a truncated headline on the 1200% ROMI construction case ("ROM" → "ROMI").
+  - `datePublished`/`dateModified` now follow the live pages for every case (20 updated).
+- **Team: 34 → 39.** Pratiksha Jondhalekar, Khushi Dadhich, Shikhar Deopa, Sahil Sawant and Rutuja Parge added from the about pages' team grid. 10 job titles updated (see the about pages above). Ville Olsson is now listed in both languages. Jens Gustavsson (Volvo Group) and Anja Simonsson (Munters) appear on the about pages only as client testimonials and are not added. Contact details (emails, phones, LinkedIn) were checked against both contact pages and are unchanged.
+- **Insights (174, no change in count).**
+  - 102 `dateModified` values, 42 summaries (meta descriptions) and 29 SEO titles follow the live pages. 16 page titles (14 Swedish, 2 English) dropped the "av/by Gabriel Ghavami" byline.
+  - New authors on 3 articles: `b2b-sales-as-we-know-it-is-dead` (Gabriel Ghavami), `project-management-challenges-and-solutions` (Henrik Anderberg) and `voice-search-optimization` (Shweta Dabholkar).
+  - Reading time: 18 articles that had none now have one, and 6 values changed with the site's own estimate.
+- **Services (25) and solutions (6):** no services added or removed, no price changes. `dateModified` updated on 8 services and 3 solutions.
+- **Company:** offices, phone numbers and emails unchanged. The founding year stays 2013 (confirmed by GO MO on 2026-11-17); the site's structured data still says 2014.
+
+### Fixes
+- `build_dataset.py` no longer lets the agent layer itself (`/agent/`) or media and file URLs into the page index. The `/agent/` page is now linked from the site header ("For AI agents"), so the crawl finds it.
+- `build_insights.py` falls back to the visible "READING TIME / LÄSTID" label where the site dropped Yoast's `twitter:data1` tag. The Yoast value is still preferred, and a label of 0 minutes is ignored. When the label is half or less of the previous release's value (new optional second argument: the previous `curated/insights.json`), the previous value is kept. This keeps the Swedish GEO glossary at 25 minutes (its label says 5 for ~8,000 words) and `sv-framtidens-marknadsforing-chatgpt3` at 10.
+- `build_dataset.py` rejects a language pair that points at the page itself or at a page in the same language. A pair carried over from v1.4.0 listed `/en/event/b2b-geo-seminar-may-2026/` as its own Swedish version. Where the site outputs no hreflang pair, the hand-curated pairs in the case, service and solution data are used before the previous release's pairs.
+- The case studies keep the editorial order from v1.4.0 (flagship cases first). A draft of this release had sorted them by date. The three new cases follow the other recent full cases.
+- The Volvo "36% non-branded organic traffic" stat now cites the home page, where the figure appears (in the case teaser), instead of the Volvo case page, which does not state it.
+- New output tests: no page is its own or a same-language alternate, and the curated `url_sv` matches the page index pair. Both failed on the previous build.
+- `openapi.json` now marks `CaseStudy.quote.author` and `quote.role`, `TeamMember.bio` and `TeamMember.languages` as nullable. The data has always used null there (unnamed quotes, people without a published bio), so strict clients rejected `case-studies.json` and `team.json` in v1.4.0 too. A new test suite (`tests/openapi_data.test.mjs`, run by `run-tests.sh`) validates every data file and its MCP copy against `openapi.json`.
+- The AuAg Funds case has no segment. A draft of this release labelled it SME, which the site does not say.
+- `build_dataset.py` takes a page's date from the live sitemap's `<lastmod>` (an optional `sitemap-lastmod.json` in the crawl folder) when the page has no modified-date tag of its own. This fills the one gap carried over from v1.4.0: `/en/services/chatgpt-ads/` now has `dateModified` 2026-10-27.
+- The crawler's meta-tag parser handled apostrophes badly and cut some descriptions short; the description fields were re-derived from the raw HTML.
+
+### Package changes
+- **Includes the v1.4.1 plugin fix** from `main` (entry below): `gomo-api/includes/class-sync.php` and its test `tests/php/sync_pages_test.php` (16 checks), which `run-tests.sh` now runs. The v1.4.0 folder this release started from did not have it.
+- Version **1.5.0** everywhere: `ard.json` (both entries), `agent-index.json`, `ai.txt`, `api-catalog.json`, `llms.txt`, the agent page, `openapi.json`, the WordPress plugin (`GOMO_API_VERSION`) and the MCP server (`package.json`, `VERSION`, `/health`). `SITE_CRAWLED` is 2026-12-14.
+- `ard.json` and every link to it (`robots-addition.txt` `Agentmap:`, `<link rel="ard">` on the agent page, `ai.txt`, `llms.txt`, `api-catalog.json`, `agent-index.json`) regenerated; the plugin's `/.well-known/ard.json` route, `<link rel="ard">` on every WordPress page and HTTP `Link` header checked. All use `https://www.gomogroup.com/.well-known/ard.json`.
+- `_source/curate_v1_5.py` records this release's curation of the curated JSON, so it can be re-run and reviewed.
+- `_source/live-v1.4-snapshot/` replaces `live-v1.3-snapshot/`: the discovery files that were live on 2026-12-14.
+- `DEPLOYMENT.md` and `SITE-FINDINGS.md` updated for this crawl. New findings: the live `robots.txt` has `Agentmap:` commented out, and pages are served without the ARD `Link` header.
+- No route, endpoint or MCP tool changed. `openapi.json` only marks four existing fields as nullable (see Fixes). All tests pass (`./run-tests.sh`).
+
 ## v1.4.1 (plugin patch, 2026-11-17)
 
 The first live "Sync now" on 2026-11-17 rebuilt the page index from raw WordPress permalinks. It added 7 URLs that redirect elsewhere, both `page-404` pages and `/en/home/`, and it dropped `/en/` and the three English event pages (333 URLs instead of 327). It also added 3 redirecting posts to `insights.json`. Only the WordPress plugin changes; the package data, discovery files and MCP server are unchanged.
@@ -210,4 +538,4 @@ None of the v1.3.0 URLs now redirect. Known redirecting URLs stay out of the ind
 
 ## v1.3.0 (Oct 2026)
 
-Crawled 2026-10-19: 314 URLs. Swedish coverage, insights/events/careers/pages endpoints, rewritten sync, snapshot publication and the dedicated MCP host. Released at the repository root in commit `010040c` ("Publish October package at repository root").
+Crawled 2026-10-19: 314 URLs. Swedish coverage, insights/events/careers/pages endpoints, rewritten sync, snapshot publication and the dedicated MCP host. See the `Oct 2026/` package.

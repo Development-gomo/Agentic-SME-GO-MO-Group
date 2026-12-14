@@ -59,7 +59,7 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 
 ## Key Results
 
-- [Leading B2B e-commerce player in the construction industry — We helped a B2B construction company to reach 1200% ROM](https://www.gomogroup.com/en/case/how-a-b2b-company-in-the-construction-sector-reached-1200-romi/): 1200%+ ROMI (digital channels, during the 2024–2025 construction downturn); 12x Return on digital investment (digital channels generated 12x the resources invested; every krona invested returned more than 12 kronor); 2x Paid search investment (client doubled its Google and Bing Ads investment)
+- [Leading B2B e-commerce player in the construction industry — We helped a B2B construction company to reach 1200% ROMI](https://www.gomogroup.com/en/case/how-a-b2b-company-in-the-construction-sector-reached-1200-romi/): 1200%+ ROMI (digital channels, during the 2024–2025 construction downturn); 12x Return on digital investment (digital channels generated 12x the resources invested; every krona invested returned more than 12 kronor); 2x Paid search investment (client doubled its Google and Bing Ads investment)
 - [Fortune 500 heavy-equipment manufacturer — How generative AI and SEO automation delivered 32 times more organic clicks in B2B e-commerce](https://www.gomogroup.com/en/case/seo-automation-gen-ai-b2b-ecommerce/): 32x Organic clicks per month (from 250 (December 2024) to about 8,100 (August 2026)); 43x Organic impressions per month (from about 4,300 (December 2024) to about 185,000 (August 2026)); 7 Average Google position (up from 15 in December 2024, from page two to page one)
 - [Swedish industrial manufacturer (EUR 10B+ revenue, 180+ countries) — Enterprise Digital Marketing for a Swedish Manufacturing Giant](https://www.gomogroup.com/en/case/swedish-manufacturer-enterprise-digital-marketing/): 2% → 7% Share of digital revenue (one business area, India market); +318% Digital leads; -43% Cost per lead (year over year)
 - [TÜV NORD Scandinavia — B2B marketing transforming you to thought leaders](https://www.gomogroup.com/en/case/case-tuv-nord/): +800% Website leads (from a brand new website); +175% Organic traffic; +100% Unique visitors
@@ -74,6 +74,9 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [Medical-technology manufacturer — A MedTech company needed to fill the room. We did it with the right people.](https://www.gomogroup.com/en/case/medtech-webinar-b2b-event-marketing/): +36% Registrations vs target (over the registration target in the campaign plan); +20% Attendance vs target (live and on-demand combined); 44% Show-up rate (top of a 35–45% industry benchmark)
 - [Swedish B2B manufacturer of specialist technical equipment — The first Swedish B2B website with a full agentic layer](https://www.gomogroup.com/en/case/first-swedish-b2b-website-full-agentic-layer/): 3/3 Google Agentic Browsing checks passed (up from 1/3 (PageSpeed Insights agent-readiness category)); 5/5 AI platforms rating the site agent-friendly; 7/7 Agent components found by every platform
 - [Established Swedish language and translation services provider — From invisible to AI agents to built for them](https://www.gomogroup.com/en/case/translation-agency-agentic-web-layer/): 3/3 Google Agentic Browsing checks passed (up from 2 of 2 applicable); 5/5 AI platforms that independently confirmed the build (Claude, ChatGPT, Gemini, Grok and Perplexity); 11 Read-only MCP tools live (MCP server found by all five platforms)
+- [Two Swedish companies (an audit and advisory firm and a technical trading company) — 5,000 people trained since 2023: what turns AI into a daily habit](https://www.gomogroup.com/en/case/ai-training-daily-ai-habit/): 57% Employees using AI every day (107 respondents at two trained companies, eight to ten weeks after training (Nov 2026)); 89% Employees using AI at least weekly (same survey); 66% Daily AI use after two full days of training (audit and advisory firm, 50 respondents; three hours of training: 49%; no training yet: 31% (4 of 13))
+- [Century-old Swedish industrial manufacturer (name withheld) — Publishing answers raised Google AI citations from 16% to 27%](https://www.gomogroup.com/en/case/published-answers-lifted-google-ai-citations-from-16-to-27/): ~27% Google AI answers citing the site, questions with a published answer (up from ~16%; 21 questions; Google AI Overviews and AI Mode combined; 26–29 Oct vs 17–20 Nov 2026); ~7% Google AI answers citing the site, questions still waiting for an answer (up from ~6%; 16-question comparison group); ~12% Google AI answers citing the site, all tracked questions (up from ~8%; 130 questions)
+- [AuAg Funds — Invisible to ChatGPT. Now AI search brings in 100+ conversions](https://www.gomogroup.com/en/case/auag-funds-generative-engine-optimization-case-study/): 116 Conversions from AI tools (from zero AI visits (Jan–May 2026)); 12.4% Conversion rate of AI-tool visitors (against about 10% for organic search and email (GA4 key events)); +116% Non-brand Google impressions (Sep to Nov 2026)
 - [Best Western Park Airport Hotel — Hotellet som tog tillbaka sin digitala affär med SEO](https://www.gomogroup.com/case/case-hotellet-som-tog-tillbaka-sin-digitala-affar-med-hjalp-av-seo/): ~700 → 1,750+ Organic visitors per month; +815% Page views for 'Long-term parking' content; +462% 'Book' button clicks (from 54 to 304 clicks per month)
 - [Leading income-insurance company — Digitala processer möjliggjorde tillväxt för försäkringsbranschen](https://www.gomogroup.com/case/digital-marknadsforing-forsakringsbolag/): +70% Digital sales; +50% Qualified lead generation
 - [Fru Bohlin — Litet företag blev digitalt, SEO-trafik ökade med 1200 %](https://www.gomogroup.com/case/inredningsbolaget-blev-digitalt/): +1,180% Organic traffic (vs before the engagement (page headline states +1,255% traffic; title states +1200% SEO traffic)); +3,800% Search-ad traffic (after the engagement started); SEK 2.7M → just under SEK 16M Client turnover (company turnover 2014 → 2020; GO MO engagement 2015–2019)
@@ -127,7 +130,7 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 
 ## Case Studies
 
-- [We helped a B2B construction company to reach 1200% ROM](https://www.gomogroup.com/en/case/how-a-b2b-company-in-the-construction-sector-reached-1200-romi/) (sv: [Hur ett B2B-företag i byggsektorn nådde 1200% ROMI](https://www.gomogroup.com/case/hur-ett-b2b-foretag-i-byggsektorn-nadde-1200-romi/))
+- [We helped a B2B construction company to reach 1200% ROMI](https://www.gomogroup.com/en/case/how-a-b2b-company-in-the-construction-sector-reached-1200-romi/) (sv: [Hur ett B2B-företag i byggsektorn nådde 1200% ROMI](https://www.gomogroup.com/case/hur-ett-b2b-foretag-i-byggsektorn-nadde-1200-romi/))
 - [How generative AI and SEO automation delivered 32 times more organic clicks in B2B e-commerce](https://www.gomogroup.com/en/case/seo-automation-gen-ai-b2b-ecommerce/) (sv: [Hur generativ AI och SEO-automation gav 32 gånger fler organiska klick i B2B-e-handel](https://www.gomogroup.com/case/seo-automation-gen-ai-b2b-e-handel/))
 - [Enterprise Digital Marketing for a Swedish Manufacturing Giant](https://www.gomogroup.com/en/case/swedish-manufacturer-enterprise-digital-marketing/) (sv: [Så använde vi slutkundens sökbeteende för att öka den digitala intäktsandelen från 2% till 7%](https://www.gomogroup.com/case/svenskt-foretag-enterprise-digital-marknadsforing/))
 - [Data Driven PR Research for a Global Transport Leader](https://www.gomogroup.com/en/case/data-driven-pr/) (sv: [Datadriven PR för en global ledare inom transport](https://www.gomogroup.com/case/datadriven-pr/))
@@ -141,13 +144,16 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [Digital marketing for dental health company](https://www.gomogroup.com/en/case/marketing-for-dental-industry/) (sv: [SEO för företag inom tandvården](https://www.gomogroup.com/case/tandvarden-dental/))
 - [SEO and business development for global markets by Gabriel Ghavami](https://www.gomogroup.com/en/case/seo-for-global-giants-volvo-group/) (sv: [B2B SEO för den globala ledaren Volvo](https://www.gomogroup.com/case/b2b-seo-for-den-globala-ledaren-volvo/))
 - [The SEO Strategy That Won in a Market Shift](https://www.gomogroup.com/en/case/seo-shift-in-sudden-market-shift/) (sv: [SEO-omställning lät bolaget stå starkt i marknadsskifte](https://www.gomogroup.com/case/seo-omstallning-i-plotsligt-marknadsskifte/))
-- [Streamline with AI workshops](https://www.gomogroup.com/en/case/generative-ai-from-hype-to-real-business-value/)
+- [Streamline with AI workshops](https://www.gomogroup.com/en/case/generative-ai-from-hype-to-real-business-value/) (sv: [Effektivisera med AI-workshops](https://www.gomogroup.com/case/generativ-ai-fran-hype-till-faktisk-affarsnytta-2/))
 - [GO MO Elevated HighFive’s AI Initiative](https://www.gomogroup.com/en/case/how-the-highfive-group-turned-ai-potential-into-real-business-value/) (sv: [GO MO lyfte HighFives AI-satsning](https://www.gomogroup.com/case/hur-highfive-gruppen-tog-kontroll-over-sin-ai-potential/))
 - [Streamlining Content Creation with AI](https://www.gomogroup.com/en/case/the-west-sweden-chamber-of-commerce-from-scattered-content-creation-to-ai-driven-precision/) (sv: [Västsvenska Handelskammaren: från spretig textproduktion till AI-styrd precision med egen GPT](https://www.gomogroup.com/case/vastsvenska-handelskammaren-fran-spretig-textproduktion-till-ai-styrd-precision/))
 - [How segmented B2B outreach generated 15 Sales Qualified Leads](https://www.gomogroup.com/en/case/how-segmented-b2b-outreach-generated-15-sales-qualified-leads/) (sv: [Så gav en segmenterad B2B-kampanj 15 kvalificerade leads](https://www.gomogroup.com/case/sa-gav-en-segmenterad-b2b-kampanj-15-kvalificerade-leads/))
 - [A MedTech company needed to fill the room. We did it with the right people.](https://www.gomogroup.com/en/case/medtech-webinar-b2b-event-marketing/) (sv: [Så lockade ett medicinteknikföretag deltagare från cirka 115 organisationer till sitt webbinarium](https://www.gomogroup.com/case/medtech-webbinarium-b2b-eventmarknadsforing/))
 - [The first Swedish B2B website with a full agentic layer](https://www.gomogroup.com/en/case/first-swedish-b2b-website-full-agentic-layer/) (sv: [Den första svenska B2B-webbplatsen med ett komplett agentiskt lager](https://www.gomogroup.com/case/forsta-svenska-b2b-webbplatsen-med-agentiskt-lager/))
 - [From invisible to AI agents to built for them](https://www.gomogroup.com/en/case/translation-agency-agentic-web-layer/)
+- [5,000 people trained since 2023: what turns AI into a daily habit](https://www.gomogroup.com/en/case/ai-training-daily-ai-habit/) (sv: [Så blir AI en del av arbetsdagen: lärdomar från fler än 5 000 utbildade sedan 2023](https://www.gomogroup.com/case/sa-blir-ai-en-del-av-arbetsdagen-lardomar-fran-fler-an-5-000-utbildade-sedan-2023/))
+- [Publishing answers raised Google AI citations from 16% to 27%](https://www.gomogroup.com/en/case/published-answers-lifted-google-ai-citations-from-16-to-27/) (sv: [Publicerade svar lyfte citeringarna i Google AI från 16 % till 27 %](https://www.gomogroup.com/case/publicerade-svar-lyfte-google-ai-citeringar-fran-16-till-27/))
+- [Invisible to ChatGPT. Now AI search brings in 100+ conversions](https://www.gomogroup.com/en/case/auag-funds-generative-engine-optimization-case-study/)
 - [Case: Enterprise Digital Marketing & Growth Audit](https://www.gomogroup.com/en/case/case-digital-marketing-and-growth-audit/)
 - [CMOs of the Future: Digiexam, Niklas Borgström](https://www.gomogroup.com/en/case/cmos-of-tomorrow-niklas-digiexam/) (sv: [Framtidens CMO:er: Digiexam, Niklas Borgström](https://www.gomogroup.com/insikter/cmos-of-tomorrow-niklas-digiexam/))
 - [AI generated Brand images](https://www.gomogroup.com/en/case/ai-generated-brand-images/) (sv: [AI-genererade varumärkesbilder](https://www.gomogroup.com/case/ai-genererade-varumarkesbilder/))
@@ -174,27 +180,32 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 - [Oliver Sträng Paschetto — Commercial Strategy Lead](https://www.gomogroup.com/en/team/oliver-strang-paschetto/)
 - Avichal Singh — Head of Paid Marketing
 - Anna Håkansson — Accounting Officer & Financial Manager
-- Priya Bhoi — Design Strategist
+- Priya Bhoi — Team lead - Design
 - Gaurav Khetan — Head of Development
-- Veeraj Dattatray Jadhav — Full Stack Developer
-- Prasad Gokhale — Full Stack Developer
-- Shashank Ambagade — Full Stack Developer
+- Veeraj Dattatray Jadhav — Sr. Full Stack Developer
+- Prasad Gokhale — Sr. Full Stack Developer
+- Shashank Ambagade — Sr. Full Stack Developer
 - Jonathan Pinto — Specialist - Digital Marketing
 - Vishal Kawade — Technical Specialist
 - Bezaleel Mathai — Specialist - Digital Marketing
 - S Vishnu Vardhan Adithya — Segment Lead - Digital Marketing
-- Mridul Malhotra — Specialist - Digital Marketing
-- Jigar Kantilal Dhulla — Sr. Software Engineer
-- Meenal Yelsangikar — UI Designer
-- Roshni Bhuta — Sr. SEO Analyst
-- Pratik Chiwarkar — Sr. WordPress Developer
+- Mridul Malhotra — AI & Digital Marketing Engineer
+- Jigar Kantilal Dhulla — Engineering Manager
+- Meenal Yelsangikar — UI/UX Designer
+- Roshni Bhuta — Segment Lead - Digital Marketing
+- Pratik Chiwarkar — Full Stack Developer
 - Muthu Durga — Sr. SEO Analyst
-- Krantiraj Mohanrao Patil — Sr. Paid Marketing Analyst
+- Krantiraj Mohanrao Patil — Sr. Analyst - Paid Marketing
 - Tanya Ann — UI/UX Designer
 - Sohom Niyogi — Sr. Paid Marketing Analyst
 - Aasim Sayyad — Sr. SEO Analyst
 - Oliver Wilkenson — Digital Creator
 - Ville Olsson — Copywriter
+- Pratiksha Jondhalekar — Jr. Recruitment Specialist
+- Khushi Dadhich — Sr. Human Resource Specialist
+- Shikhar Deopa — Sr. SEO Analyst
+- Sahil Sawant — Marketing Automation Specialist
+- Rutuja Parge — Sr. SEO Analyst
 
 ## Events
 
@@ -415,7 +426,7 @@ På svenska: GO MO Group är en internationell digital marknadsföringsbyrå som
 
 ## Notes
 
-- Content verified against a full crawl of 327 public URLs (English + Swedish) on 2026-11-17.
+- Content verified against a full crawl of 333 public URLs (English + Swedish) on 2026-12-14.
 - GO MO Group is a services agency. Published prices exist only where stated above; all other work is quote-based.
 - Anonymised clients are kept anonymised exactly as on the site. Do not attribute results to a named company unless the case names it.
 - For structured data use the [REST API](https://www.gomogroup.com/agent/v1/index.json) or [MCP server](https://agent-mcp.gomogroup.com/mcp); for citations link the human page URL.

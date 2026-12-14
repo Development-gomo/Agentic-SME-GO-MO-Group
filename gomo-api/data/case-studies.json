@@ -7,7 +7,7 @@
         "hur-ett-b2b-foretag-i-byggsektorn-nadde-1200-romi"
       ],
       "client": "Leading B2B e-commerce player in the construction industry",
-      "headline": "We helped a B2B construction company to reach 1200% ROM",
+      "headline": "We helped a B2B construction company to reach 1200% ROMI",
       "headline_sv": "Hur ett B2B-företag i byggsektorn nådde 1200% ROMI",
       "industry": "construction",
       "segment": "sme",
@@ -48,7 +48,7 @@
         "sv"
       ],
       "datePublished": "2026-01-07",
-      "dateModified": "2026-10-01",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -176,7 +176,7 @@
         "sv"
       ],
       "datePublished": "2025-01-02",
-      "dateModified": "2026-02-20",
+      "dateModified": "2026-12-10",
       "kind": "case-study",
       "client_note": "Anonymised on the English page; the Swedish page names the client. Kept anonymised pending GO MO confirmation."
     },
@@ -207,7 +207,7 @@
         "sv"
       ],
       "datePublished": "2025-01-14",
-      "dateModified": "2025-11-05",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -301,7 +301,7 @@
         "sv"
       ],
       "datePublished": "2020-09-11",
-      "dateModified": "2025-02-18",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -365,7 +365,7 @@
         "sv"
       ],
       "datePublished": "2023-08-19",
-      "dateModified": "2025-03-03",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -411,7 +411,7 @@
         "sv"
       ],
       "datePublished": "2022-10-29",
-      "dateModified": "2025-03-03",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -484,7 +484,7 @@
         "sv"
       ],
       "datePublished": "2023-04-01",
-      "dateModified": "2025-02-18",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -518,7 +518,7 @@
         "sv"
       ],
       "datePublished": "2018-09-12",
-      "dateModified": "2025-02-18",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -573,7 +573,7 @@
         "sv"
       ],
       "datePublished": "2024-02-15",
-      "dateModified": "2025-02-21",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -687,7 +687,7 @@
         "sv"
       ],
       "datePublished": "2017-05-14",
-      "dateModified": "2025-04-30",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -735,13 +735,14 @@
         "sv"
       ],
       "datePublished": "2020-05-06",
-      "dateModified": "2025-03-03",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
       "id": "generative-ai-from-hype-to-real-business-value",
       "aliases": [
-        "generativ-ai-fran-hype-till-faktisk-affarsnytta"
+        "generativ-ai-fran-hype-till-faktisk-affarsnytta",
+        "generativ-ai-fran-hype-till-faktisk-affarsnytta-2"
       ],
       "client": "Workshop participants (incl. Swedavia)",
       "headline": "Streamline with AI workshops",
@@ -761,12 +762,13 @@
         "role": "Participant, Swedavia"
       },
       "url": "https://www.gomogroup.com/en/case/generative-ai-from-hype-to-real-business-value/",
-      "url_sv": null,
+      "url_sv": "https://www.gomogroup.com/case/generativ-ai-fran-hype-till-faktisk-affarsnytta-2/",
       "languages": [
-        "en"
+        "en",
+        "sv"
       ],
       "datePublished": "2025-07-31",
-      "dateModified": "2025-09-01",
+      "dateModified": "2026-12-09",
       "kind": "case-study"
     },
     {
@@ -844,7 +846,7 @@
         "sv"
       ],
       "datePublished": "2025-07-31",
-      "dateModified": "2026-11-08",
+      "dateModified": "2026-12-01",
       "kind": "case-study"
     },
     {
@@ -910,7 +912,7 @@
         "sv"
       ],
       "datePublished": "2026-10-01",
-      "dateModified": "2026-10-28",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -996,7 +998,7 @@
         "sv"
       ],
       "datePublished": "2026-10-13",
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -1110,6 +1112,187 @@
       "kind": "case-study"
     },
     {
+      "id": "ai-training-daily-ai-habit",
+      "aliases": [
+        "sa-blir-ai-en-del-av-arbetsdagen-lardomar-fran-fler-an-5-000-utbildade-sedan-2023"
+      ],
+      "client": "Two Swedish companies (an audit and advisory firm and a technical trading company)",
+      "headline": "5,000 people trained since 2023: what turns AI into a daily habit",
+      "headline_sv": "Så blir AI en del av arbetsdagen: lärdomar från fler än 5 000 utbildade sedan 2023",
+      "industry": "cross-industry",
+      "segment": null,
+      "services": [
+        "generative-ai"
+      ],
+      "challenge": "Since March 2023 GO MO Group has trained more than 1,000 companies and 5,000 people in western Sweden. The open question after any training is whether the habit sticks: weekly AI use reaches its ceiling quickly, while daily use still varies and is where the value shows.",
+      "solution": "Hands-on AI training on employees' own tasks after a clear yes from management: two full days at an audit and advisory firm and three hours for everyone at a technical trading company (September 2026). GO MO surveyed employees eight to ten weeks later, compared the answers with Copilot usage data at one company, drafted a permission-first AI policy and set out six follow-up steps (baseline survey, management workshop, policy, ambassadors, three workflows, re-measure).",
+      "summary_sv": "Två dagars AI-utbildning, tre timmar eller ingen alls. GO MO Groups enkäter på tre svenska företag visar hur utbildningstid syns i daglig användning.",
+      "results": [
+        {
+          "metric": "Employees using AI every day",
+          "value": "57%",
+          "context": "107 respondents at two trained companies, eight to ten weeks after training (Nov 2026)",
+          "period": "2026-11"
+        },
+        {
+          "metric": "Employees using AI at least weekly",
+          "value": "89%",
+          "context": "same survey",
+          "period": "2026-11"
+        },
+        {
+          "metric": "Daily AI use after two full days of training",
+          "value": "66%",
+          "context": "audit and advisory firm, 50 respondents; three hours of training: 49%; no training yet: 31% (4 of 13)",
+          "period": "2026-11"
+        },
+        {
+          "metric": "Daily users reporting large or very large value",
+          "value": "72%",
+          "context": "against 32% of weekly users (104 respondents, two companies)",
+          "period": "2026-11"
+        },
+        {
+          "metric": "People trained since 2023",
+          "value": "5,000",
+          "context": "more than 1,000 companies in western Sweden since March 2023",
+          "period": null
+        }
+      ],
+      "quote": null,
+      "url": "https://www.gomogroup.com/en/case/ai-training-daily-ai-habit/",
+      "url_sv": "https://www.gomogroup.com/case/sa-blir-ai-en-del-av-arbetsdagen-lardomar-fran-fler-an-5-000-utbildade-sedan-2023/",
+      "languages": [
+        "en",
+        "sv"
+      ],
+      "kind": "case-study",
+      "client_note": "Self-reported survey data from two GO MO clients; no pre-training baseline. Follow-up survey planned January to March 2027 (per the case page).",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-12-08"
+    },
+    {
+      "id": "published-answers-lifted-google-ai-citations-from-16-to-27",
+      "aliases": [
+        "publicerade-svar-lyfte-google-ai-citeringar-fran-16-till-27"
+      ],
+      "client": "Century-old Swedish industrial manufacturer (name withheld)",
+      "headline": "Publishing answers raised Google AI citations from 16% to 27%",
+      "headline_sv": "Publicerade svar lyfte citeringarna i Google AI från 16 % till 27 %",
+      "industry": "manufacturing",
+      "segment": "enterprise",
+      "services": [
+        "geo",
+        "seo"
+      ],
+      "challenge": "Engineers now ask AI search how to choose, mount or repair a part. Those answers mostly cited video platforms, resellers and competitors rather than the manufacturer's own site.",
+      "solution": "GO MO researched the real customer questions (nine data sources, close to 30 business units; the client's writers answered 231 questions) and published short question-and-answer blocks on the existing product and solution pages, on the same URLs. 130 questions were tracked daily on six AI engines from four days before go-live, with not-yet-published questions as a comparison group.",
+      "summary_sv": "Korta svar på kundernas frågor, direkt på produktsidorna. Så ökade en svensk industritillverkare sina citeringar i Google AI från 16 % till 27 % på tre veckor.",
+      "results": [
+        {
+          "metric": "Google AI answers citing the site, questions with a published answer",
+          "value": "~27%",
+          "context": "up from ~16%; 21 questions; Google AI Overviews and AI Mode combined; 26–29 Oct vs 17–20 Nov 2026",
+          "period": "3 weeks"
+        },
+        {
+          "metric": "Google AI answers citing the site, questions still waiting for an answer",
+          "value": "~7%",
+          "context": "up from ~6%; 16-question comparison group",
+          "period": "3 weeks"
+        },
+        {
+          "metric": "Google AI answers citing the site, all tracked questions",
+          "value": "~12%",
+          "context": "up from ~8%; 130 questions",
+          "period": "3 weeks"
+        },
+        {
+          "metric": "Answers naming the brand across six AI engines",
+          "value": "+40%",
+          "context": "7.6% to 10.7%, 130 questions",
+          "period": "3 weeks"
+        },
+        {
+          "metric": "Google Search Console impressions in one product area",
+          "value": "+48%",
+          "context": "19 days after go-live vs 19 days before; market demand grew 11% at most",
+          "period": "19 days"
+        }
+      ],
+      "quote": {
+        "text": "My take: the product page beats a new FAQ page, because it already has the trust. The hard part is finding the right questions.",
+        "author": "S Vishnu Vardhan Adithya",
+        "role": "GO MO Group"
+      },
+      "url": "https://www.gomogroup.com/en/case/published-answers-lifted-google-ai-citations-from-16-to-27/",
+      "url_sv": "https://www.gomogroup.com/case/publicerade-svar-lyfte-google-ai-citeringar-fran-16-till-27/",
+      "languages": [
+        "en",
+        "sv"
+      ],
+      "kind": "case-study",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-10"
+    },
+    {
+      "id": "auag-funds-generative-engine-optimization-case-study",
+      "aliases": [],
+      "client": "AuAg Funds",
+      "headline": "Invisible to ChatGPT. Now AI search brings in 100+ conversions",
+      "headline_sv": null,
+      "industry": "financial services",
+      "segment": null,
+      "services": [
+        "geo",
+        "seo"
+      ],
+      "challenge": "AuAg Funds, a Swedish precious-metals fund manager, was missing from the AI answers investors use for research: a technical barrier stopped AI tools reading the site, key pages and videos were missing from Google's index, and fund facts were not structured for AI to read and quote. It had zero AI visits from January to May 2026.",
+      "solution": "A four-step GEO programme: technical SEO to open the site to AI crawlers and search engines (live June 2026), structured data about the funds, brand and experts, answer engine optimisation around investors' questions with E-E-A-T signals, and AI visibility tracking per engine.",
+      "summary_sv": null,
+      "results": [
+        {
+          "metric": "Conversions from AI tools",
+          "value": "116",
+          "context": "from zero AI visits (Jan–May 2026)",
+          "period": "2026"
+        },
+        {
+          "metric": "Conversion rate of AI-tool visitors",
+          "value": "12.4%",
+          "context": "against about 10% for organic search and email (GA4 key events)",
+          "period": "2026"
+        },
+        {
+          "metric": "Non-brand Google impressions",
+          "value": "+116%",
+          "context": "Sep to Nov 2026",
+          "period": "Sep–Nov 2026"
+        },
+        {
+          "metric": "AI mentions",
+          "value": "+28%",
+          "context": "against the July 2026 baseline; 55 in total across Google AI Overviews, Gemini, ChatGPT and AI Mode",
+          "period": null
+        },
+        {
+          "metric": "Ranking in Sweden for “gold funds” and “live gold price”",
+          "value": "#1",
+          "context": null,
+          "period": "2026-10"
+        }
+      ],
+      "quote": null,
+      "url": "https://www.gomogroup.com/en/case/auag-funds-generative-engine-optimization-case-study/",
+      "url_sv": null,
+      "languages": [
+        "en"
+      ],
+      "kind": "case-study",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-10"
+    },
+    {
       "id": "case-digital-marketing-and-growth-audit",
       "aliases": [],
       "client": "Enterprise B2B organisations (illustrative, no named client)",
@@ -1133,7 +1316,7 @@
         "en"
       ],
       "datePublished": "2025-08-04",
-      "dateModified": "2025-08-04",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -1238,7 +1421,7 @@
         "sv"
       ],
       "datePublished": "2026-01-15",
-      "dateModified": "2026-06-03",
+      "dateModified": "2026-12-10",
       "kind": "showcase"
     },
     {
@@ -1295,7 +1478,7 @@
         "sv"
       ],
       "datePublished": "2026-01-20",
-      "dateModified": "2026-06-03",
+      "dateModified": "2026-12-10",
       "kind": "showcase"
     },
     {
@@ -1379,7 +1562,7 @@
         "sv"
       ],
       "datePublished": "2018-02-17",
-      "dateModified": "2025-02-18",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     },
     {
@@ -1470,14 +1653,14 @@
         "sv"
       ],
       "datePublished": "2020-02-17",
-      "dateModified": "2025-02-18",
+      "dateModified": "2026-12-10",
       "kind": "case-study"
     }
   ],
   "pagination": {
-    "total": 31,
+    "total": 34,
     "page": 1,
-    "per_page": 31,
+    "per_page": 34,
     "pages": 1
   },
   "_meta": {
@@ -1485,8 +1668,8 @@
     "endpoint": "case-studies",
     "canonical": "https://www.gomogroup.com",
     "api": "https://www.gomogroup.com/agent/v1",
-    "generated": "2026-11-17T00:00:00+00:00",
-    "version": "1.4.0",
+    "generated": "2026-12-14T00:00:00+00:00",
+    "version": "1.5.0",
     "languages": [
       "en",
       "sv"

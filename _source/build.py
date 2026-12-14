@@ -1,5 +1,5 @@
 """
-GO MO Group — Agentic Web Package v1.4 generator.
+GO MO Group — Agentic Web Package v1.5 generator.
 
 Reads the curated dataset in _source/curated/ (+ pages.json) and writes every deliverable,
 so URLs, counts and facts stay identical across all files:
@@ -26,9 +26,9 @@ OUT = HERE.parent
 API_DIR = OUT / "gomo-api"
 CUR = HERE / "curated"
 
-VERSION = "1.4.0"
+VERSION = "1.5.0"
 PAGE_PUBLISHED = "2026-05-26"
-SITE_CRAWLED = "2026-11-17"
+SITE_CRAWLED = "2026-12-14"
 TODAY = date.today().isoformat()
 SITE = "https://www.gomogroup.com"
 API = f"{SITE}/agent/v1"
@@ -207,13 +207,14 @@ def openapi():
         "id": s(), "aliases": arr(s()), "client": s(), "headline": s(), "headline_sv": nstr, "industry": s(),
         "segment": {"type": "string", "nullable": True, "enum": ["enterprise", "saas-tech", "sme", None]}, "services": arr(s()),
         "challenge": s(), "solution": s(), "summary_sv": nstr, "results": arr(ref("Result")),
-        "quote": {"type": "object", "nullable": True, "properties": {"text": s(), "author": s(), "role": s()}},
+        "quote": {"type": "object", "nullable": True, "properties": {"text": s(), "author": {"type": "string", "nullable": True, "description": "null when the page does not name the person"}, "role": nstr}},
         "url": {"type": "string", "format": "uri", "nullable": True}, "url_sv": {"type": "string", "format": "uri", "nullable": True},
         "languages": lang_items, "datePublished": s(format="date"), "dateModified": s(format="date"),
         "kind": s(enum=["case-study", "showcase", "interview"])}}
     schemas["TeamMember"] = {"type": "object", "required": ["id", "name"], "properties": {
-        "id": s(), "name": s(), "role": s(), "role_sv": nstr, "bio": s(), "email": nstr, "telephone": nstr,
-        "linkedin": nstr, "location": nstr, "url": nstr, "url_sv": nstr, "languages": lang_items, "leadership": {"type": "boolean"}}}
+        "id": s(), "name": s(), "role": s(), "role_sv": nstr, "bio": {"type": "string", "nullable": True, "description": "null when the site publishes no bio"}, "email": nstr, "telephone": nstr,
+        "linkedin": nstr, "location": nstr, "url": nstr, "url_sv": nstr,
+        "languages": {**lang_items, "nullable": True, "description": "Languages of the person's profile pages; null when unknown"}, "leadership": {"type": "boolean"}}}
     schemas["Office"] = {"type": "object", "required": ["id", "city", "country"], "properties": {
         k: (nstr if k in ("addressRegion", "email", "telephone") else s()) for k in
         ("id", "label", "city", "country", "countryCode", "streetAddress", "postalCode", "addressRegion", "email", "telephone", "timezone")}}
@@ -859,7 +860,7 @@ def robots_addition():
     bots = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-User", "Claude-SearchBot", "anthropic-ai", "PerplexityBot", "Perplexity-User",
             "Google-Extended", "GoogleOther", "Applebot-Extended", "CCBot", "cohere-ai", "Meta-ExternalAgent", "FacebookBot", "Amazonbot", "DuckAssistBot",
             "MistralAI-User", "Diffbot", "Omgilibot", "Bytespider"]
-    L = ["# ── GO MO Group: AI crawler allowlist (v1.4) ─────────────────────────",
+    L = ["# ── GO MO Group: AI crawler allowlist (v1.5) ─────────────────────────",
          "# Replace the existing AI block in https://www.gomogroup.com/robots.txt with this.",
          "# Grouped user-agents share one rule set (RFC 9309).", ""]
     L += [f"User-agent: {b}" for b in bots] + ["Allow: /", "Disallow: /wp-admin/", "Allow: /wp-admin/admin-ajax.php", ""]

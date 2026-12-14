@@ -14,7 +14,7 @@
       "data": {
         "name": "com.gomogroup/agent-mcp",
         "title": "GO MO Group",
-        "version": "1.4.0",
+        "version": "1.5.0",
         "description": "Read GO MO Group's services, prices, case studies, team, offices, insights, events and open roles in English and Swedish, and send a consent-gated B2B inquiry.",
         "websiteUrl": "https://www.gomogroup.com/en/services/agentic-web/",
         "remotes": [
@@ -110,8 +110,8 @@
         "sweden",
         "bilingual"
       ],
-      "version": "1.4.0",
-      "updatedAt": "2026-11-17T00:00:00Z"
+      "version": "1.5.0",
+      "updatedAt": "2026-12-14T00:00:00Z"
     },
     {
       "@context": "https://agenticresourcediscovery.org/context/v1",
@@ -145,8 +145,8 @@
         "b2b-marketing",
         "bilingual"
       ],
-      "version": "1.4.0",
-      "updatedAt": "2026-11-17T00:00:00Z"
+      "version": "1.5.0",
+      "updatedAt": "2026-12-14T00:00:00Z"
     }
   ]
 }

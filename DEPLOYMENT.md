@@ -1,10 +1,10 @@
-# GO MO Group: Agentic Web Package v1.4.0
+# GO MO Group: Agentic Web Package v1.5.0
 
-This release refreshes the live v1.3.0 package and extends it. It was built from a full Firecrawl crawl on 2026-11-17.
+This release refreshes the live v1.4.0 package. It was built from a full Firecrawl crawl on 2026-12-14.
 
-It covers **327 public URLs: 323 indexable pages plus 4 noindex team-profile URLs** (133 English, 194 Swedish), kept on request.
+It covers **333 public URLs: 329 indexable pages plus 4 noindex team-profile URLs** (136 English, 197 Swedish), kept on request.
 
-It adds an **Agentic Resource Discovery (ARD) manifest** at `/.well-known/ard.json`. All existing canonical URLs and API routes are unchanged, so existing integrations keep working.
+It is a complete, deployable package: every file is here, changed or not. The Agentic Resource Discovery (ARD) manifest at `/.well-known/ard.json` is carried over and updated to v1.5.0. All existing canonical URLs and API routes are unchanged, so existing integrations keep working.
 
 See `CHANGELOG.md` for every page added, updated or removed, and `SITE-FINDINGS.md` for issues on the live website.
 
@@ -12,17 +12,26 @@ See `CHANGELOG.md` for every page added, updated or removed, and `SITE-FINDINGS.
 
 | File | Deploys to | Notes |
 |---|---|---|
-| `agent-page.html` | `/agent/` | 465 KB of semantic HTML with JSON-LD. Bilingual: 25 services, 6 solutions, 31 cases, 174 insights (57 EN, 117 SV), 34 people, and a 327-URL page index (noindex URLs are tagged). |
+| `agent-page.html` | `/agent/` | 491 KB of semantic HTML with JSON-LD. Bilingual: 25 services, 6 solutions, 34 cases, 174 insights (57 EN, 117 SV), 39 people, and a 333-URL page index (noindex URLs are tagged). |
 | `agent-index.json` | `/agent/index.json` | Single-file JSON summary. It keeps every v1.2 key, adds the ARD manifest under `machineReadable`, and includes 50 FAQs. |
-| `llms.txt` | `/llms.txt` | 349 Markdown links, no bare URLs. Lists every EN and SV insight. |
+| `llms.txt` | `/llms.txt` | 358 Markdown links, no bare URLs. Lists every EN and SV insight. |
 | `ai.txt` | `/ai.txt` | Permissions, canonical sources (now including `ARD:`), language rules and the consent rule. |
 | `api-catalog.json` | `/api-catalog.json` | APIs.json 0.16, including the ARD manifest entry. |
-| `ard.json` | `/.well-known/ard.json` | **New.** ARD v0.91 manifest with two entries: the MCP server (inline server card, 12 tools) and the REST API (OpenAPI). **On SiteGround, upload it by hand** to `public_html/.well-known/ard.json` (see step 1). |
+| `ard.json` | `/.well-known/ard.json` | ARD v0.91 manifest with two entries: the MCP server (inline server card, 12 tools) and the REST API (OpenAPI). **On SiteGround, upload it by hand** to `public_html/.well-known/ard.json` (see step 1). |
 | `robots-addition.txt` | paste into the live `robots.txt` | AI crawler allowlist, `Sitemap:`, the new `Agentmap:` directive, and `Content-Signal`. |
-| `gomo-api/` | `wp-content/plugins/gomo-api/` | WordPress plugin v1.4.1. Serves `/agent/v1/*`, `/openapi.json`, `/.well-known/ard.json` and, optionally, `/agent/`, `/llms.txt`, `/ai.txt` and `/api-catalog.json`. |
-| `gomo-mcp/` | Render service at `https://agent-mcp.gomogroup.com/mcp` | MCP server v1.4.0 with 12 tools. Bundled read snapshots keep reads working when the WordPress origin is blocked. |
+| `gomo-api/` | `wp-content/plugins/gomo-api/` | WordPress plugin v1.5.0. Serves `/agent/v1/*`, `/openapi.json`, `/.well-known/ard.json` and, optionally, `/agent/`, `/llms.txt`, `/ai.txt` and `/api-catalog.json`. |
+| `gomo-mcp/` | Render service at `https://agent-mcp.gomogroup.com/mcp` | MCP server v1.5.0 with 12 tools. Bundled read snapshots keep reads working when the WordPress origin is blocked. |
 | `tests/`, `run-tests.sh` | not deployed | Plugin router and contact, sync merge, snapshot publication, generated outputs (including ARD conformance) and MCP protocol. Run `./run-tests.sh` before every deploy. |
-| `_source/` | not deployed | Crawl data (`pages.json`, `md/`), curated JSON, `build.py`, `build_dataset.py` and `build_insights.py`, which regenerate every file above. |
+| `_source/` | not deployed | Crawl data (`pages.json`, `md/`), curated JSON, `build.py`, `build_dataset.py`, `build_insights.py` and this release's curation pass `curate_v1_5.py`, which regenerate every file above. |
+
+### New in v1.5
+- **Includes the v1.4.1 plugin fix** already on `main`: "Sync now" builds the page index from real public URLs and leaves out redirects, 404 pages and non-canonical posts. See the v1.4.1 entry in `CHANGELOG.md`.
+- **Content refresh** from the 2026-12-14 crawl:
+  - 6 new pages: three new case studies (AI training and daily AI use, EN + SV; published answers lifting Google AI citations from 16% to 27%, EN + SV; AuAg Funds GEO, EN) and the restored Swedish version of the AI workshops case.
+  - No pages removed. 183 pages updated, mostly new SEO titles and meta descriptions from the site's 2026-12-10 republish.
+  - Team: 5 people added and 10 job titles updated.
+- **Generator fixes:** `build_dataset.py` no longer lets the agent layer itself (`/agent/`) or media URLs into the page index; `build_insights.py` falls back to the visible reading-time label where the site dropped the `twitter:data1` tag.
+- **Deployment gaps found on the live site** (v1.4.0): the `Agentmap:` line in the live `robots.txt` is commented out, and pages carry no HTTP `Link: …; rel="ard"` header. See step 5 and `SITE-FINDINGS.md`.
 
 ### New in v1.4
 - **`/.well-known/ard.json`** is an Agentic Resource Discovery manifest that Google Lighthouse checks in its Agentic Browsing audits. The site advertises it in four ways:
@@ -38,30 +47,15 @@ See `CHANGELOG.md` for every page added, updated or removed, and `SITE-FINDINGS.
 - **Language pairs follow the site's hreflang tags.** WPML now outputs them on 324 pages.
 - **Insights carry an `author`** where the page marks one up.
 
-## Upgrading a live v1.4.0 plugin to v1.4.1
-
-v1.4.1 only changes the plugin's sync code. The data files, the discovery files, `ard.json` and the MCP server are unchanged.
-
-1. Back up `wp-content/plugins/gomo-api/`, including `snapshots/`.
-2. Upload the two changed files over the live ones: `gomo-api/gomo-api.php` and `gomo-api/includes/class-sync.php`.
-3. **Delete `gomo-api/snapshots/current.json`.** The snapshot published by the v1.4.0 sync contains the faulty page index. Without the pointer, the site serves the clean bundled November data, and the next sync starts from that clean index.
-4. Purge the SiteGround and CDN caches, then confirm `/agent/v1/pages.json` lists 327 URLs and includes `/en/`.
-5. **Tools → GO MO Agent API → Sync now.** Read the report:
-   - "left out" lists every URL sync excluded, with the reason;
-   - "removed from the index" lists pages that no longer exist;
-   - "NEEDS REVIEW" lists new URLs it couldn't check live.
-   The page index should stay at about 327 URLs, keep `/en/` and the `/en/event/…` pages, and contain no `/page-404/` or `/en/home/`.
-6. Purge the caches again. The MCP server picks up the new data within 5 minutes.
-
 ## Deployment checklist
 
 ### 0. Before you start
-- [x] **Founding year confirmed as 2013** (GO MO Group, 2026-11-17). The package publishes 2013. The site's own structured data (2014) and one profile (2012) still need correcting in WordPress; see `SITE-FINDINGS.md`.
+- [x] **Founding year confirmed as 2013** (GO MO Group, 2026-11-17). The package publishes 2013. The site's own structured data (still 2014 on 2026-12-14) and one profile (2012) still need correcting in WordPress; see `SITE-FINDINGS.md`.
 - [ ] Run `./run-tests.sh` (after `npm ci` in `gomo-mcp/`). Every suite must pass.
 
 ### 1. WordPress plugin
 - [ ] Back up the entire current `wp-content/plugins/gomo-api/` folder, including `snapshots/`. Then replace it with this `gomo-api/` folder.
-- [ ] **Remove the active snapshot pointer `gomo-api/snapshots/current.json`** so the new bundled files become the baseline. Otherwise the v1.3.0 snapshot stays active.
+- [ ] **Remove the active snapshot pointer `gomo-api/snapshots/current.json`** so the new bundled files become the baseline. Otherwise the snapshot published by the last v1.4.x "Sync now" stays active and agents keep getting November data.
 - [ ] Make sure nothing physical sits at the plugin's URLs. Physical files take precedence over rewrite rules. Check for:
   - `/agent/index.json`;
   - root copies of `llms.txt`, `ai.txt`, `api-catalog.json` and `openapi.json`;
@@ -69,9 +63,9 @@ v1.4.1 only changes the plugin's sync code. The data files, the discovery files,
 
   (`/.well-known/ard.json` is the exception: on SiteGround it must be a physical file, see below.)
 - [ ] The plugin serves `/agent/` from `agent-page.html` by default. To keep a WordPress page at `/agent/` instead, untick the setting under **Tools → GO MO Agent API**.
-- [ ] **Upload `ard.json` to `public_html/.well-known/ard.json`.** SiteGround's nginx serves everything under `/.well-known/` straight from disk, so those requests never reach WordPress and the plugin's own `/.well-known/ard.json` route cannot answer there. Sync never updates this copy, so upload the package's `ard.json` again with every release. Static files on SiteGround get no `Access-Control-Allow-Origin` header; Lighthouse and server-side agents don't need it.
+- [ ] **Upload `ard.json` to `public_html/.well-known/ard.json`, replacing the November copy.** SiteGround's nginx serves everything under `/.well-known/` straight from disk, so those requests never reach WordPress and the plugin's own `/.well-known/ard.json` route cannot answer there. Sync never updates this copy, so upload the package's `ard.json` again with every release. Static files on SiteGround get no `Access-Control-Allow-Origin` header; Lighthouse and server-side agents don't need it.
 - [ ] **Settings → Permalinks → Save.** Without this, every plugin route returns 404.
-- [ ] **Tools → GO MO Agent API → Sync now.** Check the report for "NEEDS CURATION", and confirm it ends with **Published complete snapshot**. A `FAILED` report means the previous publication is still active; fix the reported error before retrying.
+- [ ] **Tools → GO MO Agent API → Sync now.** Check the report for "NEEDS CURATION", and confirm it ends with **Published complete snapshot**. Also read the sync page-index sections: "left out" (each excluded URL and why), "removed from the index" and "NEEDS REVIEW" (new URLs it couldn't check live). The page index should stay at about 333 URLs, keep `/en/` and the `/en/event/…` pages, and contain no `/page-404/` or `/en/home/`. A `FAILED` report means the previous publication is still active; fix the reported error before retrying.
 - [ ] Exclude the machine-readable routes from host page caching (including `/.well-known/ard.json`), then purge CDN and page caches. The plugin sends `max-age=0, must-revalidate`.
 - [ ] Verify:
 
@@ -165,7 +159,7 @@ Updating the bundled files alone does not change a snapshot that is already acti
 
 ### 2. MCP server: dedicated Render custom domain
 
-The full-build repository holds this package's contents at its root. The MCP repository holds the contents of `gomo-mcp/` at its root. Tag the release `november-2026.1` in both when you push it.
+The full-build repository holds this package's contents at its root. The MCP repository holds the contents of `gomo-mcp/` at its root. Tag the release `december-2026.1` in both when you push it.
 
 - [ ] Render service source: `Development-gomo/Agentic-MCP-SME-GO-MO-Group`, branch `main`, root directory blank (repository root).
 - [ ] Build with `npm ci && npm run build`; start with `npm start`. Render supplies `PORT`.
@@ -186,7 +180,7 @@ curl -fsS https://agent-mcp.gomogroup.com/health
 curl -fsS https://agent-mcp.gomogroup.com/tools
 ```
 
-- `/health` should identify `gomo-group`, version `1.4.0`, and report each read collection's cache status.
+- `/health` should identify `gomo-group`, version `1.5.0`, and report each read collection's cache status.
 - `/ready` returns 200 only while every read collection has usable data; use it as the readiness probe. Since v1.4 the server refreshes every collection at startup and keeps them fresh in the background, whether or not tools are being called: healthy collections every 5 minutes, failed ones retried every minute. A failing `/ready` also triggers a (throttled) refresh. An instance that starts with expired bundled data becomes ready by itself once WordPress answers.
 - [ ] In `/health`, check that each collection reports `"source": "upstream"` within a few minutes of deploy. If they stay `"bundled"` with an `upstream_error` that mentions HTML or a challenge, SiteGround is blocking Render. Allowlist the `GomoGroup-Agent/1.0` user agent or Render's outbound IPs in SiteGround's bot protection.
 - [ ] Check proxy handling. Run this twice from one network and once from another (for example, office and a mobile hotspot):
@@ -218,7 +212,7 @@ location / {
 ```
 
 ### 3. robots.txt
-- [ ] Replace the AI block in the live `robots.txt` with `robots-addition.txt`. Compared with v1.3, it adds `Agentmap: https://www.gomogroup.com/.well-known/ard.json`, which Lighthouse uses to find the ARD manifest.
+- [ ] Replace the AI block in the live `robots.txt` with `robots-addition.txt`. It is unchanged from v1.4 apart from its heading. **The live file still has the `Agentmap:` line commented out (`# Agentmap: …`), so parsers ignore it.** Paste it uncommented, exactly as in `robots-addition.txt`; Lighthouse uses it to find the ARD manifest.
 - [ ] The live file already matches `ai.txt` on training (`Content-Signal: ai-train=yes` and `Allow-Training: yes`). Keep the two in agreement if the policy changes.
 
 ## Regenerating
@@ -229,13 +223,13 @@ cd _source && python3 build.py
 
 Edit `_source/curated/*.json` and run it again. Every output file is regenerated from the same data, so URLs and counts can't drift.
 
-`PAGE_PUBLISHED` (2026-05-26) and `SITE_CRAWLED` (2026-11-17) in `build.py` record provenance. Change `SITE_CRAWLED` only after a new crawl.
+`PAGE_PUBLISHED` (2026-05-26) and `SITE_CRAWLED` (2026-12-14) in `build.py` record provenance. Change `SITE_CRAWLED` only after a new crawl.
 
 After a new crawl, follow these steps:
 1. Save the crawl records.
 2. Run `python3 build_dataset.py <crawl-dir>`. It rebuilds `pages.json` and `md/` from the crawl.
-3. Run `python3 build_insights.py <crawl-dir>` (it needs `<crawl-dir>/html/`).
-4. Update the curated files and run `build.py`.
+3. Run `python3 build_insights.py <crawl-dir> <previous-package>/_source/curated/insights.json` (it needs `<crawl-dir>/html/`; the second argument is optional and guards reading times when Yoast's tag is missing). `build_dataset.py` also reads an optional `<crawl-dir>/sitemap-lastmod.json` ({url: lastmod}) for pages without a modified-date tag.
+4. Update the curated files and run `build.py`. `curate_v1_5.py` records this release's curation and is safe to re-run; write a new one for the next release rather than editing it.
 5. Run `./run-tests.sh`.
 
-`_source/live-v1.3-snapshot/` holds the discovery files that were live before this release. It is reference only and is not deployed.
+`_source/live-v1.4-snapshot/` holds the discovery files that were live before this release (fetched 2026-12-14; they are the v1.4.0 files as regenerated by the plugin's last "Sync now"). It is reference only and is not deployed.
