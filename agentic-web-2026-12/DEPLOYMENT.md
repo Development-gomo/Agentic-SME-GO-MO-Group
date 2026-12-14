@@ -17,7 +17,7 @@ See `CHANGELOG.md` for every page added, updated or removed, and `SITE-FINDINGS.
 | `llms.txt` | `/llms.txt` | 358 Markdown links, no bare URLs. Lists every EN and SV insight. |
 | `ai.txt` | `/ai.txt` | Permissions, canonical sources (now including `ARD:`), language rules and the consent rule. |
 | `api-catalog.json` | `/api-catalog.json` | APIs.json 0.16, including the ARD manifest entry. |
-| `ard.json` | `/.well-known/ard.json` | ARD v0.91 manifest with two entries: the MCP server (inline server card, 12 tools) and the REST API (OpenAPI). Served by the plugin. |
+| `ard.json` | `/.well-known/ard.json` | ARD v0.91 manifest with two entries: the MCP server (inline server card, 12 tools) and the REST API (OpenAPI). **On SiteGround, upload it by hand** to `public_html/.well-known/ard.json` (see step 1). |
 | `robots-addition.txt` | paste into the live `robots.txt` | AI crawler allowlist, `Sitemap:`, the new `Agentmap:` directive, and `Content-Signal`. |
 | `gomo-api/` | `wp-content/plugins/gomo-api/` | WordPress plugin v1.5.0. Serves `/agent/v1/*`, `/openapi.json`, `/.well-known/ard.json` and, optionally, `/agent/`, `/llms.txt`, `/ai.txt` and `/api-catalog.json`. |
 | `gomo-mcp/` | Render service at `https://agent-mcp.gomogroup.com/mcp` | MCP server v1.5.0 with 12 tools. Bundled read snapshots keep reads working when the WordPress origin is blocked. |
@@ -25,6 +25,7 @@ See `CHANGELOG.md` for every page added, updated or removed, and `SITE-FINDINGS.
 | `_source/` | not deployed | Crawl data (`pages.json`, `md/`), curated JSON, `build.py`, `build_dataset.py`, `build_insights.py` and this release's curation pass `curate_v1_5.py`, which regenerate every file above. |
 
 ### New in v1.5
+- **Includes the v1.4.1 plugin fix** already on `main`: "Sync now" builds the page index from real public URLs and leaves out redirects, 404 pages and non-canonical posts. See the v1.4.1 entry in `CHANGELOG.md`.
 - **Content refresh** from the 2026-12-14 crawl:
   - 6 new pages: three new case studies (AI training and daily AI use, EN + SV; published answers lifting Google AI citations from 16% to 27%, EN + SV; AuAg Funds GEO, EN) and the restored Swedish version of the AI workshops case.
   - No pages removed. 183 pages updated, mostly new SEO titles and meta descriptions from the site's 2026-12-10 republish.
@@ -54,15 +55,17 @@ See `CHANGELOG.md` for every page added, updated or removed, and `SITE-FINDINGS.
 
 ### 1. WordPress plugin
 - [ ] Back up the entire current `wp-content/plugins/gomo-api/` folder, including `snapshots/`. Then replace it with this `gomo-api/` folder.
-- [ ] **Remove the active snapshot pointer `gomo-api/snapshots/current.json`** so the new bundled files become the baseline. Otherwise the snapshot published by the last v1.4.0 "Sync now" stays active and agents keep getting v1.4.0 data.
+- [ ] **Remove the active snapshot pointer `gomo-api/snapshots/current.json`** so the new bundled files become the baseline. Otherwise the snapshot published by the last v1.4.x "Sync now" stays active and agents keep getting November data.
 - [ ] Make sure nothing physical sits at the plugin's URLs. Physical files take precedence over rewrite rules. Check for:
   - `/agent/index.json`;
   - root copies of `llms.txt`, `ai.txt`, `api-catalog.json` and `openapi.json`;
-  - any physical `/agent/index.html`;
-  - any `/.well-known/ard.json`.
+  - any physical `/agent/index.html`.
+
+  (`/.well-known/ard.json` is the exception: on SiteGround it must be a physical file, see below.)
 - [ ] The plugin serves `/agent/` from `agent-page.html` by default. To keep a WordPress page at `/agent/` instead, untick the setting under **Tools → GO MO Agent API**.
-- [ ] **Settings → Permalinks → Save.** Without this, `/.well-known/ard.json` and every other plugin route returns 404.
-- [ ] **Tools → GO MO Agent API → Sync now.** Check the report for "NEEDS CURATION", and confirm it ends with **Published complete snapshot**. A `FAILED` report means the previous publication is still active; fix the reported error before retrying.
+- [ ] **Upload `ard.json` to `public_html/.well-known/ard.json`, replacing the November copy.** SiteGround's nginx serves everything under `/.well-known/` straight from disk, so those requests never reach WordPress and the plugin's own `/.well-known/ard.json` route cannot answer there. Sync never updates this copy, so upload the package's `ard.json` again with every release. Static files on SiteGround get no `Access-Control-Allow-Origin` header; Lighthouse and server-side agents don't need it.
+- [ ] **Settings → Permalinks → Save.** Without this, every plugin route returns 404.
+- [ ] **Tools → GO MO Agent API → Sync now.** Check the report for "NEEDS CURATION", and confirm it ends with **Published complete snapshot**. Also read the sync page-index sections: "left out" (each excluded URL and why), "removed from the index" and "NEEDS REVIEW" (new URLs it couldn't check live). The page index should stay at about 333 URLs, keep `/en/` and the `/en/event/…` pages, and contain no `/page-404/` or `/en/home/`. A `FAILED` report means the previous publication is still active; fix the reported error before retrying.
 - [ ] Exclude the machine-readable routes from host page caching (including `/.well-known/ard.json`), then purge CDN and page caches. The plugin sends `max-age=0, must-revalidate`.
 - [ ] Verify:
 
