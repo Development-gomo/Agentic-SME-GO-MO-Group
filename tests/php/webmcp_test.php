@@ -80,7 +80,6 @@ foreach ($forms as $f) {
     $missing = []; $dupes = [];
     foreach (fields($html) as $name => [$tag, $type, $d]) {
         if (count($d) > 1) $dupes[] = $name;
-        if ($type === 'checkbox') continue; // CF7 wraps checkboxes in a <label> with text, which Chrome uses
         if (count($d) !== 1 || trim(html_entity_decode($d[0])) === '') $missing[] = $name;
     }
     check("form {$f['id']}: every field described once", !$missing && !$dupes, 'missing: ' . implode(',', $missing) . ' dupes: ' . implode(',', $dupes));
@@ -122,10 +121,31 @@ check('select described by its first option', ($sel['service-looking-for'][2][0]
 $yt = fields(render(51612, 'en', $byId[51612]['elements'])[1]);
 check('"Select a service" kept as description', ($yt['select-service'][2][0] ?? '') === 'Select a service');
 $kt = fields(render(2234, 'sv', $byId[2234]['elements'])[1]);
-check('country select (generic first option) → fixed Swedish description', ($kt['country'][2][0] ?? '') === 'Land där företaget finns');
-check('placeholder asterisk trimmed', ($kt['fname'][2][0] ?? '') === 'Förnamn');
+check('country select (generic first option) → fixed Swedish description', ($kt['country'][2][0] ?? '') === 'Land där företaget finns (obligatoriskt)', $kt['country'][2][0] ?? '');
+check('placeholder asterisk trimmed, required said in words', ($kt['fname'][2][0] ?? '') === 'Förnamn (obligatoriskt)', $kt['fname'][2][0] ?? '');
 $job = fields(render(37137, 'en', $byId[37137]['elements'])[1]);
 check('unnamed drag-and-drop file input left untouched', preg_match('~<input[^>]*type="file"[^>]*>~', render(37137, 'en', $byId[37137]['elements'])[1], $fi) === 1 && strpos($fi[0], 'toolparamdescription') === false);
+
+// Required fields: CF7 uses aria-required only, which Chrome doesn't read into the schema.
+$reqOk = true; $bad = [];
+foreach ($forms as $f) {
+    $fs = fields(render($f['id'], $f['lang'], $f['elements'])[1]);
+    preg_match_all('~<(?:input|textarea|select)\b[^>]*\sname="([^"]+)"[^>]*>~', $f['elements'], $all, PREG_SET_ORDER);
+    foreach ($all as [$tag, $name]) {
+        if (!isset($fs[$name]) || $name === 'wpcf7_hp_field' || strpos($name, 'acceptance-') === 0) continue;
+        $isReq = strpos($tag, 'aria-required="true"') !== false;
+        $says = (bool) preg_match('~\((required|obligatoriskt)\)$~', $fs[$name][2][0] ?? '');
+        if ($isReq !== $says) { $reqOk = false; $bad[] = "{$f['id']}:$name"; }
+    }
+}
+check('"(required)" on exactly the aria-required fields, all forms', $reqOk, implode(',', $bad));
+check('EN required field', ($sel['your-email'][2][0] ?? '') === 'Email (required)', $sel['your-email'][2][0] ?? '');
+check('EN optional field has no suffix', ($sel['company-name'][2][0] ?? '') === 'Company name');
+check('required attribute also counts', strpos(GOMO_API_WebMCP::annotate_fields('<input type="text" name="x" placeholder="X" required>', 'en'), 'toolparamdescription="X (required)"') !== false);
+$acc = $job['acceptance-689'][2][0] ?? '';
+check('consent checkbox: quotes its text and says never tick on their behalf', strpos($acc, 'future job opportunities for up to 10 years') !== false && strpos($acc, 'never tick it on their behalf') !== false, $acc);
+$accSv = GOMO_API_WebMCP::annotate_fields('<label><input type="checkbox" name="acceptance-1" value="1"><span class="wpcf7-list-item-label">Ja, kontakta mig</span></label>', 'sv');
+check('consent checkbox in Swedish', strpos($accSv, 'Samtycke (“Ja, kontakta mig”)') !== false && strpos($accSv, 'aldrig') !== false, $accSv);
 
 $wpml = null;
 WPCF7_ContactForm::$cur = new WPCF7_ContactForm(71, 'sv_SE');

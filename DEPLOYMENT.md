@@ -120,7 +120,7 @@ curl -s https://www.gomogroup.com/en/ | grep -o 'toolname="[^"]*"'
 ```
 
 Expect `toolname="contact_gomo_group"`.
-- [ ] In Chrome, install the **Model Context Tool Inspector** extension, open `/en/` and check that `contact_gomo_group` is listed with all five fields described. You can also check locally with `chrome://flags/#enable-webmcp-testing`. Don't submit a form from the inspector unless the ha@ inbox owner has agreed, because submitting sends a real enquiry.
+- [ ] In Chrome, install the **Model Context Tool Inspector** extension, open `/en/` and check that `contact_gomo_group` is listed with all six parameters described: five fields, four of them ending in "(required)", plus the spam trap. You can also check locally with `chrome://flags/#enable-webmcp-testing`. Don't submit a form from the inspector unless the ha@ inbox owner has agreed, because submitting sends a real enquiry.
 - [ ] Run PageSpeed Insights again on `https://www.gomogroup.com/` and `/en/`. The three WebMCP audits should now apply. Form coverage and schema validity should pass, and "tools registered" should list the page's form tools.
 
 Notes:

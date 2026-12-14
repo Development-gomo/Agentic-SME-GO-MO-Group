@@ -148,23 +148,34 @@ final class GOMO_API_WebMCP
     public static function annotate_fields(string $html, string $lang): string
     {
         $sv = $lang === 'sv';
+        // Consent checkboxes (CF7 [acceptance]): their text sits in the label next to the input.
+        $consent = [];
+        if (preg_match_all('~<input\b[^>]*\bname="(acceptance-[^"]*)"[^>]*>\s*<span class="wpcf7-list-item-label">(.*?)</span>~is', $html, $cm, PREG_SET_ORDER)) {
+            foreach ($cm as $c) {
+                $consent[$c[1]] = trim((string) preg_replace('~\s+~u', ' ', html_entity_decode(strip_tags($c[2]), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
+            }
+        }
         // <select> first, so its options are available for the description.
         $html = (string) preg_replace_callback('~<select\b([^>]*)>(.*?)</select>~is', static function (array $m) use ($sv) {
             $desc = self::field_description($m[1], $sv, self::first_option($m[2]));
             return $desc === null ? $m[0] : '<select toolparamdescription="' . self::attr($desc) . '"' . $m[1] . '>' . $m[2] . '</select>';
         }, $html);
-        return (string) preg_replace_callback('~<(input|textarea)\b([^>]*)>~i', static function (array $m) use ($sv) {
+        return (string) preg_replace_callback('~<(input|textarea)\b([^>]*)>~i', static function (array $m) use ($sv, $consent) {
             $type = strtolower(self::get_attr($m[2], 'type') ?? ($m[1] === 'textarea' ? 'textarea' : 'text'));
             if (in_array($type, ['hidden', 'submit', 'button', 'reset', 'image'], true)) {
                 return $m[0];
             }
-            $desc = self::field_description($m[2], $sv, null);
+            $desc = self::field_description($m[2], $sv, null, $consent);
             return $desc === null ? $m[0] : '<' . $m[1] . ' toolparamdescription="' . self::attr($desc) . '"' . $m[2] . '>';
         }, $html);
     }
 
-    /** null = leave the field alone (no name, already described, or nothing better than its <label>). */
-    private static function field_description(string $attrs, bool $sv, ?string $first_option): ?string
+    /**
+     * null = leave the field alone (no name, already described, or nothing better than its <label>).
+     * CF7 marks required fields with aria-required only, never the required attribute that Chrome reads into
+     * the schema's "required" list, and the placeholder's "*" is trimmed off, so required fields say so here.
+     */
+    private static function field_description(string $attrs, bool $sv, ?string $first_option, array $consent = []): ?string
     {
         $name = self::get_attr($attrs, 'name');
         if ($name === null || $name === '' || self::get_attr($attrs, 'toolparamdescription') !== null) {
@@ -176,8 +187,16 @@ final class GOMO_API_WebMCP
                 ? 'Spamfälla: lämna alltid tomt. Ett ifyllt värde gör att meddelandet stoppas som spam.'
                 : 'Spam trap: always leave this empty. Any value makes the message be rejected as spam.';
         }
+        if (strpos($base, 'acceptance-') === 0) {
+            $what = $consent[$base] ?? '';
+            return ($sv
+                ? 'Samtycke' . ($what !== '' ? " (\u{201C}$what\u{201D})" : '') . '. Kryssa bara i om besökaren uttryckligen har sagt ja; gör det aldrig å besökarens vägnar.'
+                : 'Consent' . ($what !== '' ? " (\u{201C}$what\u{201D})" : '') . '. Tick only if the visitor has explicitly said yes; never tick it on their behalf.');
+        }
+        $required = strtolower((string) self::get_attr($attrs, 'aria-required')) === 'true' || self::get_attr($attrs, 'required') !== null;
+        $suffix = $required ? ($sv ? ' (obligatoriskt)' : ' (required)') : '';
         if (isset(self::FIELD_DESCRIPTIONS[$base])) {
-            return self::FIELD_DESCRIPTIONS[$base][$sv ? 'sv' : 'en'];
+            return self::FIELD_DESCRIPTIONS[$base][$sv ? 'sv' : 'en'] . $suffix;
         }
         $placeholder = self::get_attr($attrs, 'placeholder');
         $text = $placeholder !== null && trim($placeholder) !== '' ? $placeholder : (string) $first_option;
@@ -186,7 +205,7 @@ final class GOMO_API_WebMCP
         if ($text === '' || preg_match('~^(please choose an option|choose an option|välj ett alternativ)$~iu', $text)) {
             return null;
         }
-        return $text;
+        return $text . $suffix;
     }
 
     private static function first_option(string $options_html): ?string
