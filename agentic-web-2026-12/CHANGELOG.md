@@ -291,7 +291,7 @@ The site republished most pages on 2026-12-10 (137 pages carry that modified dat
 
 **Every other indexed page (144)** is unchanged apart from the site-wide elements described above. Its crawl text in `_source/md/` is refreshed.
 
-**Language pairs.** `/en/case/generative-ai-from-hype-to-real-business-value/` is paired again, with `/case/generativ-ai-fran-hype-till-faktisk-affarsnytta-2/`. The two new cases are paired with their Swedish versions. No pairs were lost.
+**Language pairs.** `/en/case/generative-ai-from-hype-to-real-business-value/` is paired again, with `/case/generativ-ai-fran-hype-till-faktisk-affarsnytta-2/`. The two new cases are paired with their Swedish versions. `data-driven-pr` and `cmos-of-tomorrow-niklas-digiexam` are now paired in the page index as in the case data (the site outputs no hreflang pair for them). `/en/event/b2b-geo-seminar-may-2026/` is no longer listed as its own Swedish version (a v1.4.0 error). 200 pages are paired.
 
 ### Data changes
 - **Case studies: 31 → 34.**
@@ -303,13 +303,17 @@ The site republished most pages on 2026-12-10 (137 pages carry that modified dat
 - **Insights (174, no change in count).**
   - 102 `dateModified` values, 42 summaries (meta descriptions) and 29 SEO titles follow the live pages. 16 page titles (14 Swedish, 2 English) dropped the "av/by Gabriel Ghavami" byline.
   - New authors on 3 articles: `b2b-sales-as-we-know-it-is-dead` (Gabriel Ghavami), `project-management-challenges-and-solutions` (Henrik Anderberg) and `voice-search-optimization` (Shweta Dabholkar).
-  - Reading time: 18 articles that had none now have one, and 8 values changed with the site's own estimate.
+  - Reading time: 18 articles that had none now have one, and 6 values changed with the site's own estimate.
 - **Services (25) and solutions (6):** no services added or removed, no price changes. `dateModified` updated on 8 services and 3 solutions.
 - **Company:** offices, phone numbers and emails unchanged. The founding year stays 2013 (confirmed by GO MO on 2026-11-17); the site's structured data still says 2014.
 
 ### Fixes
 - `build_dataset.py` no longer lets the agent layer itself (`/agent/`) or media and file URLs into the page index. The `/agent/` page is now linked from the site header ("For AI agents"), so the crawl finds it.
-- `build_insights.py` falls back to the visible "READING TIME / LÄSTID" label where the site dropped Yoast's `twitter:data1` tag. The Yoast value is still preferred, and a label of 0 minutes is ignored.
+- `build_insights.py` falls back to the visible "READING TIME / LÄSTID" label where the site dropped Yoast's `twitter:data1` tag. The Yoast value is still preferred, and a label of 0 minutes is ignored. When the label is half or less of the previous release's value (new optional second argument: the previous `curated/insights.json`), the previous value is kept. This keeps the Swedish GEO glossary at 25 minutes (its label says 5 for ~8,000 words) and `sv-framtidens-marknadsforing-chatgpt3` at 10.
+- `build_dataset.py` rejects a language pair that points at the page itself or at a page in the same language. A pair carried over from v1.4.0 listed `/en/event/b2b-geo-seminar-may-2026/` as its own Swedish version. Where the site outputs no hreflang pair, the hand-curated pairs in the case, service and solution data are used before the previous release's pairs.
+- The case studies keep the editorial order from v1.4.0 (flagship cases first). A draft of this release had sorted them by date. The three new cases follow the other recent full cases.
+- The Volvo "36% non-branded organic traffic" stat now cites the home page, where the figure appears (in the case teaser), instead of the Volvo case page, which does not state it.
+- New output tests: no page is its own or a same-language alternate, and the curated `url_sv` matches the page index pair. Both failed on the previous build.
 - `build_dataset.py` takes a page's date from the live sitemap's `<lastmod>` (an optional `sitemap-lastmod.json` in the crawl folder) when the page has no modified-date tag of its own. This fills the one gap carried over from v1.4.0: `/en/services/chatgpt-ads/` now has `dateModified` 2026-10-27.
 - The crawler's meta-tag parser handled apostrophes badly and cut some descriptions short; the description fields were re-derived from the raw HTML.
 

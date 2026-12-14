@@ -495,176 +495,6 @@
   ],
   "caseStudies": [
     {
-      "id": "auag-funds-generative-engine-optimization-case-study",
-      "name": "Invisible to ChatGPT. Now AI search brings in 100+ conversions",
-      "client": "AuAg Funds",
-      "url": "https://www.gomogroup.com/en/case/auag-funds-generative-engine-optimization-case-study/",
-      "url_sv": null,
-      "segment": "sme",
-      "industry": "financial services",
-      "results": [
-        "116 Conversions from AI tools (from zero AI visits (Jan–May 2026))",
-        "12.4% Conversion rate of AI-tool visitors (against about 10% for organic search and email (GA4 key events))",
-        "+116% Non-brand Google impressions (Sep to Nov 2026)",
-        "+28% AI mentions (against the July 2026 baseline; 55 in total across Google AI Overviews, Gemini, ChatGPT and AI Mode)",
-        "#1 Ranking in Sweden for “gold funds” and “live gold price”"
-      ]
-    },
-    {
-      "id": "published-answers-lifted-google-ai-citations-from-16-to-27",
-      "name": "Publishing answers raised Google AI citations from 16% to 27%",
-      "client": "Century-old Swedish industrial manufacturer (name withheld)",
-      "url": "https://www.gomogroup.com/en/case/published-answers-lifted-google-ai-citations-from-16-to-27/",
-      "url_sv": "https://www.gomogroup.com/case/publicerade-svar-lyfte-google-ai-citeringar-fran-16-till-27/",
-      "segment": "enterprise",
-      "industry": "manufacturing",
-      "results": [
-        "~27% Google AI answers citing the site, questions with a published answer (up from ~16%; 21 questions; Google AI Overviews and AI Mode combined; 26–29 Oct vs 17–20 Nov 2026)",
-        "~7% Google AI answers citing the site, questions still waiting for an answer (up from ~6%; 16-question comparison group)",
-        "~12% Google AI answers citing the site, all tracked questions (up from ~8%; 130 questions)",
-        "+40% Answers naming the brand across six AI engines (7.6% to 10.7%, 130 questions)",
-        "+48% Google Search Console impressions in one product area (19 days after go-live vs 19 days before; market demand grew 11% at most)"
-      ]
-    },
-    {
-      "id": "ai-training-daily-ai-habit",
-      "name": "5,000 people trained since 2023: what turns AI into a daily habit",
-      "client": "Two Swedish companies (an audit and advisory firm and a technical trading company)",
-      "url": "https://www.gomogroup.com/en/case/ai-training-daily-ai-habit/",
-      "url_sv": "https://www.gomogroup.com/case/sa-blir-ai-en-del-av-arbetsdagen-lardomar-fran-fler-an-5-000-utbildade-sedan-2023/",
-      "segment": null,
-      "industry": "cross-industry",
-      "results": [
-        "57% Employees using AI every day (107 respondents at two trained companies, eight to ten weeks after training (Nov 2026))",
-        "89% Employees using AI at least weekly (same survey)",
-        "66% Daily AI use after two full days of training (audit and advisory firm, 50 respondents; three hours of training: 49%; no training yet: 31% (4 of 13))",
-        "72% Daily users reporting large or very large value (against 32% of weekly users (104 respondents, two companies))",
-        "5,000 People trained since 2023 (more than 1,000 companies in western Sweden since March 2023)"
-      ]
-    },
-    {
-      "id": "translation-agency-agentic-web-layer",
-      "name": "From invisible to AI agents to built for them",
-      "client": "Established Swedish language and translation services provider",
-      "url": "https://www.gomogroup.com/en/case/translation-agency-agentic-web-layer/",
-      "url_sv": null,
-      "segment": "sme",
-      "industry": "language services",
-      "results": [
-        "3/3 Google Agentic Browsing checks passed (up from 2 of 2 applicable)",
-        "5/5 AI platforms that independently confirmed the build (Claude, ChatGPT, Gemini, Grok and Perplexity)",
-        "11 Read-only MCP tools live (MCP server found by all five platforms)",
-        "3 weeks Time from audit to live (live on 28 July 2026)",
-        "4 of 5 platforms /agent page confirmed"
-      ]
-    },
-    {
-      "id": "first-swedish-b2b-website-full-agentic-layer",
-      "name": "The first Swedish B2B website with a full agentic layer",
-      "client": "Swedish B2B manufacturer of specialist technical equipment",
-      "url": "https://www.gomogroup.com/en/case/first-swedish-b2b-website-full-agentic-layer/",
-      "url_sv": "https://www.gomogroup.com/case/forsta-svenska-b2b-webbplatsen-med-agentiskt-lager/",
-      "segment": null,
-      "industry": "manufacturing",
-      "results": [
-        "3/3 Google Agentic Browsing checks passed (up from 1/3 (PageSpeed Insights agent-readiness category))",
-        "5/5 AI platforms rating the site agent-friendly",
-        "7/7 Agent components found by every platform",
-        "2/2 Agent-submitted leads delivered (live test)"
-      ]
-    },
-    {
-      "id": "medtech-webinar-b2b-event-marketing",
-      "name": "A MedTech company needed to fill the room. We did it with the right people.",
-      "client": "Medical-technology manufacturer",
-      "url": "https://www.gomogroup.com/en/case/medtech-webinar-b2b-event-marketing/",
-      "url_sv": "https://www.gomogroup.com/case/medtech-webbinarium-b2b-eventmarknadsforing/",
-      "segment": null,
-      "industry": "medtech",
-      "results": [
-        "+36% Registrations vs target (over the registration target in the campaign plan)",
-        "+20% Attendance vs target (live and on-demand combined)",
-        "44% Show-up rate (top of a 35–45% industry benchmark)",
-        "~115 Buying organisations reached (distinct organisations that sent at least one person)",
-        "~€70 Cost per qualified registrant (all-in)",
-        "~25 Public hospital trusts represented",
-        "~51% Owned email show-up rate (best of any channel)",
-        "~62% Registrations in final two weeks",
-        "100% Registrations with known source (nine tracked sources)"
-      ]
-    },
-    {
-      "id": "how-segmented-b2b-outreach-generated-15-sales-qualified-leads",
-      "name": "How segmented B2B outreach generated 15 Sales Qualified Leads",
-      "client": "Commercial property company in western Sweden",
-      "url": "https://www.gomogroup.com/en/case/how-segmented-b2b-outreach-generated-15-sales-qualified-leads/",
-      "url_sv": "https://www.gomogroup.com/case/sa-gav-en-segmenterad-b2b-kampanj-15-kvalificerade-leads/",
-      "segment": "enterprise",
-      "industry": "commercial real estate",
-      "results": [
-        "15 Sales Qualified Leads (decision-makers who accepted a meeting (6) or were open to discussion (9))",
-        "~900 Decision-makers reached (at potential tenant companies)",
-        "~80% Email open rate (~700 opened)",
-        "18% Reply rate (~160 replied)",
-        "30% Foodtech segment reply rate (6% of audience, 20% of SQLs (3))",
-        "75% vs 60% CEO subject-line A/B test open rate (Variant B vs Variant A)"
-      ]
-    },
-    {
-      "id": "brand-systems-and-identity",
-      "name": "Brand systems and identity",
-      "client": "Innosearch, Novoterm, Panea",
-      "url": "https://www.gomogroup.com/en/case/brand-systems-and-identity/",
-      "url_sv": "https://www.gomogroup.com/case/varumarkessystem-och-identitet/",
-      "segment": null,
-      "industry": "various",
-      "results": []
-    },
-    {
-      "id": "ai-generated-brand-images",
-      "name": "AI generated Brand images",
-      "client": "Assa Abloy, Aneo, Norex",
-      "url": "https://www.gomogroup.com/en/case/ai-generated-brand-images/",
-      "url_sv": "https://www.gomogroup.com/case/ai-genererade-varumarkesbilder/",
-      "segment": null,
-      "industry": "various",
-      "results": []
-    },
-    {
-      "id": "ai-powered-website-designs",
-      "name": "AI powered Website designs",
-      "client": "Holid, Collaboration Art",
-      "url": "https://www.gomogroup.com/en/case/ai-powered-website-designs/",
-      "url_sv": "https://www.gomogroup.com/case/ai-genererad-webbdesign/",
-      "segment": null,
-      "industry": "various",
-      "results": []
-    },
-    {
-      "id": "social-content-with-impact",
-      "name": "Social content With impact",
-      "client": "Borga, Panea, Tandläkargruppen",
-      "url": "https://www.gomogroup.com/en/case/social-content-with-impact/",
-      "url_sv": "https://www.gomogroup.com/case/some-innehall-med-genomslag/",
-      "segment": null,
-      "industry": "various",
-      "results": []
-    },
-    {
-      "id": "ai-powered-brand-videos",
-      "name": "AI powered Brand videos",
-      "client": "Whippy, Novoterm",
-      "url": "https://www.gomogroup.com/en/case/ai-powered-brand-videos/",
-      "url_sv": "https://www.gomogroup.com/case/ai-genererade-varumarkesfilmer/",
-      "segment": null,
-      "industry": "various",
-      "results": [
-        "645 Total content views (Whippy)",
-        "23% Overall engagement rate (Whippy)",
-        "6 Call-to-action clicks (Whippy)"
-      ]
-    },
-    {
       "id": "how-a-b2b-company-in-the-construction-sector-reached-1200-romi",
       "name": "We helped a B2B construction company to reach 1200% ROMI",
       "client": "Leading B2B e-commerce player in the construction industry",
@@ -679,14 +509,188 @@
       ]
     },
     {
-      "id": "case-digital-marketing-and-growth-audit",
-      "name": "Case: Enterprise Digital Marketing & Growth Audit",
-      "client": "Enterprise B2B organisations (illustrative, no named client)",
-      "url": "https://www.gomogroup.com/en/case/case-digital-marketing-and-growth-audit/",
-      "url_sv": null,
+      "id": "seo-automation-gen-ai-b2b-ecommerce",
+      "name": "How generative AI and SEO automation delivered 32 times more organic clicks in B2B e-commerce",
+      "client": "Fortune 500 heavy-equipment manufacturer",
+      "url": "https://www.gomogroup.com/en/case/seo-automation-gen-ai-b2b-ecommerce/",
+      "url_sv": "https://www.gomogroup.com/case/seo-automation-gen-ai-b2b-e-handel/",
       "segment": "enterprise",
-      "industry": "cross-industry",
+      "industry": "manufacturing",
+      "results": [
+        "32x Organic clicks per month (from 250 (December 2024) to about 8,100 (August 2026))",
+        "43x Organic impressions per month (from about 4,300 (December 2024) to about 185,000 (August 2026))",
+        "7 Average Google position (up from 15 in December 2024, from page two to page one)",
+        "~12,000 Product and category pages with AI-generated content (English and Danish; Polish in quality review)",
+        "~13,000 Technical SEO issues (down from more than 100,000)"
+      ]
+    },
+    {
+      "id": "swedish-manufacturer-enterprise-digital-marketing",
+      "name": "Enterprise Digital Marketing for a Swedish Manufacturing Giant",
+      "client": "Swedish industrial manufacturer (EUR 10B+ revenue, 180+ countries)",
+      "url": "https://www.gomogroup.com/en/case/swedish-manufacturer-enterprise-digital-marketing/",
+      "url_sv": "https://www.gomogroup.com/case/svenskt-foretag-enterprise-digital-marknadsforing/",
+      "segment": "enterprise",
+      "industry": "manufacturing",
+      "results": [
+        "2% → 7% Share of digital revenue (one business area, India market)",
+        "+318% Digital leads",
+        "-43% Cost per lead (year over year)",
+        "4.72% → 11.46% Organic share of voice (shown on page as 12%)",
+        "+20% Organic sessions (for target keywords)",
+        "50+ Landing pages created (organic action plan targeting top-10 positions)"
+      ]
+    },
+    {
+      "id": "data-driven-pr",
+      "name": "Data Driven PR Research for a Global Transport Leader",
+      "client": "Top-ranked global leader in advanced transport and infrastructure solutions",
+      "url": "https://www.gomogroup.com/en/case/data-driven-pr/",
+      "url_sv": "https://www.gomogroup.com/case/datadriven-pr/",
+      "segment": "enterprise",
+      "industry": "transport",
       "results": []
+    },
+    {
+      "id": "case-tuv-nord",
+      "name": "B2B marketing transforming you to thought leaders",
+      "client": "TÜV NORD Scandinavia",
+      "url": "https://www.gomogroup.com/en/case/case-tuv-nord/",
+      "url_sv": "https://www.gomogroup.com/case/case-tuv-nord/",
+      "segment": null,
+      "industry": "tic",
+      "results": [
+        "+800% Website leads (from a brand new website)",
+        "+175% Organic traffic",
+        "+100% Unique visitors",
+        "+845% Website leads",
+        "+34% Organic traffic",
+        "+38% Unique visitors",
+        "+23% Website contact requests (via website contact forms; without an internal marketing department)",
+        "+68% Organic traffic",
+        "23% Vital keywords ranking position 1",
+        "83% Vital keywords ranking on page 1"
+      ]
+    },
+    {
+      "id": "dell-lead-generation",
+      "name": "Outbound Lead Generation Strategy for Dell",
+      "client": "Dell Technologies",
+      "url": "https://www.gomogroup.com/en/case/dell-lead-generation/",
+      "url_sv": "https://www.gomogroup.com/case/dell-lead-generation/",
+      "segment": "enterprise",
+      "industry": "it hardware",
+      "results": [
+        "9,500 Prospects compiled (key decision-makers relevant to the offer)",
+        "15 High-intent leads",
+        "13% Leads with purchase timeline within 6 months (share of all leads)",
+        "3% Prospect conversion rate (EDM/telemarketing; Swedish page says over 3%)",
+        "90 BANT-qualified leads delivered to sales",
+        "9000+ Reusable decision-maker list (relevant IT decision-makers for future campaigns)"
+      ]
+    },
+    {
+      "id": "digital-marketing-for-disruptor",
+      "name": "Disruptor competes with established actors using SEO",
+      "client": "Adnavem",
+      "url": "https://www.gomogroup.com/en/case/digital-marketing-for-disruptor/",
+      "url_sv": "https://www.gomogroup.com/case/digital-marknadsforing-lat-disruptivt-bolag-konkurrera-med-storforetag/",
+      "segment": "saas-tech",
+      "industry": "logistics",
+      "results": [
+        "+80% Business inquiries from the website",
+        "+60% Business inquiries from the website (further increase)"
+      ]
+    },
+    {
+      "id": "digitalizing-the-sales-process-to-create-growth-via-pull-marketing-seo",
+      "name": "Digital Sales Process Spurred Incredible Growth",
+      "client": "Security and alarm company",
+      "url": "https://www.gomogroup.com/en/case/digitalizing-the-sales-process-to-create-growth-via-pull-marketing-seo/",
+      "url_sv": "https://www.gomogroup.com/case/case-study-digitaliserad-saljprocess/",
+      "segment": null,
+      "industry": "security",
+      "results": [
+        "600%+ ROMI (on the client's invested capital, shortly after the new website launched)",
+        "+20% Organic traffic (after the new website launch)",
+        "-30% Bounce rate (after the new website launch)",
+        "500%+ Digital growth potential identified (keyword analysis before the project)",
+        "+~80% Sales (Swedish page only)",
+        "+80% Sales through digital channels (further increase; Swedish page only)"
+      ]
+    },
+    {
+      "id": "how-this-big-company-acted-fast-and-took-back-the-lead",
+      "name": "Data-driven marketing decisions in large B2B company",
+      "client": "Alfa Laval",
+      "url": "https://www.gomogroup.com/en/case/how-this-big-company-acted-fast-and-took-back-the-lead/",
+      "url_sv": "https://www.gomogroup.com/case/storbolaget-tog-tillbaka-stafettpinnen/",
+      "segment": "enterprise",
+      "industry": "manufacturing",
+      "results": []
+    },
+    {
+      "id": "increased-conversions-and-a-strong-market-position-through-a-digital-shift",
+      "name": "How a B2B company stood strong in a digital shift",
+      "client": "System Edström",
+      "url": "https://www.gomogroup.com/en/case/increased-conversions-and-a-strong-market-position-through-a-digital-shift/",
+      "url_sv": "https://www.gomogroup.com/case/tillverkningsbolag-okad-komplexitet-i-b2b-forsaljning/",
+      "segment": null,
+      "industry": "automotive",
+      "results": [
+        "+700% Conversions (in some markets; Swedish page says over 700%)",
+        "+100%+ Website traffic (in some markets, despite the pandemic)",
+        "+30% Relevant yearly organic visits (annual goal, achieved)",
+        "1 → 6 Markets covered (digital sales and marketing scaled with external capacity)"
+      ]
+    },
+    {
+      "id": "international-marketing-for-facility-management-company",
+      "name": "Digital marketing across several markets",
+      "client": "Coor",
+      "url": "https://www.gomogroup.com/en/case/international-marketing-for-facility-management-company/",
+      "url_sv": "https://www.gomogroup.com/case/internationell-marknadsforing-for-facility-management-bolag/",
+      "segment": "enterprise",
+      "industry": "facility management",
+      "results": [
+        "30% faster Sales velocity (inbound deals closed vs deals from RFPs or telemarketing)",
+        "9/10 Vital keywords in positions 1–3 (keywords targeting B2B facility-management decision-makers)",
+        "+200% Organic traffic to service pages"
+      ]
+    },
+    {
+      "id": "marketing-for-dental-industry",
+      "name": "Digital marketing for dental health company",
+      "client": "Dental health company",
+      "url": "https://www.gomogroup.com/en/case/marketing-for-dental-industry/",
+      "url_sv": "https://www.gomogroup.com/case/tandvarden-dental/",
+      "segment": null,
+      "industry": "dental",
+      "results": []
+    },
+    {
+      "id": "seo-for-global-giants-volvo-group",
+      "name": "SEO and business development for global markets by Gabriel Ghavami",
+      "client": "AB Volvo",
+      "url": "https://www.gomogroup.com/en/case/seo-for-global-giants-volvo-group/",
+      "url_sv": "https://www.gomogroup.com/case/b2b-seo-for-den-globala-ledaren-volvo/",
+      "segment": "enterprise",
+      "industry": "automotive",
+      "results": []
+    },
+    {
+      "id": "seo-shift-in-sudden-market-shift",
+      "name": "The SEO Strategy That Won in a Market Shift",
+      "client": "Privately owned adult and vocational education company",
+      "url": "https://www.gomogroup.com/en/case/seo-shift-in-sudden-market-shift/",
+      "url_sv": "https://www.gomogroup.com/case/seo-omstallning-i-plotsligt-marknadsskifte/",
+      "segment": null,
+      "industry": "education",
+      "results": [
+        "1.3x goal Organic traffic vs 2020 goal (goal was approximately +20% organic traffic; reached by December)",
+        "over one fifth Very relevant search phrases ranking positions 0–1 (on Google)",
+        "more than doubled Organic traffic since partnership start (under the earlier transactional SEO strategy)"
+      ]
     },
     {
       "id": "generative-ai-from-hype-to-real-business-value",
@@ -722,133 +726,130 @@
       ]
     },
     {
-      "id": "seo-automation-gen-ai-b2b-ecommerce",
-      "name": "How generative AI and SEO automation delivered 32 times more organic clicks in B2B e-commerce",
-      "client": "Fortune 500 heavy-equipment manufacturer",
-      "url": "https://www.gomogroup.com/en/case/seo-automation-gen-ai-b2b-ecommerce/",
-      "url_sv": "https://www.gomogroup.com/case/seo-automation-gen-ai-b2b-e-handel/",
+      "id": "how-segmented-b2b-outreach-generated-15-sales-qualified-leads",
+      "name": "How segmented B2B outreach generated 15 Sales Qualified Leads",
+      "client": "Commercial property company in western Sweden",
+      "url": "https://www.gomogroup.com/en/case/how-segmented-b2b-outreach-generated-15-sales-qualified-leads/",
+      "url_sv": "https://www.gomogroup.com/case/sa-gav-en-segmenterad-b2b-kampanj-15-kvalificerade-leads/",
+      "segment": "enterprise",
+      "industry": "commercial real estate",
+      "results": [
+        "15 Sales Qualified Leads (decision-makers who accepted a meeting (6) or were open to discussion (9))",
+        "~900 Decision-makers reached (at potential tenant companies)",
+        "~80% Email open rate (~700 opened)",
+        "18% Reply rate (~160 replied)",
+        "30% Foodtech segment reply rate (6% of audience, 20% of SQLs (3))",
+        "75% vs 60% CEO subject-line A/B test open rate (Variant B vs Variant A)"
+      ]
+    },
+    {
+      "id": "medtech-webinar-b2b-event-marketing",
+      "name": "A MedTech company needed to fill the room. We did it with the right people.",
+      "client": "Medical-technology manufacturer",
+      "url": "https://www.gomogroup.com/en/case/medtech-webinar-b2b-event-marketing/",
+      "url_sv": "https://www.gomogroup.com/case/medtech-webbinarium-b2b-eventmarknadsforing/",
+      "segment": null,
+      "industry": "medtech",
+      "results": [
+        "+36% Registrations vs target (over the registration target in the campaign plan)",
+        "+20% Attendance vs target (live and on-demand combined)",
+        "44% Show-up rate (top of a 35–45% industry benchmark)",
+        "~115 Buying organisations reached (distinct organisations that sent at least one person)",
+        "~€70 Cost per qualified registrant (all-in)",
+        "~25 Public hospital trusts represented",
+        "~51% Owned email show-up rate (best of any channel)",
+        "~62% Registrations in final two weeks",
+        "100% Registrations with known source (nine tracked sources)"
+      ]
+    },
+    {
+      "id": "first-swedish-b2b-website-full-agentic-layer",
+      "name": "The first Swedish B2B website with a full agentic layer",
+      "client": "Swedish B2B manufacturer of specialist technical equipment",
+      "url": "https://www.gomogroup.com/en/case/first-swedish-b2b-website-full-agentic-layer/",
+      "url_sv": "https://www.gomogroup.com/case/forsta-svenska-b2b-webbplatsen-med-agentiskt-lager/",
+      "segment": null,
+      "industry": "manufacturing",
+      "results": [
+        "3/3 Google Agentic Browsing checks passed (up from 1/3 (PageSpeed Insights agent-readiness category))",
+        "5/5 AI platforms rating the site agent-friendly",
+        "7/7 Agent components found by every platform",
+        "2/2 Agent-submitted leads delivered (live test)"
+      ]
+    },
+    {
+      "id": "translation-agency-agentic-web-layer",
+      "name": "From invisible to AI agents to built for them",
+      "client": "Established Swedish language and translation services provider",
+      "url": "https://www.gomogroup.com/en/case/translation-agency-agentic-web-layer/",
+      "url_sv": null,
+      "segment": "sme",
+      "industry": "language services",
+      "results": [
+        "3/3 Google Agentic Browsing checks passed (up from 2 of 2 applicable)",
+        "5/5 AI platforms that independently confirmed the build (Claude, ChatGPT, Gemini, Grok and Perplexity)",
+        "11 Read-only MCP tools live (MCP server found by all five platforms)",
+        "3 weeks Time from audit to live (live on 28 July 2026)",
+        "4 of 5 platforms /agent page confirmed"
+      ]
+    },
+    {
+      "id": "ai-training-daily-ai-habit",
+      "name": "5,000 people trained since 2023: what turns AI into a daily habit",
+      "client": "Two Swedish companies (an audit and advisory firm and a technical trading company)",
+      "url": "https://www.gomogroup.com/en/case/ai-training-daily-ai-habit/",
+      "url_sv": "https://www.gomogroup.com/case/sa-blir-ai-en-del-av-arbetsdagen-lardomar-fran-fler-an-5-000-utbildade-sedan-2023/",
+      "segment": null,
+      "industry": "cross-industry",
+      "results": [
+        "57% Employees using AI every day (107 respondents at two trained companies, eight to ten weeks after training (Nov 2026))",
+        "89% Employees using AI at least weekly (same survey)",
+        "66% Daily AI use after two full days of training (audit and advisory firm, 50 respondents; three hours of training: 49%; no training yet: 31% (4 of 13))",
+        "72% Daily users reporting large or very large value (against 32% of weekly users (104 respondents, two companies))",
+        "5,000 People trained since 2023 (more than 1,000 companies in western Sweden since March 2023)"
+      ]
+    },
+    {
+      "id": "published-answers-lifted-google-ai-citations-from-16-to-27",
+      "name": "Publishing answers raised Google AI citations from 16% to 27%",
+      "client": "Century-old Swedish industrial manufacturer (name withheld)",
+      "url": "https://www.gomogroup.com/en/case/published-answers-lifted-google-ai-citations-from-16-to-27/",
+      "url_sv": "https://www.gomogroup.com/case/publicerade-svar-lyfte-google-ai-citeringar-fran-16-till-27/",
       "segment": "enterprise",
       "industry": "manufacturing",
       "results": [
-        "32x Organic clicks per month (from 250 (December 2024) to about 8,100 (August 2026))",
-        "43x Organic impressions per month (from about 4,300 (December 2024) to about 185,000 (August 2026))",
-        "7 Average Google position (up from 15 in December 2024, from page two to page one)",
-        "~12,000 Product and category pages with AI-generated content (English and Danish; Polish in quality review)",
-        "~13,000 Technical SEO issues (down from more than 100,000)"
+        "~27% Google AI answers citing the site, questions with a published answer (up from ~16%; 21 questions; Google AI Overviews and AI Mode combined; 26–29 Oct vs 17–20 Nov 2026)",
+        "~7% Google AI answers citing the site, questions still waiting for an answer (up from ~6%; 16-question comparison group)",
+        "~12% Google AI answers citing the site, all tracked questions (up from ~8%; 130 questions)",
+        "+40% Answers naming the brand across six AI engines (7.6% to 10.7%, 130 questions)",
+        "+48% Google Search Console impressions in one product area (19 days after go-live vs 19 days before; market demand grew 11% at most)"
       ]
     },
     {
-      "id": "data-driven-pr",
-      "name": "Data Driven PR Research for a Global Transport Leader",
-      "client": "Top-ranked global leader in advanced transport and infrastructure solutions",
-      "url": "https://www.gomogroup.com/en/case/data-driven-pr/",
-      "url_sv": "https://www.gomogroup.com/case/datadriven-pr/",
+      "id": "auag-funds-generative-engine-optimization-case-study",
+      "name": "Invisible to ChatGPT. Now AI search brings in 100+ conversions",
+      "client": "AuAg Funds",
+      "url": "https://www.gomogroup.com/en/case/auag-funds-generative-engine-optimization-case-study/",
+      "url_sv": null,
+      "segment": "sme",
+      "industry": "financial services",
+      "results": [
+        "116 Conversions from AI tools (from zero AI visits (Jan–May 2026))",
+        "12.4% Conversion rate of AI-tool visitors (against about 10% for organic search and email (GA4 key events))",
+        "+116% Non-brand Google impressions (Sep to Nov 2026)",
+        "+28% AI mentions (against the July 2026 baseline; 55 in total across Google AI Overviews, Gemini, ChatGPT and AI Mode)",
+        "#1 Ranking in Sweden for “gold funds” and “live gold price”"
+      ]
+    },
+    {
+      "id": "case-digital-marketing-and-growth-audit",
+      "name": "Case: Enterprise Digital Marketing & Growth Audit",
+      "client": "Enterprise B2B organisations (illustrative, no named client)",
+      "url": "https://www.gomogroup.com/en/case/case-digital-marketing-and-growth-audit/",
+      "url_sv": null,
       "segment": "enterprise",
-      "industry": "transport",
+      "industry": "cross-industry",
       "results": []
-    },
-    {
-      "id": "swedish-manufacturer-enterprise-digital-marketing",
-      "name": "Enterprise Digital Marketing for a Swedish Manufacturing Giant",
-      "client": "Swedish industrial manufacturer (EUR 10B+ revenue, 180+ countries)",
-      "url": "https://www.gomogroup.com/en/case/swedish-manufacturer-enterprise-digital-marketing/",
-      "url_sv": "https://www.gomogroup.com/case/svenskt-foretag-enterprise-digital-marknadsforing/",
-      "segment": "enterprise",
-      "industry": "manufacturing",
-      "results": [
-        "2% → 7% Share of digital revenue (one business area, India market)",
-        "+318% Digital leads",
-        "-43% Cost per lead (year over year)",
-        "4.72% → 11.46% Organic share of voice (shown on page as 12%)",
-        "+20% Organic sessions (for target keywords)",
-        "50+ Landing pages created (organic action plan targeting top-10 positions)"
-      ]
-    },
-    {
-      "id": "increased-conversions-and-a-strong-market-position-through-a-digital-shift",
-      "name": "How a B2B company stood strong in a digital shift",
-      "client": "System Edström",
-      "url": "https://www.gomogroup.com/en/case/increased-conversions-and-a-strong-market-position-through-a-digital-shift/",
-      "url_sv": "https://www.gomogroup.com/case/tillverkningsbolag-okad-komplexitet-i-b2b-forsaljning/",
-      "segment": null,
-      "industry": "automotive",
-      "results": [
-        "+700% Conversions (in some markets; Swedish page says over 700%)",
-        "+100%+ Website traffic (in some markets, despite the pandemic)",
-        "+30% Relevant yearly organic visits (annual goal, achieved)",
-        "1 → 6 Markets covered (digital sales and marketing scaled with external capacity)"
-      ]
-    },
-    {
-      "id": "marketing-for-dental-industry",
-      "name": "Digital marketing for dental health company",
-      "client": "Dental health company",
-      "url": "https://www.gomogroup.com/en/case/marketing-for-dental-industry/",
-      "url_sv": "https://www.gomogroup.com/case/tandvarden-dental/",
-      "segment": null,
-      "industry": "dental",
-      "results": []
-    },
-    {
-      "id": "dell-lead-generation",
-      "name": "Outbound Lead Generation Strategy for Dell",
-      "client": "Dell Technologies",
-      "url": "https://www.gomogroup.com/en/case/dell-lead-generation/",
-      "url_sv": "https://www.gomogroup.com/case/dell-lead-generation/",
-      "segment": "enterprise",
-      "industry": "it hardware",
-      "results": [
-        "9,500 Prospects compiled (key decision-makers relevant to the offer)",
-        "15 High-intent leads",
-        "13% Leads with purchase timeline within 6 months (share of all leads)",
-        "3% Prospect conversion rate (EDM/telemarketing; Swedish page says over 3%)",
-        "90 BANT-qualified leads delivered to sales",
-        "9000+ Reusable decision-maker list (relevant IT decision-makers for future campaigns)"
-      ]
-    },
-    {
-      "id": "digitalizing-the-sales-process-to-create-growth-via-pull-marketing-seo",
-      "name": "Digital Sales Process Spurred Incredible Growth",
-      "client": "Security and alarm company",
-      "url": "https://www.gomogroup.com/en/case/digitalizing-the-sales-process-to-create-growth-via-pull-marketing-seo/",
-      "url_sv": "https://www.gomogroup.com/case/case-study-digitaliserad-saljprocess/",
-      "segment": null,
-      "industry": "security",
-      "results": [
-        "600%+ ROMI (on the client's invested capital, shortly after the new website launched)",
-        "+20% Organic traffic (after the new website launch)",
-        "-30% Bounce rate (after the new website launch)",
-        "500%+ Digital growth potential identified (keyword analysis before the project)",
-        "+~80% Sales (Swedish page only)",
-        "+80% Sales through digital channels (further increase; Swedish page only)"
-      ]
-    },
-    {
-      "id": "international-marketing-for-facility-management-company",
-      "name": "Digital marketing across several markets",
-      "client": "Coor",
-      "url": "https://www.gomogroup.com/en/case/international-marketing-for-facility-management-company/",
-      "url_sv": "https://www.gomogroup.com/case/internationell-marknadsforing-for-facility-management-bolag/",
-      "segment": "enterprise",
-      "industry": "facility management",
-      "results": [
-        "30% faster Sales velocity (inbound deals closed vs deals from RFPs or telemarketing)",
-        "9/10 Vital keywords in positions 1–3 (keywords targeting B2B facility-management decision-makers)",
-        "+200% Organic traffic to service pages"
-      ]
-    },
-    {
-      "id": "digital-marketing-for-disruptor",
-      "name": "Disruptor competes with established actors using SEO",
-      "client": "Adnavem",
-      "url": "https://www.gomogroup.com/en/case/digital-marketing-for-disruptor/",
-      "url_sv": "https://www.gomogroup.com/case/digital-marknadsforing-lat-disruptivt-bolag-konkurrera-med-storforetag/",
-      "segment": "saas-tech",
-      "industry": "logistics",
-      "results": [
-        "+80% Business inquiries from the website",
-        "+60% Business inquiries from the website (further increase)"
-      ]
     },
     {
       "id": "cmos-of-tomorrow-niklas-digiexam",
@@ -861,38 +862,72 @@
       "results": []
     },
     {
-      "id": "case-tuv-nord",
-      "name": "B2B marketing transforming you to thought leaders",
-      "client": "TÜV NORD Scandinavia",
-      "url": "https://www.gomogroup.com/en/case/case-tuv-nord/",
-      "url_sv": "https://www.gomogroup.com/case/case-tuv-nord/",
+      "id": "ai-generated-brand-images",
+      "name": "AI generated Brand images",
+      "client": "Assa Abloy, Aneo, Norex",
+      "url": "https://www.gomogroup.com/en/case/ai-generated-brand-images/",
+      "url_sv": "https://www.gomogroup.com/case/ai-genererade-varumarkesbilder/",
       "segment": null,
-      "industry": "tic",
+      "industry": "various",
+      "results": []
+    },
+    {
+      "id": "ai-powered-brand-videos",
+      "name": "AI powered Brand videos",
+      "client": "Whippy, Novoterm",
+      "url": "https://www.gomogroup.com/en/case/ai-powered-brand-videos/",
+      "url_sv": "https://www.gomogroup.com/case/ai-genererade-varumarkesfilmer/",
+      "segment": null,
+      "industry": "various",
       "results": [
-        "+800% Website leads (from a brand new website)",
-        "+175% Organic traffic",
-        "+100% Unique visitors",
-        "+845% Website leads",
-        "+34% Organic traffic",
-        "+38% Unique visitors",
-        "+23% Website contact requests (via website contact forms; without an internal marketing department)",
-        "+68% Organic traffic",
-        "23% Vital keywords ranking position 1",
-        "83% Vital keywords ranking on page 1"
+        "645 Total content views (Whippy)",
+        "23% Overall engagement rate (Whippy)",
+        "6 Call-to-action clicks (Whippy)"
       ]
     },
     {
-      "id": "seo-shift-in-sudden-market-shift",
-      "name": "The SEO Strategy That Won in a Market Shift",
-      "client": "Privately owned adult and vocational education company",
-      "url": "https://www.gomogroup.com/en/case/seo-shift-in-sudden-market-shift/",
-      "url_sv": "https://www.gomogroup.com/case/seo-omstallning-i-plotsligt-marknadsskifte/",
+      "id": "ai-powered-website-designs",
+      "name": "AI powered Website designs",
+      "client": "Holid, Collaboration Art",
+      "url": "https://www.gomogroup.com/en/case/ai-powered-website-designs/",
+      "url_sv": "https://www.gomogroup.com/case/ai-genererad-webbdesign/",
       "segment": null,
-      "industry": "education",
+      "industry": "various",
+      "results": []
+    },
+    {
+      "id": "brand-systems-and-identity",
+      "name": "Brand systems and identity",
+      "client": "Innosearch, Novoterm, Panea",
+      "url": "https://www.gomogroup.com/en/case/brand-systems-and-identity/",
+      "url_sv": "https://www.gomogroup.com/case/varumarkessystem-och-identitet/",
+      "segment": null,
+      "industry": "various",
+      "results": []
+    },
+    {
+      "id": "social-content-with-impact",
+      "name": "Social content With impact",
+      "client": "Borga, Panea, Tandläkargruppen",
+      "url": "https://www.gomogroup.com/en/case/social-content-with-impact/",
+      "url_sv": "https://www.gomogroup.com/case/some-innehall-med-genomslag/",
+      "segment": null,
+      "industry": "various",
+      "results": []
+    },
+    {
+      "id": "case-hotellet-som-tog-tillbaka-sin-digitala-affar-med-hjalp-av-seo",
+      "name": "Hotellet som tog tillbaka sin digitala affär med SEO",
+      "client": "Best Western Park Airport Hotel",
+      "url": null,
+      "url_sv": "https://www.gomogroup.com/case/case-hotellet-som-tog-tillbaka-sin-digitala-affar-med-hjalp-av-seo/",
+      "segment": "sme",
+      "industry": "hospitality",
       "results": [
-        "1.3x goal Organic traffic vs 2020 goal (goal was approximately +20% organic traffic; reached by December)",
-        "over one fifth Very relevant search phrases ranking positions 0–1 (on Google)",
-        "more than doubled Organic traffic since partnership start (under the earlier transactional SEO strategy)"
+        "~700 → 1,750+ Organic visitors per month",
+        "+815% Page views for 'Long-term parking' content",
+        "+462% 'Book' button clicks (from 54 to 304 clicks per month)",
+        "+24% Visitors staying on the website"
       ]
     },
     {
@@ -921,41 +956,6 @@
         "+3,800% Search-ad traffic (after the engagement started)",
         "SEK 2.7M → just under SEK 16M Client turnover (company turnover 2014 → 2020; GO MO engagement 2015–2019)"
       ]
-    },
-    {
-      "id": "how-this-big-company-acted-fast-and-took-back-the-lead",
-      "name": "Data-driven marketing decisions in large B2B company",
-      "client": "Alfa Laval",
-      "url": "https://www.gomogroup.com/en/case/how-this-big-company-acted-fast-and-took-back-the-lead/",
-      "url_sv": "https://www.gomogroup.com/case/storbolaget-tog-tillbaka-stafettpinnen/",
-      "segment": "enterprise",
-      "industry": "manufacturing",
-      "results": []
-    },
-    {
-      "id": "case-hotellet-som-tog-tillbaka-sin-digitala-affar-med-hjalp-av-seo",
-      "name": "Hotellet som tog tillbaka sin digitala affär med SEO",
-      "client": "Best Western Park Airport Hotel",
-      "url": null,
-      "url_sv": "https://www.gomogroup.com/case/case-hotellet-som-tog-tillbaka-sin-digitala-affar-med-hjalp-av-seo/",
-      "segment": "sme",
-      "industry": "hospitality",
-      "results": [
-        "~700 → 1,750+ Organic visitors per month",
-        "+815% Page views for 'Long-term parking' content",
-        "+462% 'Book' button clicks (from 54 to 304 clicks per month)",
-        "+24% Visitors staying on the website"
-      ]
-    },
-    {
-      "id": "seo-for-global-giants-volvo-group",
-      "name": "SEO and business development for global markets by Gabriel Ghavami",
-      "client": "AB Volvo",
-      "url": "https://www.gomogroup.com/en/case/seo-for-global-giants-volvo-group/",
-      "url_sv": "https://www.gomogroup.com/case/b2b-seo-for-den-globala-ledaren-volvo/",
-      "segment": "enterprise",
-      "industry": "automotive",
-      "results": []
     }
   ],
   "industries": [
@@ -964,23 +964,23 @@
     "cross-industry",
     "automotive",
     "education",
-    "financial services",
-    "language services",
-    "medtech",
-    "commercial real estate",
     "construction",
-    "innovation hub",
-    "chamber of commerce",
     "transport",
-    "dental",
+    "tic",
     "it hardware",
+    "logistics",
     "security",
     "facility management",
-    "logistics",
-    "tic",
+    "dental",
+    "innovation hub",
+    "chamber of commerce",
+    "commercial real estate",
+    "medtech",
+    "language services",
+    "financial services",
+    "hospitality",
     "insurance",
-    "interior design",
-    "hospitality"
+    "interior design"
   ],
   "eventsNote": "Status as of 2026-12-14. For current events see https://www.gomogroup.com/en/events/",
   "events": [

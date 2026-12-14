@@ -121,7 +121,28 @@ for c in cases:  # dates follow the live pages (earliest published, latest modif
     pub, mod = dates(c.get("url"), c.get("url_sv"))
     c["datePublished"] = pub or c.get("datePublished")
     c["dateModified"] = mod or c.get("dateModified")
-cases.sort(key=lambda c: c.get("datePublished") or "", reverse=True)
+# Keep the editorial order from v1.4 (flagship cases first, then the recent full cases in the order they
+# were published, then showcases and Swedish-only cases). The new cases follow the other recent ones.
+ORDER = [
+    "how-a-b2b-company-in-the-construction-sector-reached-1200-romi", "seo-automation-gen-ai-b2b-ecommerce",
+    "swedish-manufacturer-enterprise-digital-marketing", "data-driven-pr", "case-tuv-nord", "dell-lead-generation",
+    "digital-marketing-for-disruptor", "digitalizing-the-sales-process-to-create-growth-via-pull-marketing-seo",
+    "how-this-big-company-acted-fast-and-took-back-the-lead",
+    "increased-conversions-and-a-strong-market-position-through-a-digital-shift",
+    "international-marketing-for-facility-management-company", "marketing-for-dental-industry",
+    "seo-for-global-giants-volvo-group", "seo-shift-in-sudden-market-shift", "generative-ai-from-hype-to-real-business-value",
+    "how-the-highfive-group-turned-ai-potential-into-real-business-value",
+    "the-west-sweden-chamber-of-commerce-from-scattered-content-creation-to-ai-driven-precision",
+    "how-segmented-b2b-outreach-generated-15-sales-qualified-leads", "medtech-webinar-b2b-event-marketing",
+    "first-swedish-b2b-website-full-agentic-layer", "translation-agency-agentic-web-layer",
+    "ai-training-daily-ai-habit", "published-answers-lifted-google-ai-citations-from-16-to-27",
+    "auag-funds-generative-engine-optimization-case-study",
+    "case-digital-marketing-and-growth-audit", "cmos-of-tomorrow-niklas-digiexam", "ai-generated-brand-images",
+    "ai-powered-brand-videos", "ai-powered-website-designs", "brand-systems-and-identity", "social-content-with-impact",
+    "case-hotellet-som-tog-tillbaka-sin-digitala-affar-med-hjalp-av-seo", "digital-marknadsforing-forsakringsbolag",
+    "inredningsbolaget-blev-digitalt",
+]
+cases.sort(key=lambda c: ORDER.index(c["id"]) if c["id"] in ORDER else len(ORDER))
 save("case-studies.json", cases)
 
 # ─────────────────────────────── services / solutions ───────────────────────────────
@@ -173,6 +194,10 @@ for np_ in NEW_PEOPLE:
         C["team"].append(np_); team[np_["name"]] = np_
 v = team["Ville Olsson"]  # now also on the English about page
 v["languages"] = ["en", "sv"]
+for st in C["company"]["stats"]:  # the 36% figure is shown in the Volvo "next case" teaser, not on the Volvo case page
+    if st["value"] == "36%" and "Volvo" in st["label"]:
+        st["source_url"] = B + "en/"
+        st["label"] = "increase in non-branded organic traffic (Volvo Group case, as shown in the case teaser on the home page)"
 C["_meta"]["generated"] = "2026-12-14"
 C["_meta"]["source"] = "Firecrawl crawl of gomogroup.com on 2026-12-14 (_source/md). Facts are taken from live pages only."
 save("company.json", C)

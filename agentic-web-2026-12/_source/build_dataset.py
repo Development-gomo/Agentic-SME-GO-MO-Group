@@ -70,15 +70,21 @@ for r in recs:
     pages.append(row)
 
 by = {p["url"]: p for p in pages}
+# Hand-curated EN/SV pairs (cases, services, solutions) fill in where the site outputs no hreflang pair.
+CURATED_PAIRS = {}
+for name in ("case-studies.json", "services.json", "solutions.json"):
+    f = HERE / "curated" / name
+    for x in (json.load(open(f, encoding="utf-8")) if f.exists() else []):
+        if x.get("url") and x.get("url_sv"):
+            CURATED_PAIRS[slash(x["url"])] = slash(x["url_sv"]); CURATED_PAIRS[slash(x["url_sv"])] = slash(x["url"])
+def valid_pair(p, u):  # an alternate must be another indexed page in the other language
+    return u in by and u != p["url"] and by[u]["lang"] != p["lang"]
 for p in pages:
     other = "sv" if p["lang"] == "en" else "en"
-    target = p["_hreflang"].get(other)
-    if target in by and target != p["url"]:
-        p["alternate"] = {"lang": other, "url": target}
-    elif not target or target not in by:
-        old = (previous.get(p["url"]) or {}).get("alternate")
-        if old and old.get("url") in by:
-            p["alternate"] = old
+    for cand in (p["_hreflang"].get(other), CURATED_PAIRS.get(p["url"]), ((previous.get(p["url"]) or {}).get("alternate") or {}).get("url")):
+        if cand and valid_pair(p, cand):
+            p["alternate"] = {"lang": other, "url": cand}
+            break
 for p in pages:  # symmetric pairs
     a = p["alternate"]
     if a and not by[a["url"]]["alternate"]:
