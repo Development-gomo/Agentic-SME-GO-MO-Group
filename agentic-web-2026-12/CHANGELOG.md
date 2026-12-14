@@ -80,12 +80,12 @@ The site republished most pages on 2026-12-10 (137 pages carry that modified dat
 | https://www.gomogroup.com/en/contact-us/ | Contact roster now lists 12 people (Gabriel Ghavami, Safa Soltani, Henrik Anderberg, Anuvinder Singh, Puja Kumari, Lina Nygren, Ida E. Ghavami, Naghme Mehrooz, Rickard Koskenniemi, Isabelle Coquet, Oliver Sträng Paschetto, Oliver Wilkenson), each with call, email and LinkedIn buttons instead of role captions. Phone numbers and emails are unchanged. |
 | https://www.gomogroup.com/kontakta-oss/ | Same roster change as `/en/contact-us/`. New page title. |
 
-**Archive pages listing the new cases (3)**
+**Archive pages changed (3)**
 
 | URL | What changed |
 |---|---|
-| https://www.gomogroup.com/case/ | Lists the two new Swedish cases. New title. |
-| https://www.gomogroup.com/en/case/ | Lists the three new English cases. New title. |
+| https://www.gomogroup.com/case/ | Adds the new AI training case (`/case/sa-blir-ai-en-del-av-arbetsdagen-…/`). The other new Swedish cases are not listed (see SITE-FINDINGS.md). New title. |
+| https://www.gomogroup.com/en/case/ | Adds the new AI training case (`/en/case/ai-training-daily-ai-habit/`). The two new GEO cases are not listed (see SITE-FINDINGS.md). New title. |
 | https://www.gomogroup.com/insikter/ | Teaser titles shortened ("| GO MO Group" removed). New title. |
 
 **Body content changed (20)**
@@ -314,6 +314,8 @@ The site republished most pages on 2026-12-10 (137 pages carry that modified dat
 - The case studies keep the editorial order from v1.4.0 (flagship cases first). A draft of this release had sorted them by date. The three new cases follow the other recent full cases.
 - The Volvo "36% non-branded organic traffic" stat now cites the home page, where the figure appears (in the case teaser), instead of the Volvo case page, which does not state it.
 - New output tests: no page is its own or a same-language alternate, and the curated `url_sv` matches the page index pair. Both failed on the previous build.
+- `openapi.json` now marks `CaseStudy.quote.author` and `quote.role`, `TeamMember.bio` and `TeamMember.languages` as nullable. The data has always used null there (unnamed quotes, people without a published bio), so strict clients rejected `case-studies.json` and `team.json` in v1.4.0 too. A new test suite (`tests/openapi_data.test.mjs`, run by `run-tests.sh`) validates every data file and its MCP copy against `openapi.json`.
+- The AuAg Funds case has no segment. A draft of this release labelled it SME, which the site does not say.
 - `build_dataset.py` takes a page's date from the live sitemap's `<lastmod>` (an optional `sitemap-lastmod.json` in the crawl folder) when the page has no modified-date tag of its own. This fills the one gap carried over from v1.4.0: `/en/services/chatgpt-ads/` now has `dateModified` 2026-10-27.
 - The crawler's meta-tag parser handled apostrophes badly and cut some descriptions short; the description fields were re-derived from the raw HTML.
 

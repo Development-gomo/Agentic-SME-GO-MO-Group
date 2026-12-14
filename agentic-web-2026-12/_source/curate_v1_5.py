@@ -59,7 +59,7 @@ NEW_CASES = [
         "headline": "Publishing answers raised Google AI citations from 16% to 27%",
         "headline_sv": "Publicerade svar lyfte citeringarna i Google AI från 16 % till 27 %",
         "industry": "manufacturing",
-        "segment": "enterprise",
+        "segment": "enterprise",  # century-old manufacturer with close to 30 business units (case page)
         "services": ["geo", "seo"],
         "challenge": "Engineers now ask AI search how to choose, mount or repair a part. Those answers mostly cited video platforms, resellers and competitors rather than the manufacturer's own site.",
         "solution": "GO MO researched the real customer questions (nine data sources, close to 30 business units; the client's writers answered 231 questions) and published short question-and-answer blocks on the existing product and solution pages, on the same URLs. 130 questions were tracked daily on six AI engines from four days before go-live, with not-yet-published questions as a comparison group.",
@@ -84,7 +84,7 @@ NEW_CASES = [
         "headline": "Invisible to ChatGPT. Now AI search brings in 100+ conversions",
         "headline_sv": None,
         "industry": "financial services",
-        "segment": "sme",
+        "segment": None,  # the site does not place it in a segment
         "services": ["geo", "seo"],
         "challenge": "AuAg Funds, a Swedish precious-metals fund manager, was missing from the AI answers investors use for research: a technical barrier stopped AI tools reading the site, key pages and videos were missing from Google's index, and fund facts were not structured for AI to read and quote. It had zero AI visits from January to May 2026.",
         "solution": "A four-step GEO programme: technical SEO to open the site to AI crawlers and search engines (live June 2026), structured data about the funds, brand and experts, answer engine optimisation around investors' questions with E-E-A-T signals, and AI visibility tracking per engine.",
@@ -106,6 +106,8 @@ NEW_CASES = [
 for nc in NEW_CASES:
     if nc["id"] not in by:
         cases.append(nc); by[nc["id"]] = nc
+
+by["auag-funds-generative-engine-optimization-case-study"]["segment"] = None  # an earlier draft guessed "sme"
 
 g = by["generative-ai-from-hype-to-real-business-value"]
 sv = B + "case/generativ-ai-fran-hype-till-faktisk-affarsnytta-2/"

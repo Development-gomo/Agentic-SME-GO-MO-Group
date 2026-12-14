@@ -1104,10 +1104,13 @@
                 "type": "string"
               },
               "author": {
-                "type": "string"
+                "type": "string",
+                "nullable": true,
+                "description": "null when the page does not name the person"
               },
               "role": {
-                "type": "string"
+                "type": "string",
+                "nullable": true
               }
             }
           },
@@ -1170,7 +1173,9 @@
             "nullable": true
           },
           "bio": {
-            "type": "string"
+            "type": "string",
+            "nullable": true,
+            "description": "null when the site publishes no bio"
           },
           "email": {
             "type": "string",
@@ -1204,7 +1209,9 @@
                 "en",
                 "sv"
               ]
-            }
+            },
+            "nullable": true,
+            "description": "Languages of the person's profile pages; null when unknown"
           },
           "leadership": {
             "type": "boolean"

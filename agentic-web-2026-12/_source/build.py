@@ -207,13 +207,14 @@ def openapi():
         "id": s(), "aliases": arr(s()), "client": s(), "headline": s(), "headline_sv": nstr, "industry": s(),
         "segment": {"type": "string", "nullable": True, "enum": ["enterprise", "saas-tech", "sme", None]}, "services": arr(s()),
         "challenge": s(), "solution": s(), "summary_sv": nstr, "results": arr(ref("Result")),
-        "quote": {"type": "object", "nullable": True, "properties": {"text": s(), "author": s(), "role": s()}},
+        "quote": {"type": "object", "nullable": True, "properties": {"text": s(), "author": {"type": "string", "nullable": True, "description": "null when the page does not name the person"}, "role": nstr}},
         "url": {"type": "string", "format": "uri", "nullable": True}, "url_sv": {"type": "string", "format": "uri", "nullable": True},
         "languages": lang_items, "datePublished": s(format="date"), "dateModified": s(format="date"),
         "kind": s(enum=["case-study", "showcase", "interview"])}}
     schemas["TeamMember"] = {"type": "object", "required": ["id", "name"], "properties": {
-        "id": s(), "name": s(), "role": s(), "role_sv": nstr, "bio": s(), "email": nstr, "telephone": nstr,
-        "linkedin": nstr, "location": nstr, "url": nstr, "url_sv": nstr, "languages": lang_items, "leadership": {"type": "boolean"}}}
+        "id": s(), "name": s(), "role": s(), "role_sv": nstr, "bio": {"type": "string", "nullable": True, "description": "null when the site publishes no bio"}, "email": nstr, "telephone": nstr,
+        "linkedin": nstr, "location": nstr, "url": nstr, "url_sv": nstr,
+        "languages": {**lang_items, "nullable": True, "description": "Languages of the person's profile pages; null when unknown"}, "leadership": {"type": "boolean"}}}
     schemas["Office"] = {"type": "object", "required": ["id", "city", "country"], "properties": {
         k: (nstr if k in ("addressRegion", "email", "telephone") else s()) for k in
         ("id", "label", "city", "country", "countryCode", "streetAddress", "postalCode", "addressRegion", "email", "telephone", "timezone")}}
