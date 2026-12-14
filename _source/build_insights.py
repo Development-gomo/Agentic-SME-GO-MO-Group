@@ -1,6 +1,8 @@
 """Build curated/insights.json from pages.json + raw HTML (H1, reading time). Topic rules mirror class-sync.php."""
 import json, re, sys, html, unicodedata
 S = sys.argv[1]
+# Optional: the previous release's curated/insights.json. Its reading times guard the visible-label fallback below.
+PREV = {x['url']: x.get('readingMinutes') for x in json.load(open(sys.argv[2], encoding='utf-8'))} if len(sys.argv) > 2 else {}
 TOPICS = {
  'geo': ['geo','generative-engine','ai-search','llms-txt','llm','ai-overview','aeo','answer-engine','chatgpt','perplexity','ai-traffic','synlig-i-ai','ai-sok','agentic','agent','agentiska','ai-agenter'],
  'ai': ['ai','generative','generativ','gpt','copilot','gemini'],
@@ -25,7 +27,17 @@ for p in pages:
     t = open(f'{S}/html/{k}.html', encoding='utf-8', errors='replace').read()
     h1 = re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S)
     title = html.unescape(re.sub(r'<[^>]+>', '', h1.group(1))).strip() if h1 else p['title']
-    rt = re.search(r'twitter:data1" content="(\d+) min', t)
+    # Yoast's twitter:data1 estimate first (as in v1.4). The 2026-12-10 republish dropped it from some
+    # pages, so fall back to the visible "READING TIME: N MINUTES" / "LÄSTID: N MINUTER" label.
+    # The visible label can read 0 (or understate long pages), so it is only a fallback.
+    # When only the label is left and it reads half or less of the previous release's Yoast value (the Swedish
+    # GEO glossary shows 5 minutes for ~8,000 words), keep the previous value.
+    meta = re.search(r'twitter:data1" content="(\d+) min', t)
+    label = re.search(r'(?:READING TIME|LÄSTID)\s*:\s*([1-9]\d*)\s*MINUT', t, re.I)
+    minutes = int(meta.group(1)) if meta else int(label.group(1)) if label else None
+    prev = PREV.get(p['url'])
+    if not meta and prev and (minutes is None or minutes * 2 <= prev):
+        minutes = prev
     # Visible "About the author" box (added site-wide in autumn 2026); fall back to Person markup.
     box = re.search(r'author_card.*?contact-card-name">([^<]+)</span>\s*<span class="contact-card-designation">([^<]*)</span>', t, re.S)
     author = html.unescape(box.group(1)).strip() if box else p.get('author')
@@ -36,7 +48,7 @@ for p in pages:
         'summary': p['description'], 'url': p['url'],
         'alternate': p['alternate']['url'] if p['alternate'] else None,
         'datePublished': p['published'], 'dateModified': p['modified'],
-        'readingMinutes': int(rt.group(1)) if rt else None,
+        'readingMinutes': minutes,
         'author': author,
         'authorRole': author_role,
         'topics': topics(p['slug'], title),

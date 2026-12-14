@@ -1,5 +1,5 @@
 /**
- * GO MO Group MCP server (v1.4.0)
+ * GO MO Group MCP server (v1.5.0)
  *
  * Exposes the public gomogroup.com agent API (https://www.gomogroup.com/agent/v1/)
  * as Model Context Protocol tools over Streamable HTTP, in stateless mode
@@ -15,7 +15,7 @@ import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/
 import { z } from "zod";
 import { ReadCache, fetchJson } from "./read-cache.js";
 
-const VERSION = "1.4.0";
+const VERSION = "1.5.0";
 const API_BASE = process.env.GOMO_API_BASE ?? "https://www.gomogroup.com/agent/v1";
 const PORT = parseInt(process.env.PORT ?? "3000", 10);
 const API_TIMEOUT = parseInt(process.env.API_TIMEOUT_MS ?? "10000", 10);

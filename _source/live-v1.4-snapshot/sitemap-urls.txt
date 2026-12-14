@@ -12,11 +12,14 @@ https://www.gomogroup.com/case/dell-lead-generation/
 https://www.gomogroup.com/case/digital-marknadsforing-forsakringsbolag/
 https://www.gomogroup.com/case/digital-marknadsforing-lat-disruptivt-bolag-konkurrera-med-storforetag/
 https://www.gomogroup.com/case/forsta-svenska-b2b-webbplatsen-med-agentiskt-lager/
+https://www.gomogroup.com/case/generativ-ai-fran-hype-till-faktisk-affarsnytta-2/
 https://www.gomogroup.com/case/hur-ett-b2b-foretag-i-byggsektorn-nadde-1200-romi/
 https://www.gomogroup.com/case/hur-highfive-gruppen-tog-kontroll-over-sin-ai-potential/
 https://www.gomogroup.com/case/inredningsbolaget-blev-digitalt/
 https://www.gomogroup.com/case/internationell-marknadsforing-for-facility-management-bolag/
 https://www.gomogroup.com/case/medtech-webbinarium-b2b-eventmarknadsforing/
+https://www.gomogroup.com/case/publicerade-svar-lyfte-google-ai-citeringar-fran-16-till-27/
+https://www.gomogroup.com/case/sa-blir-ai-en-del-av-arbetsdagen-lardomar-fran-fler-an-5-000-utbildade-sedan-2023/
 https://www.gomogroup.com/case/sa-gav-en-segmenterad-b2b-kampanj-15-kvalificerade-leads/
 https://www.gomogroup.com/case/seo-automation-gen-ai-b2b-e-handel/
 https://www.gomogroup.com/case/seo-omstallning-i-plotsligt-marknadsskifte/
@@ -40,8 +43,9 @@ https://www.gomogroup.com/en/case/
 https://www.gomogroup.com/en/case/ai-generated-brand-images/
 https://www.gomogroup.com/en/case/ai-powered-brand-videos/
 https://www.gomogroup.com/en/case/ai-powered-website-designs/
+https://www.gomogroup.com/en/case/ai-training-daily-ai-habit/
+https://www.gomogroup.com/en/case/auag-funds-generative-engine-optimization-case-study/
 https://www.gomogroup.com/en/case/brand-systems-and-identity/
-https://www.gomogroup.com/en/case/building-a-genai-fueled-content-supply-chain-an-ai-case-study-from-a-global-leader-in-heavy-industry-and-manufacturing/
 https://www.gomogroup.com/en/case/case-digital-marketing-and-growth-audit/
 https://www.gomogroup.com/en/case/case-tuv-nord/
 https://www.gomogroup.com/en/case/cmos-of-tomorrow-niklas-digiexam/
@@ -59,6 +63,7 @@ https://www.gomogroup.com/en/case/increased-conversions-and-a-strong-market-posi
 https://www.gomogroup.com/en/case/international-marketing-for-facility-management-company/
 https://www.gomogroup.com/en/case/marketing-for-dental-industry/
 https://www.gomogroup.com/en/case/medtech-webinar-b2b-event-marketing/
+https://www.gomogroup.com/en/case/published-answers-lifted-google-ai-citations-from-16-to-27/
 https://www.gomogroup.com/en/case/seo-automation-gen-ai-b2b-ecommerce/
 https://www.gomogroup.com/en/case/seo-for-global-giants-volvo-group/
 https://www.gomogroup.com/en/case/seo-shift-in-sudden-market-shift/
@@ -86,7 +91,6 @@ https://www.gomogroup.com/en/insight/client-survey-2022/
 https://www.gomogroup.com/en/insight/closing-the-b2b-commerce-discovery-gap/
 https://www.gomogroup.com/en/insight/cmos-of-the-future-stefan-lorentzson/
 https://www.gomogroup.com/en/insight/cmos-of-tomorrow-kristina-alstermark/
-https://www.gomogroup.com/en/insight/cmos-of-tomorrow-niklas-digiexam/
 https://www.gomogroup.com/en/insight/data-driven-pull-marketing-enables-leaders-to-move-ahead-at-speed/
 https://www.gomogroup.com/en/insight/demand-generation-in-digital-era/
 https://www.gomogroup.com/en/insight/do-visitors-from-chatgpt-and-other-ai-assistants-convert-better/
@@ -114,7 +118,6 @@ https://www.gomogroup.com/en/insight/paradigm-shift-in-digital-marketing/
 https://www.gomogroup.com/en/insight/people-based-marketing/
 https://www.gomogroup.com/en/insight/project-management-challenges-and-solutions/
 https://www.gomogroup.com/en/insight/pull-marketing-vs-push-marketing/
-https://www.gomogroup.com/en/insight/seo-for-global-giants-volvo-group/
 https://www.gomogroup.com/en/insight/seo-trends-2020-recap/
 https://www.gomogroup.com/en/insight/spammy-links-and-concept/
 https://www.gomogroup.com/en/insight/the-cmos-of-the-future-interview-with-yaya-selva/
@@ -146,7 +149,6 @@ https://www.gomogroup.com/en/services/programmatic-advertising/
 https://www.gomogroup.com/en/services/pull-marketing/
 https://www.gomogroup.com/en/services/sea-search-engine-advertising/
 https://www.gomogroup.com/en/services/seo-search-engine-optimization/
-https://www.gomogroup.com/en/services/website-design-and-development/
 https://www.gomogroup.com/en/services/website-design/
 https://www.gomogroup.com/en/services/website-development/
 https://www.gomogroup.com/en/solution/generative-ai-offering/
@@ -208,7 +210,6 @@ https://www.gomogroup.com/insikter/era-kopare-fragar-ai-finns-ert-varumarke-med-
 https://www.gomogroup.com/insikter/etisk-sokmotoroptimering/
 https://www.gomogroup.com/insikter/faktorer-for-jamforelse-av-byraer/
 https://www.gomogroup.com/insikter/fkab-mot-en-global-expansion-med-gen-ai-go-mo-group-insikter/
-https://www.gomogroup.com/insikter/foga-foretags-gar-digital/
 https://www.gomogroup.com/insikter/forandring-av-saljprocessen-inom-b2b-forsaljning/
 https://www.gomogroup.com/insikter/framtidens-marknadsforing-chatgpt3/
 https://www.gomogroup.com/insikter/framtidens-sok-ar-redan-har-och-forandrar-digital-strategi-for-b2b-bolag/
@@ -313,7 +314,6 @@ https://www.gomogroup.com/vara-tjanster/digital-marknadsforingsbyra-goteborg/
 https://www.gomogroup.com/vara-tjanster/digital-marknadsforingsbyra-stockholm/
 https://www.gomogroup.com/vara-tjanster/generative-engine-optimization-geo/
 https://www.gomogroup.com/vara-tjanster/google-ads-goteborg/
-https://www.gomogroup.com/vara-tjanster/hemsida-design-och-utveckling/
 https://www.gomogroup.com/vara-tjanster/pull-marketing/
 https://www.gomogroup.com/vara-tjanster/sea-sokmotorannonsering/
 https://www.gomogroup.com/vara-tjanster/sem-sokmotorsmarknadsforing/

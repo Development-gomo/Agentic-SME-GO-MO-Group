@@ -5,7 +5,7 @@
  * All writes use an isolated copy of the plugin. Run: php tests/php/sync_pages_test.php
  */
 define('ABSPATH', '/');
-define('GOMO_API_VERSION', '1.4.1');
+define('GOMO_API_VERSION', '1.5.0');
 define('GOMO_API_BASE', 'https://www.gomogroup.com/agent/v1');
 $root = dirname(__DIR__, 2);
 $tmp = sys_get_temp_dir() . '/gomo-pages-' . getmypid();

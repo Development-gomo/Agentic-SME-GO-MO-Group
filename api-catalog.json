@@ -4,7 +4,7 @@
   "url": "https://www.gomogroup.com/api-catalog.json",
   "image": null,
   "created": "2026-05-26",
-  "modified": "2026-11-17",
+  "modified": "2026-12-14",
   "specificationVersion": "0.16",
   "tags": [
     "b2b-marketing",
@@ -419,5 +419,5 @@
     "mcp": "https://agent-mcp.gomogroup.com/mcp",
     "sitemap": "https://www.gomogroup.com/sitemap_index.xml"
   },
-  "X-version": "1.4.0"
+  "X-version": "1.5.0"
 }

@@ -1,0 +1,28 @@
+# GO MO Group - Robots.txt
+# Search engines, LLMs and AI agents are welcome
+# to access publicly available website content.
+
+User-agent: *
+Allow: /
+
+# WordPress restrictions
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+# Internal search and query parameters
+Disallow: /*?s=
+Disallow: /*&s=
+Disallow: /*?post_type=
+Disallow: /*&post_type=
+
+# AI Content Usage Preferences
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# AI and Agent Discovery
+# Agent page: https://www.gomogroup.com/agent/
+# LLM Text: https://www.gomogroup.com/llms.txt
+# AI policy: https://www.gomogroup.com/ai.txt
+# Agentmap: https://www.gomogroup.com/.well-known/ard.json
+
+# XML Sitemap
+Sitemap: https://www.gomogroup.com/sitemap_index.xml
